@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js build & cache
+frontend/.next/
+frontend/out/
+
+# Environment & secrets (never commit real keys)
+.env
+.env.*
+!.env*.example
+frontend/.env.local
+backend/.env
+
+# Vercel CLI local link (optional; GitHub repo is not wired to Vercel by default)
+.vercel
+frontend/.vercel
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Logs & debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

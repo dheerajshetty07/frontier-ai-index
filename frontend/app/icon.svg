@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" fill="#000000" />
+  <!-- Sharp geometric shape representing frontier precision -->
+  <polygon points="128,40 216,128 128,216 40,128" fill="none" stroke="#2dd4bf" stroke-width="8" />
+  <rect x="112" y="112" width="32" height="32" fill="#e4e4e7" />
+</svg>
