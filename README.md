@@ -1,14 +1,10 @@
-## Frontier AI Index
-
----
+# Frontier AI Index
 
 **Frontier AI** is a live dashboard that tracks **34 leading AI companies** and surfaces **news and signals** from their official sources—not generic tech blogs. A scheduled automation (**n8n**) collects articles and metrics, stores them in a managed database (**Supabase**), and the public website (**Next.js on Vercel**) reads that same database to show briefings, company profiles, valuations, and API pricing views.
 
 ### Automation vs manual review
 
 **Most of the product is automated:** n8n pulls feeds, scrapes where configured, generates summaries, and writes to Supabase on a schedule; the Next.js app only reads the database, so the dashboard updates without manual data entry. **Manual work is still needed** when something breaks or changes in the real world: you verify credentials after key rotation, spot-check article quality (feeds go quiet, sites change layout, or the LLM summary is off), adjust **Feed Config** or company rows when a vendor changes URLs, run **SQL** when you intentionally change schema or bulk-edit `companies`, and use **manual “Execute workflow”** in n8n for testing before relying on schedules. Nothing in this stack auto-approves content for correctness—treat the pipeline as *assistive ingestion*, not a substitute for occasional human sanity checks on high-stakes numbers (valuations, pricing).
-
----
 
 ## How the pipeline works (end to end)
 
