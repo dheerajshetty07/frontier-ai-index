@@ -1,10 +1,6 @@
-# Frontier AI Index
-
-**Purpose:** One place to understand how the platform works, how data moves through it, and what to run when you change the database or automation. For deploy URLs and step-by-step Vercel setup, see [`DEPLOY.md`](./DEPLOY.md). For deep technical handoff to developers, see [`PROJECT_HANDOFF.md`](./PROJECT_HANDOFF.md).
+## Frontier AI Index
 
 ---
-
-## Executive summary
 
 **Frontier AI** is a live dashboard that tracks **34 leading AI companies** and surfaces **news and signals** from their official sources—not generic tech blogs. A scheduled automation (**n8n**) collects articles and metrics, stores them in a managed database (**Supabase**), and the public website (**Next.js on Vercel**) reads that same database to show briefings, company profiles, valuations, and API pricing views.
 
@@ -27,6 +23,8 @@
 5. **Optional digest** — A Telegram step can post a summary after the pipeline saves to Supabase (if configured).
 
 **Nothing in this flow requires the website to talk to n8n directly.** The shared contract is **Supabase tables** and column names.
+
+**Purpose:** One place to understand how the platform works, how data moves through it, and what to run when you change the database or automation. For deploy URLs and step-by-step Vercel setup, see [`DEPLOY.md`](./DEPLOY.md). For deep technical handoff to developers, see [`PROJECT_HANDOFF.md`](./PROJECT_HANDOFF.md).
 
 ---
 
