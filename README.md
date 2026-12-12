@@ -24,7 +24,7 @@
 
 ---
 
-## Architecture (Mermaid)
+## Architecture
 
 ```mermaid
 flowchart TD
