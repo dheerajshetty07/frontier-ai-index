@@ -91,7 +91,7 @@ The data changes a few times a day and everyone sees the same thing, so there is
 | Store data as files in Git, not a database | No hosting cost or keys, and a public record of every change | Suits hundreds of models, not millions of rows |
 | Read each lab's page first and use catalogues as a check | Catalogues can be out of date | 11 price pages to maintain as labs redesign them |
 | Show disagreements | Hiding uncertainty would undermine the whole point | The interface has to explain it |
-| Use independent scores, not one of my own | An earlier version had a custom score, which was too subjective to defend | Very new models have gaps until someone tests them |
+| Use scores from independent testers | Readers can check the method and the results themselves | Very new models have gaps until someone tests them |
 | No AI-written text | No risk of a model inventing facts | Summaries are only as good as the lab's own |
 
 ### Built to fail safely
