@@ -15,4 +15,5 @@ next-env.d.ts
 Thumbs.db
 .idea/
 .cursor/
+.claude/
 *.log

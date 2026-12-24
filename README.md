@@ -102,7 +102,19 @@ The data changes a few times a day and everyone sees the same thing, so there is
 - **False price changes are prevented.** Switching source, or a move in the rupee exchange rate, is never reported as a lab changing its price.
 - **Data that breaks the site is never published.** Tests run before each refresh, and the full site must build before new data is saved.
 
-## Where to look in the code
+## Repository guide
+
+```text
+.github/workflows/   Scheduled data refresh, and checks on every change
+pipeline/            Collects, parses and cross-checks the data
+data/                Published data, and the last good copy of each source
+lib/                 Shared types and logic
+app/                 Pages, RSS feed and JSON endpoint
+components/          Charts, tables and other interface parts
+docs/                Design reasoning, working notes and screenshots
+```
+
+### Files worth opening
 
 | To see | Open |
 | --- | --- |

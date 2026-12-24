@@ -4,7 +4,7 @@ Read this first when picking the project up. Update it whenever the state change
 
 ## State (December 23, 2026)
 
-The rebuild is on branch `rebuild`, with a first round of feedback applied and a second round of local testing next. It has not been pushed, merged or deployed.
+The rebuild is on branch `rebuild` on GitHub. It has not been merged into `main` or deployed.
 
 - Pipeline: 39 sources, all working at the last run.
 - Pages: Today, Models, model detail, Compare, lab, Watchlist, Sources, RSS, `/models.json`.
@@ -12,15 +12,14 @@ The rebuild is on branch `rebuild`, with a first round of feedback applied and a
 
 ## Next steps
 
-1. Owner tests locally and gives feedback.
-2. Push `rebuild`, open a pull request, merge to `main`.
-3. Create a Vercel project from this repo. Suggested name: `frontier-ai-index`. Framework is Next.js, with no root directory or environment variables needed.
-4. In GitHub, run "Refresh data" once by hand and check that it commits and Vercel deploys.
-5. Retire the old Vercel project once the new one works.
+1. Merge `rebuild` into `main`.
+2. Create a Vercel project from this repo. Suggested name: `frontier-ai-index`. Framework is Next.js, with no root directory or environment variables needed.
+3. In GitHub, run "Refresh data" once by hand and check that it commits and Vercel deploys.
+4. Retire the old Vercel project once the new one works.
 
 ## Decisions already made
 
-See `docs/DESIGN.md`. In short: no database, no Frontier Score, no shutdown dates, no globe, no AI-written text.
+See `DESIGN.md`. In short: no database, no Frontier Score, no shutdown dates, no globe, no AI-written text.
 
 Possible later: alerts on the Watchlist. It has none today, and the page should not suggest it does.
 
