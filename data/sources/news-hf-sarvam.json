@@ -1,0 +1,38 @@
+[
+ {
+  "id": "https://huggingface.co/sarvamai/sarvam-105b-1711|sarvam-105b-1711",
+  "lab": "sarvam",
+  "kind": "weights",
+  "date": "2026-11-15",
+  "title": "sarvam-105b-1711",
+  "summary": null,
+  "url": "https://huggingface.co/sarvamai/sarvam-105b-1711"
+ },
+ {
+  "id": "https://huggingface.co/sarvamai/prism|prism",
+  "lab": "sarvam",
+  "kind": "weights",
+  "date": "2026-11-02",
+  "title": "prism",
+  "summary": null,
+  "url": "https://huggingface.co/sarvamai/prism"
+ },
+ {
+  "id": "https://huggingface.co/sarvamai/sarvam-105b|sarvam-105b",
+  "lab": "sarvam",
+  "kind": "weights",
+  "date": "2026-03-03",
+  "title": "sarvam-105b",
+  "summary": null,
+  "url": "https://huggingface.co/sarvamai/sarvam-105b"
+ },
+ {
+  "id": "https://huggingface.co/sarvamai/sarvam-30b|sarvam-30b",
+  "lab": "sarvam",
+  "kind": "weights",
+  "date": "2026-03-03",
+  "title": "sarvam-30b",
+  "summary": null,
+  "url": "https://huggingface.co/sarvamai/sarvam-30b"
+ }
+]

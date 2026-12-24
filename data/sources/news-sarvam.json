@@ -1,0 +1,254 @@
+[
+ {
+  "id": "https://www.sarvam.ai/blogs/causal-mxfp8-attention/|Ensuring Causality in MXFP8 Attention",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-12-02",
+  "title": "Ensuring Causality in MXFP8 Attention",
+  "summary": "Causal MXFP8 attention kernels for training and inference",
+  "url": "https://www.sarvam.ai/blogs/causal-mxfp8-attention/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/extract-api/|Introducing Sarvam Extract",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-11-24",
+  "title": "Introducing Sarvam Extract",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/extract-api/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-dictate/|Introducing Sarvam Dictate",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-11-23",
+  "title": "Introducing Sarvam Dictate",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-dictate/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-105b-1711/|Introducing Sarvam-105B-1711",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-11-22",
+  "title": "Introducing Sarvam-105B-1711",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-token-factory/|Introducing Sarvam Token Factory",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-11-16",
+  "title": "Introducing Sarvam Token Factory",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-token-factory/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sashikumar-sreedharan-joins-sarvam/|Sashikumar Sreedharan joins Sarvam as President and Chief Business Officer",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-11-09",
+  "title": "Sashikumar Sreedharan joins Sarvam as President and Chief Business Officer",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sashikumar-sreedharan-joins-sarvam/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-prism/|Introducing Sarvam Prism",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-11-03",
+  "title": "Introducing Sarvam Prism",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-prism/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-hq-ids-mou/|Sarvam and HQ IDS establish joint framework for AI adoption across the Army, Navy and Air Force",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-10-27",
+  "title": "Sarvam and HQ IDS establish joint framework for AI adoption across the Army, Navy and Air Force",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-hq-ids-mou/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/knowledge-fabric-enterprise-agents/|How we built the knowledge fabric for enterprise agents",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-10-26",
+  "title": "How we built the knowledge fabric for enterprise agents",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/knowledge-fabric-enterprise-agents/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/bulbul-v4-flash/|Introducing Bulbul V4 Flash",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-10-13",
+  "title": "Introducing Bulbul V4 Flash",
+  "summary": "Expressive. Native. Real-time.",
+  "url": "https://www.sarvam.ai/blogs/bulbul-v4-flash/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/introducing-saaras-v4/|Introducing Saaras V4",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-09-25",
+  "title": "Introducing Saaras V4",
+  "summary": "The Next Leap in ASR for a Multilingual World",
+  "url": "https://www.sarvam.ai/blogs/introducing-saaras-v4/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-vision-2-1/|Sarvam Vision 2.1: Pushing the Pareto frontier of document intelligence",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-09-24",
+  "title": "Sarvam Vision 2.1: Pushing the Pareto frontier of document intelligence",
+  "summary": "Achieves state-of-the-art on global and Indic benchmarks with new capabilities for structured extraction and Indic handwritten recognition",
+  "url": "https://www.sarvam.ai/blogs/sarvam-vision-2-1/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/indic-diarbench/|Indic DiarBench: A Joint Diarization-ASR Benchmark Dataset for Indian Languages",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-08-11",
+  "title": "Indic DiarBench: A Joint Diarization-ASR Benchmark Dataset for Indian Languages",
+  "summary": "The first open benchmark dataset for joint ASR and speaker diarization across all 22 scheduled Indian languages.",
+  "url": "https://www.sarvam.ai/blogs/indic-diarbench/"
+ },
+ {
+  "id": "https://www.sarvam.ai/epoch/summary/|Everything we announced at Sarvam Epoch",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-08-07",
+  "title": "Everything we announced at Sarvam Epoch",
+  "summary": "New models, Sarvam Inference, Indus agents, Sarvam Code, and more from the first edition of Sarvam Epoch in Bengaluru.",
+  "url": "https://www.sarvam.ai/epoch/summary/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/introducing-sarvam-circle/|Introducing Sarvam Circle",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-08-05",
+  "title": "Introducing Sarvam Circle",
+  "summary": "Bringing India's frontier AI to every institution",
+  "url": "https://www.sarvam.ai/blogs/introducing-sarvam-circle/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/evaluating-indian-language-asr/|Evaluating Indian Language ASR",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-04-02",
+  "title": "Evaluating Indian Language ASR",
+  "summary": "A practical guide to layered Indic ASR evaluation: LLM-WER and LLM-CER, Intent and Entity scores, COMET, and open-source evaluation frameworks.",
+  "url": "https://www.sarvam.ai/blogs/evaluating-indian-language-asr/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-30b-105b/|Open-Sourcing Sarvam 30B and 105B",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-03-06",
+  "title": "Open-Sourcing Sarvam 30B and 105B",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-30b-105b/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/introducing-indus/|Introducing Indus",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-20",
+  "title": "Introducing Indus",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/introducing-indus/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-akshar/|Introducing Sarvam Akshar",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-15",
+  "title": "Introducing Sarvam Akshar",
+  "summary": "A document intelligence workbench built on Sarvam Vision, enabling grounded reasoning, layout-aware extraction, and automated proofreading.",
+  "url": "https://www.sarvam.ai/blogs/sarvam-akshar/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-edge/|Announcing Sarvam Edge",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-14",
+  "title": "Announcing Sarvam Edge",
+  "summary": "Powering on-device intelligence",
+  "url": "https://www.sarvam.ai/blogs/sarvam-edge/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-studio/|Introducing Sarvam Studio",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-13",
+  "title": "Introducing Sarvam Studio",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-studio/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/asr/|Introducing Saaras V3",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-11",
+  "title": "Introducing Saaras V3",
+  "summary": "Built for the Way India Speaks",
+  "url": "https://www.sarvam.ai/blogs/asr/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/introducing-sarvam-arya/|Introducing Sarvam Arya",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-10",
+  "title": "Introducing Sarvam Arya",
+  "summary": "Agent orchestration stack for production-grade agents",
+  "url": "https://www.sarvam.ai/blogs/introducing-sarvam-arya/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/partnerships-with-indian-states/|Sarvam Announces Sovereign AI Partnerships with Indian States",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-09",
+  "title": "Sarvam Announces Sovereign AI Partnerships with Indian States",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/partnerships-with-indian-states/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/bulbul-v3/|Introducing Bulbul V3: Natural. Expressive. Production-ready.",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-07",
+  "title": "Introducing Bulbul V3: Natural. Expressive. Production-ready.",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/bulbul-v3/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-vision/|Sarvam Vision",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-05",
+  "title": "Sarvam Vision",
+  "summary": "Leading performance on global benchmarks; best-in-class accuracy for Indian languages.",
+  "url": "https://www.sarvam.ai/blogs/sarvam-vision/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-audio/|Sarvam Audio: Speech Recognition beyond Transcription",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-03",
+  "title": "Sarvam Audio: Speech Recognition beyond Transcription",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-audio/"
+ },
+ {
+  "id": "https://www.sarvam.ai/blogs/sarvam-dub/|Sarvam Dub: State-of-the-Art Dubbing for Indian Languages",
+  "lab": "sarvam",
+  "kind": "news",
+  "date": "2026-02-01",
+  "title": "Sarvam Dub: State-of-the-Art Dubbing for Indian Languages",
+  "summary": null,
+  "url": "https://www.sarvam.ai/blogs/sarvam-dub/"
+ }
+]

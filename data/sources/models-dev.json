@@ -1698,5 +1698,20 @@
   "reasoning": true,
   "input": 0.8,
   "output": 3.1
+ },
+ {
+  "id": "sarvam-105b",
+  "name": "Sarvam-105B",
+  "lab": "sarvam",
+  "released": "2026-02-18",
+  "openWeights": true,
+  "context": 128000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 0.10638298,
+  "output": 0.26595745
  }
 ]

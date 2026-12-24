@@ -20,6 +20,8 @@
    "output": 20
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -83,6 +85,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -148,6 +152,8 @@
    "output": 7.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -232,6 +238,8 @@
    "output": 0.6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -287,6 +295,8 @@
    "output": 0.3
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -341,6 +351,8 @@
    "output": 0.6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -388,6 +400,8 @@
    "output": 40
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -474,6 +488,8 @@
    "output": 0.35
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -545,6 +561,8 @@
    "output": 0.36
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -610,6 +628,8 @@
    "output": 3.1
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -668,6 +688,8 @@
    "output": 4.4
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -735,6 +757,8 @@
    "output": 15
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -819,6 +843,8 @@
    "output": 40
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -903,6 +929,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -988,6 +1016,8 @@
    "output": 4.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1061,6 +1091,8 @@
    "output": 7.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1147,6 +1179,8 @@
    "output": 20
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1231,6 +1265,8 @@
    "output": 40
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1317,6 +1353,8 @@
    "output": 0.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1376,6 +1414,8 @@
    "output": 5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1460,6 +1500,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "models.dev",
@@ -1528,6 +1570,8 @@
    "output": 0.6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1572,6 +1616,8 @@
    "output": 20
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1640,6 +1686,8 @@
    "output": 0.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1724,6 +1772,8 @@
    "output": 2.1
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1796,6 +1846,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1880,6 +1932,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -1964,6 +2018,8 @@
    "output": 20
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2048,6 +2104,8 @@
    "output": 0.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2132,6 +2190,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2216,6 +2276,8 @@
    "output": 6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2297,6 +2359,8 @@
    "output": 1.25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2339,6 +2403,8 @@
    "output": 50
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2429,6 +2495,8 @@
    "output": 7.5,
    "from": "2027-01-01"
   },
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2515,6 +2583,8 @@
    "output": 4.25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2583,6 +2653,8 @@
    "output": 50
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2662,6 +2734,8 @@
    "output": 0.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2730,6 +2804,8 @@
    "output": 0.47
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2776,6 +2852,8 @@
    "output": 4.4
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2848,6 +2926,8 @@
    "output": 1.98
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -2926,6 +3006,8 @@
    "output": 6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3008,6 +3090,8 @@
    "output": 4.25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3077,6 +3161,8 @@
    "output": 6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3151,6 +3237,8 @@
    "output": 25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3237,6 +3325,8 @@
    "output": 2.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3321,6 +3411,8 @@
    "output": 7.5,
    "from": "2027-01-01"
   },
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3405,6 +3497,8 @@
    "output": 15
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "models.dev",
@@ -3473,6 +3567,8 @@
    "output": 0.13
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3538,6 +3634,8 @@
    "output": 1.2
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3618,6 +3716,8 @@
    "output": 30
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3698,6 +3798,8 @@
    "output": 12
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3778,6 +3880,8 @@
    "output": 6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3858,6 +3962,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -3940,6 +4046,8 @@
    "output": 4.4
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4000,7 +4108,7 @@
   "name": "North Mini Code",
   "released": "2026-06-09",
   "openWeights": true,
-  "weightsUrl": null,
+  "weightsUrl": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0",
   "context": 256000,
   "maxOutput": 64000,
   "inputs": [
@@ -4009,6 +4117,8 @@
   "reasoning": true,
   "price": null,
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [],
   "priceCheck": "none",
   "epoch": null,
@@ -4038,6 +4148,8 @@
    "output": 50
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4122,6 +4234,8 @@
    "output": 1.6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4196,6 +4310,8 @@
    "output": 1.2
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4258,6 +4374,8 @@
    "output": 25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4340,6 +4458,8 @@
    "output": 7.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4407,6 +4527,8 @@
   "reasoning": true,
   "price": null,
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [],
   "priceCheck": "none",
   "epoch": null,
@@ -4438,6 +4560,8 @@
    "output": 1.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4507,6 +4631,8 @@
    "output": 1.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4578,6 +4704,8 @@
    "output": 30
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4662,6 +4790,8 @@
    "output": 180
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4727,6 +4857,8 @@
    "output": 3.6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4786,6 +4918,8 @@
    "output": 2.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4843,6 +4977,8 @@
    "output": 2.25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4902,6 +5038,8 @@
    "output": 25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -4988,6 +5126,8 @@
    "output": 4.25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5054,6 +5194,8 @@
    "output": 4.4
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5124,6 +5266,8 @@
   "reasoning": true,
   "price": null,
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [],
   "priceCheck": "none",
   "epoch": null,
@@ -5149,6 +5293,8 @@
   "reasoning": true,
   "price": null,
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [],
   "priceCheck": "none",
   "epoch": {
@@ -5201,6 +5347,8 @@
    "output": 3
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5280,6 +5428,8 @@
    "output": 4.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5364,6 +5514,8 @@
    "output": 0.6
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5408,6 +5560,8 @@
    "output": 4
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "models.dev",
@@ -5444,6 +5598,8 @@
    "output": 2.5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5515,6 +5671,8 @@
    "output": 15
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5598,6 +5756,8 @@
    "output": 180
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5671,6 +5831,8 @@
    "output": 12
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5712,6 +5874,57 @@
   }
  },
  {
+  "id": "sarvam-105b",
+  "slug": "sarvam-105b",
+  "lab": "sarvam",
+  "name": "Sarvam-105B",
+  "released": "2026-02-18",
+  "openWeights": true,
+  "weightsUrl": "https://huggingface.co/sarvamai/sarvam-105b-1711",
+  "context": 128000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "price": {
+   "input": 0.108,
+   "output": 0.269
+  },
+  "upcomingPrice": null,
+  "localPrice": {
+   "currency": "INR",
+   "input": 10,
+   "output": 25
+  },
+  "priceNote": "Introductory price through the end of 2026",
+  "priceReadings": [
+   {
+    "source": "official",
+    "url": "https://docs.sarvam.ai/api/getting-started/pricing",
+    "input": 0.108,
+    "output": 0.269,
+    "local": {
+     "currency": "INR",
+     "input": 10,
+     "output": 25
+    }
+   },
+   {
+    "source": "models.dev",
+    "url": "https://models.dev",
+    "input": 0.10638298,
+    "output": 0.26595745
+   }
+  ],
+  "priceCheck": "confirmed",
+  "epoch": null,
+  "arena": null,
+  "coding": null,
+  "tests": {},
+  "announcement": null
+ },
+ {
   "id": "claude-sonnet-4-6",
   "slug": "claude-sonnet-4-6",
   "lab": "anthropic",
@@ -5732,6 +5945,8 @@
    "output": 15
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5808,6 +6023,8 @@
    "output": 3.2
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5870,6 +6087,8 @@
    "output": 25
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -5949,6 +6168,8 @@
   "reasoning": true,
   "price": null,
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [],
   "priceCheck": "none",
   "epoch": null,
@@ -5992,6 +6213,8 @@
    "output": 0.4
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6032,6 +6255,8 @@
    "output": 2.2
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6102,6 +6327,8 @@
    "output": 3
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6153,6 +6380,8 @@
    "output": 14
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6236,6 +6465,8 @@
    "output": 168
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6295,6 +6526,8 @@
    "output": 0.2
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "models.dev",
@@ -6331,6 +6564,8 @@
    "output": 0.1
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "models.dev",
@@ -6367,6 +6602,8 @@
    "output": 0.15
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "models.dev",
@@ -6403,6 +6640,8 @@
    "output": 5
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6475,6 +6714,8 @@
    "output": 2.2
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6524,6 +6765,8 @@
    "output": 10
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "models.dev",
@@ -6558,6 +6801,8 @@
    "output": 2.2
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6607,6 +6852,8 @@
    "output": 1.1
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
@@ -6653,6 +6900,8 @@
   "reasoning": true,
   "price": null,
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [],
   "priceCheck": "none",
   "epoch": null,
@@ -6684,6 +6933,8 @@
    "output": 0.4
   },
   "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
   "priceReadings": [
    {
     "source": "official",
