@@ -8,7 +8,7 @@ export const contentType = "image/png";
 export const alt = "Frontier AI Index: every frontier model, checked at the source";
 
 /** The dark theme's lab colours; image rendering can't read CSS variables. */
-const COLOR: Record<LabId, string> = {"openai": "#2bb894", "anthropic": "#e68f72", "google": "#6ba1ff", "xai": "#f4f5f7", "meta": "#4b78e6", "mistral": "#ffb627", "deepseek": "#35c4e6", "qwen": "#a183f7", "moonshot": "#9aa3b0", "zai": "#c08f62", "minimax": "#f0609c", "cohere": "#a3c454"};
+const COLOR: Record<LabId, string> = {"openai": "#2bb894", "anthropic": "#e68f72", "google": "#6ba1ff", "xai": "#f4f5f7", "meta": "#4b78e6", "mistral": "#ffb627", "deepseek": "#35c4e6", "qwen": "#a183f7", "moonshot": "#9aa3b0", "zai": "#c08f62", "minimax": "#f0609c", "cohere": "#a3c454", "sarvam": "#ff6b5e"};
 
 /** The share image is the site's own chart: the best score so far, drawn from live data. */
 export default function Image() {

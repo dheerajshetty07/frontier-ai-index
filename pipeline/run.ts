@@ -51,7 +51,7 @@ const official = Object.fromEntries(
   SOURCES.filter((s) => s.id.startsWith("price-")).map((s) => [s.id.slice(6) as LabId, { url: s.url, rows: stored<never>(s.id) }]),
 );
 const before = read<Model[]>("models.json", []);
-const models = deriveModels({ catalogue: stored("models-dev"), router: stored("openrouter"), official, epoch: stored("epoch"), arena: stored("arena"), coding: stored("arena-coding"), tests: stored("epoch-tests"), news });
+const models = deriveModels({ catalogue: stored("models-dev"), router: stored("openrouter"), official, epoch: stored("epoch"), arena: stored("arena"), coding: stored("arena-coding"), tests: stored("epoch-tests"), inrPerUsd: stored<{ inrPerUsd: number }>("exchange-rate")[0]?.inrPerUsd ?? null, news });
 if (!models.length) throw new Error("No models derived; leaving published data untouched");
 
 const changes = priceChanges(before, models, today);

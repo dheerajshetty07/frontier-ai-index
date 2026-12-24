@@ -1,6 +1,6 @@
 # Frontier AI Index
 
-Launches, prices and capability scores for current AI models from 12 labs, read from the labs' own pages and refreshed every six hours.
+Launches, prices and capability scores for current AI models from 13 labs, read from the labs' own pages and refreshed every six hours.
 
 Most model trackers copy each other. This one reads each lab's price page, compares it with two independent catalogues, and shows you where every figure came from, including when sources disagree.
 
@@ -61,6 +61,7 @@ npm test
 
 - Capability scores and science, maths and fact tests: [Epoch AI](https://epoch.ai/benchmarks), CC BY 4.0
 - Overall and coding ratings from Arena: [LMArena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), CC BY 4.0
+- Exchange rate: European Central Bank
 - Model details: [models.dev](https://models.dev), MIT
 
 This project is independent and not affiliated with any lab.

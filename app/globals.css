@@ -29,6 +29,7 @@
   --lab-zai: #8a5a32;
   --lab-minimax: #d92c78;
   --lab-cohere: #5f7f1f;
+  --lab-sarvam: #b3261e;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -53,6 +54,7 @@
   --lab-zai: #c08f62;
   --lab-minimax: #f0609c;
   --lab-cohere: #a3c454;
+  --lab-sarvam: #ff6b5e;
 }
 
 @theme inline {

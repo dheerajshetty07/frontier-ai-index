@@ -34,6 +34,8 @@ Help people who choose, build with or follow AI models answer three questions: w
 3. Without a lab reading, two agreeing catalogues beat one, and the page says which.
 4. The standard first-tier price is used: no caching, batch, long-context or regional rates. DeepSeek uses its off-peak rate, and Qwen its international rate.
 
+5. Prices in another currency are converted at the European Central Bank's daily rate, with the printed price shown beside them. Converted prices agree with a catalogue when they are within 5%.
+
 ## Performance rules
 
 1. Only independent results count, never a lab's own claims.

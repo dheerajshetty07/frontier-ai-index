@@ -13,7 +13,7 @@ export default function Page() {
     <>
       <h1>Compare models side by side</h1>
       <p className="mb-8 mt-4 max-w-[62ch] text-lg text-soft">See how models perform in independent tests, and what that performance costs.</p>
-      <Compare start={start} models={models.map(({ id, slug, lab, name, released, price, priceCheck, epoch, coding, tests, context, maxOutput, openWeights }) => ({ id, slug, lab, name, released, price, priceCheck, epoch, coding, tests, context, maxOutput, openWeights }))} />
+      <Compare start={start} models={models.map(({ id, slug, lab, name, released, price, priceCheck, localPrice, priceNote, epoch, coding, tests, context, maxOutput, openWeights }) => ({ id, slug, lab, name, released, price, priceCheck, localPrice, priceNote, epoch, coding, tests, context, maxOutput, openWeights }))} />
     </>
   );
 }

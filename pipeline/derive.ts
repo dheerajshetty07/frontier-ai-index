@@ -4,8 +4,12 @@ import type { CatalogueModel, NamedScore, RouterModel } from "./sources.ts";
 import type { OfficialPrice } from "./prices.ts";
 import { key } from "./text.ts";
 
-const same = (a: { input: number; output: number }, b: { input: number; output: number }) =>
-  Math.abs(a.input - b.input) < 0.0005 && Math.abs(a.output - b.output) < 0.0005;
+type Rate = Pick<PriceReading, "input" | "output" | "local">;
+/** Converted prices agree within 5%, because every source converts at its own exchange rate. */
+const same = (a: Rate, b: Rate) => {
+  const near = (x: number, y: number) => Math.abs(x - y) < (a.local || b.local ? 0.05 * Math.max(x, y) : 0.0005);
+  return near(a.input, b.input) && near(a.output, b.output);
+};
 
 export function checkPrice(readings: PriceReading[]): PriceCheck {
   const official = readings.find((r) => r.source === "official");
@@ -52,6 +56,8 @@ export type Inputs = {
   arena: NamedScore[];
   coding: NamedScore[];
   tests: TestResult[];
+  /** Null until the first successful read; rupee prices are left out without it. */
+  inrPerUsd: number | null;
   news: NewsItem[];
 };
 
@@ -69,6 +75,12 @@ export function deriveModels(x: Inputs): Model[] {
   const coding = best(x.coding);
   const tests = new Map(x.tests.map((t) => [`${t.test}|${key(t.name)}`, t]));
 
+  const listed = new Set(x.catalogue.map((c) => key(c.name)));
+  /** Newest upload under this name, or a dated checkpoint of it ("sarvam-105b-1711") that isn't listed as its own model. */
+  const uploaded = (c: CatalogueModel, names: Set<string>) => x.news
+    .filter((n) => n.kind === "weights" && n.lab === c.lab && (names.has(key(n.title)) || (names.has(key(n.title.replace(/-\d{4}$/, ""))) && !listed.has(key(n.title)))))
+    .sort((a, b) => b.date.localeCompare(a.date))[0]?.url ?? null;
+
   return x.catalogue.map((c): Model => {
     const names = new Set([key(c.id), key(c.name)]);
     const page = x.official[c.lab];
@@ -76,7 +88,11 @@ export function deriveModels(x: Inputs): Model[] {
     const routed = x.router.find((r) => r.lab === c.lab && names.has(r.key));
 
     const readings: PriceReading[] = [];
-    if (printed) readings.push({ source: "official", url: page!.url, input: printed.input, output: printed.output });
+    if (printed && !printed.currency) readings.push({ source: "official", url: page!.url, input: printed.input, output: printed.output });
+    if (printed?.currency && x.inrPerUsd) {
+      const usd = (n: number) => Math.round((n / x.inrPerUsd!) * 1e3) / 1e3;
+      readings.push({ source: "official", url: page!.url, input: usd(printed.input), output: usd(printed.output), local: { currency: printed.currency, input: printed.input, output: printed.output } });
+    }
     if (c.input !== null && c.output !== null) readings.push({ source: "models.dev", url: "https://models.dev", input: c.input, output: c.output });
     // For open weights, OpenRouter lists the cheapest third-party host, not the lab.
     if (routed && !c.openWeights) readings.push({ source: "openrouter", url: routed.url, input: routed.input, output: routed.output });
@@ -92,10 +108,10 @@ export function deriveModels(x: Inputs): Model[] {
     });
     return {
       id: c.id, slug: c.id.toLowerCase().replace(/[^a-z0-9.]+/g, "-"), lab: c.lab, name: c.name, released: c.released,
-      openWeights: c.openWeights, weightsUrl: routed?.weights ? `https://huggingface.co/${routed.weights}` : null,
+      openWeights: c.openWeights, weightsUrl: routed?.weights ? `https://huggingface.co/${routed.weights}` : uploaded(c, names),
       context: c.context, maxOutput: c.maxOutput, inputs: c.inputs, reasoning: c.reasoning,
       price: readings[0] ? { input: readings[0].input, output: readings[0].output } : null,
-      upcomingPrice: printed?.next ?? null,
+      upcomingPrice: printed?.next ?? null, localPrice: readings[0]?.local ?? null, priceNote: printed?.note ?? null,
       priceReadings: readings, priceCheck: checkPrice(readings),
       epoch: e ? { value: e.value, low: e.low, high: e.high } : null,
       arena: a ? { value: a.value, low: a.low, high: a.high, variant: a.name } : null,
@@ -106,13 +122,16 @@ export function deriveModels(x: Inputs): Model[] {
   }).sort((a, b) => b.released.localeCompare(a.released) || a.name.localeCompare(b.name));
 }
 
+/** A lab that charges in rupees hasn't changed its price because the exchange rate moved. */
+const unchanged = (a: PriceReading, b: PriceReading) => (a.local && b.local ? a.local.input === b.local.input && a.local.output === b.local.output : same(a, b));
+
 /** Only like-for-like readings count. A better source appearing is not a price change. */
 export function priceChanges(before: Model[], after: Model[], date: string): PriceChange[] {
   const old = new Map(before.map((m) => [m.id, m]));
   return after.flatMap((m) => {
     const was = old.get(m.id)?.priceReadings[0];
     const now = m.priceReadings[0];
-    if (!was || !now || was.source !== now.source || same(was, now)) return [];
+    if (!was || !now || was.source !== now.source || unchanged(was, now)) return [];
     return [{
       modelId: m.id, lab: m.lab, name: m.name, date, source: now.source, url: now.url,
       before: { input: was.input, output: was.output }, after: { input: now.input, output: now.output },

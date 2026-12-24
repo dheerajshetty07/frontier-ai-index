@@ -1,5 +1,7 @@
 export const money = (n: number) => `$${n >= 1 ? (Number.isInteger(n) ? n : n.toFixed(2)) : String(Number(n.toFixed(4))).replace(/^(0\.\d)$/, "$10")}`;
 
+export const rupees = (n: number) => `₹${Number.isInteger(n) ? n : n.toFixed(2)}`;
+
 /** Chart coordinates, rounded so server and browser always agree. */
 export const px = (n: number) => Math.round(n * 10) / 10;
 

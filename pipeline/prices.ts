@@ -1,9 +1,9 @@
 import { parse } from "node-html-parser";
-import type { Price, UpcomingPrice } from "../lib/types.ts";
+import type { LocalPrice, Price, UpcomingPrice } from "../lib/types.ts";
 import { day, dollars, plain, unmark } from "./text.ts";
 
 /** One price as printed on a lab's own page, under the name the lab uses. */
-export type OfficialPrice = Price & { model: string; next?: UpcomingPrice };
+export type OfficialPrice = Price & { model: string; next?: UpcomingPrice; currency?: LocalPrice["currency"]; note?: string };
 
 const cells = (line: string) => line.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map(unmark);
 
@@ -112,4 +112,28 @@ export function qwen(html: string): OfficialPrice[] {
     const d = dollars(c.slice(at + 1).join(" "));
     return at > 0 && model && d.length >= 2 ? [{ model, input: d[0], output: d[1] }] : [];
   }));
+}
+
+/** Sarvam: prices in rupees. Only its own models, not the ones it hosts for others. */
+export function sarvam(md: string): OfficialPrice[] {
+  const own = md.split(/^### Sarvam models$/m)[1]?.split(/^#{2,3} /m)[0] ?? "";
+  const until = md.match(/Introductory pricing.*?through the (end of 20\d\d)/s)?.[1];
+  const rupee = (s = "") => { const m = s.match(/^₹(\d+(?:\.\d+)?)$/); return m ? Number(m[1]) : null; };
+  return own.split("\n").flatMap((line) => {
+    const model = line.match(/`(sarvam-[\w.-]+)`/)?.[1];
+    if (!model || !line.startsWith("|")) return [];
+    const [, a, , b, status = ""] = cells(line);
+    const input = rupee(a), output = rupee(b);
+    if (!input || !output) return [];
+    const intro = /introductory/i.test(status);
+    return [{ model, input, output, currency: "INR" as const, ...(intro && { note: `Introductory price${until ? ` through the ${until}` : ""}` }) }];
+  });
+}
+
+/** Rupees per US dollar, from the European Central Bank's daily rates against the euro. */
+export function exchangeRate(xml: string): { date: string; inrPerUsd: number }[] {
+  const date = xml.match(/time='(\d{4}-\d{2}-\d{2})'/)?.[1];
+  const rate = (c: string) => Number(xml.match(new RegExp(`currency='${c}' rate='([\\d.]+)'`))?.[1]);
+  const inrPerUsd = rate("INR") / rate("USD");
+  return date && inrPerUsd > 0 ? [{ date, inrPerUsd: Math.round(inrPerUsd * 1e4) / 1e4 }] : [];
 }

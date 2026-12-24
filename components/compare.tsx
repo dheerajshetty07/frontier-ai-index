@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { cost, type Usage } from "@/lib/compare";
-import { bigMoney, date, tokens } from "@/lib/format";
+import { bigMoney, date, rupees, tokens } from "@/lib/format";
 import { LABS, labById } from "@/lib/labs";
 import { MEASURES, leaders, type Measure } from "@/lib/measures";
 import type { Model } from "@/lib/types";
@@ -11,7 +11,7 @@ import { labColor } from "./lab-key";
 import { Money } from "./price";
 import { ValueChart } from "./value-chart";
 
-type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "price" | "priceCheck" | "epoch" | "coding" | "tests" | "context" | "maxOutput" | "openWeights">;
+type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "price" | "priceCheck" | "localPrice" | "priceNote" | "epoch" | "coding" | "tests" | "context" | "maxOutput" | "openWeights">;
 const MAX = 4;
 
 export function Compare({ models, start }: { models: M[]; start: string[] }) {
@@ -78,8 +78,8 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
           {MEASURES.map((k) => <MeasureRow key={k.id} k={k} chosen={chosen} all={models} />)}
 
           <h2 className="pb-2 pt-8">Price</h2>
-          <Row name="Input" about="Per million tokens">{chosen.map((m) => <Cell key={m.id}>{m.price ? <Money value={m.price.input} check={m.priceCheck} /> : <Missing>No API price</Missing>}</Cell>)}</Row>
-          <Row name="Output" about="Per million tokens">{chosen.map((m) => <Cell key={m.id}>{m.price ? <Money value={m.price.output} check={m.priceCheck} /> : <Missing>No API price</Missing>}</Cell>)}</Row>
+          <Row name="Input" about="Per million tokens">{chosen.map((m) => <Cell key={m.id}>{m.price ? <><Money value={m.price.input} check={m.priceCheck} />{m.localPrice && <Small>{rupees(m.localPrice.input)}</Small>}{m.priceNote && <Small>{m.priceNote}</Small>}</> : <Missing>No API price</Missing>}</Cell>)}</Row>
+          <Row name="Output" about="Per million tokens">{chosen.map((m) => <Cell key={m.id}>{m.price ? <><Money value={m.price.output} check={m.priceCheck} />{m.localPrice && <Small>{rupees(m.localPrice.output)}</Small>}</> : <Missing>No API price</Missing>}</Cell>)}</Row>
           <Row name="Your month" about={`${usage.input} million in, ${usage.output} million out`}>{chosen.map((m) => <Cell key={m.id}>{m.price ? <strong>{bigMoney(cost(m.price, usage))}</strong> : <Missing>Unknown</Missing>}</Cell>)}</Row>
 
           <h2 className="pb-2 pt-8">Details</h2>
@@ -108,6 +108,7 @@ const Row = ({ name, about, children }: { name: string; about?: React.ReactNode;
   </div>
 );
 const Cell = ({ children }: { children: React.ReactNode }) => <div role="cell">{children}</div>;
+const Small = ({ children }: { children: React.ReactNode }) => <span className="mt-1 block text-sm text-soft">{children}</span>;
 const Missing = ({ children }: { children: React.ReactNode }) => <span className="text-sm text-soft">{children}</span>;
 
 function MeasureRow({ k, chosen, all }: { k: Measure; chosen: M[]; all: M[] }) {

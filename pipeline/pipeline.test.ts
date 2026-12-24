@@ -125,3 +125,34 @@ unknown,0.99,0.01,
 opus-5-6_max,,0.01,`;
   assert.deepEqual(epochResults("math", results, metadata), [{ test: "math", name: "Claude Opus 5.6", setting: "opus-5-6_max", value: 90, low: 70.4, high: 100, url: null }]);
 });
+
+test("Sarvam: its own rupee prices only, with the introductory note", () => {
+  const md = `> **Introductory pricing** applies to \`sarvam-105b\` through the end of 2026.
+
+### Sarvam models
+
+| Model | Input | Cached input | Output | Status |
+| --- | ---: | ---: | ---: | --- |
+| Sarvam 105B (\`sarvam-105b\`) | ₹10 | ₹0.25 | ₹25 | Serverless · <mark>Introductory pricing</mark> |
+| Sarvam Prism (\`sarvam-prism\`) | ₹4 | — | ₹0 | Serverless |
+
+### Open-weight models
+
+| GLM-5.3 (\`glm5.3\`) | ₹126 | ₹20 | ₹390 | Serverless |`;
+  assert.deepEqual(prices.sarvam(md), [{ model: "sarvam-105b", input: 10, output: 25, currency: "INR", note: "Introductory price through the end of 2026" }]);
+});
+
+test("exchange rate: rupees per dollar, or nothing when a rate is missing", () => {
+  const xml = (usd: string) => `<Cube time='2026-12-23'>${usd}<Cube currency='INR' rate='99.0'/></Cube>`;
+  assert.deepEqual(prices.exchangeRate(xml("<Cube currency='USD' rate='1.1'/>")), [{ date: "2026-12-23", inrPerUsd: 90 }]);
+  assert.deepEqual(prices.exchangeRate(xml("")), []);
+});
+
+test("an exchange rate move is not a price change or a conflict", () => {
+  const inr = (rate: number, input = 10): PriceReading => ({ source: "official", url: "", input: input / rate, output: 25 / rate, local: { currency: "INR", input, output: 25 } });
+  const m = (p: PriceReading) => [{ id: "x", lab: "sarvam", name: "X", priceReadings: [p] } as unknown as Model];
+  assert.equal(priceChanges(m(inr(93)), m(inr(80)), "2026-12-24").length, 0);
+  assert.equal(priceChanges(m(inr(93)), m(inr(93, 10.2)), "2026-12-24").length, 1);
+  assert.equal(checkPrice([inr(92.85), r("models.dev", 0.1064, 0.266)]), "confirmed");
+  assert.equal(checkPrice([inr(92.85), r("models.dev", 0.2, 0.5)]), "conflict");
+});

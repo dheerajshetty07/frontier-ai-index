@@ -157,11 +157,15 @@ export const SOURCES: Source[] = [
   official("zai", "https://docs.z.ai/guides/overview/pricing", "https://docs.z.ai/guides/overview/pricing.md", prices.markdownTables),
   official("minimax", "https://platform.minimax.io/docs/pricing/overview", "https://platform.minimax.io/docs/pricing/overview.md", prices.markdownTables),
 
+  official("sarvam", "https://docs.sarvam.ai/api/getting-started/pricing", "https://docs.sarvam.ai/api/getting-started/pricing.md", prices.sarvam),
+  { id: "exchange-rate", name: "European Central Bank rates", url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", provides: "Rupee to dollar rate", collect: async () => prices.exchangeRate(await text("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")) },
+
   feed("openai", "openai", "OpenAI news", "https://openai.com/news", "Announcements", async () => news.rss(await text("https://openai.com/news/rss.xml"), "openai")),
   feed("anthropic", "anthropic", "Anthropic newsroom", "https://www.anthropic.com/news", "Announcements", async () => pages.anthropic(await text("https://www.anthropic.com/news"))),
   feed("google", "deepmind", "Google DeepMind blog", "https://deepmind.google/blog/", "Announcements", async () => news.rss(await text("https://deepmind.google/blog/rss.xml"), "google")),
   feed("mistral", "mistral", "Mistral news", "https://mistral.ai/news", "Announcements", async () => news.rss(await text("https://mistral.ai/rss.xml"), "mistral")),
   feed("meta", "meta", "AI at Meta blog", "https://ai.meta.com/blog/", "Announcements", async () => pages.metaBlog(await text("https://ai.meta.com/blog/"))),
+  feed("sarvam", "sarvam", "Sarvam AI blog", "https://www.sarvam.ai/blogs", "Announcements", async () => news.rss(await text("https://www.sarvam.ai/rss.xml"), "sarvam")),
   feed("anthropic", "claude-api", "Claude release notes", "https://platform.claude.com/docs/en/release-notes/overview", "API changes", async () =>
     news.changelog(await text("https://platform.claude.com/docs/en/release-notes/overview.md"), "anthropic", "https://platform.claude.com/docs/en/release-notes/overview")),
   feed("google", "gemini-api", "Gemini API changelog", "https://ai.google.dev/gemini-api/docs/changelog", "API changes", async () =>
@@ -170,5 +174,5 @@ export const SOURCES: Source[] = [
   feed("cohere", "cohere-api", "Cohere release notes", "https://docs.cohere.com/changelog", "API changes", async () => news.rss(await text("https://docs.cohere.com/changelog.rss"), "cohere", "api")),
   weights("openai", "openai"), weights("google", "google"), weights("meta", "meta-models"), weights("mistral", "mistralai"),
   weights("deepseek", "deepseek-ai"), weights("qwen", "Qwen"), weights("moonshot", "moonshotai"), weights("zai", "zai-org"),
-  weights("minimax", "MiniMaxAI"), weights("cohere", "CohereLabs"),
+  weights("minimax", "MiniMaxAI"), weights("cohere", "CohereLabs"), weights("sarvam", "sarvamai"),
 ];

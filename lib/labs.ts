@@ -25,6 +25,7 @@ export const LABS: Lab[] = [
   { id: "moonshot", name: "Moonshot AI", country: "China", site: "https://www.moonshot.ai", catalogue: "moonshotai", router: "moonshotai", owns: /^kimi/i },
   { id: "zai", name: "Z.ai", country: "China", site: "https://z.ai", catalogue: "zai", router: "z-ai", owns: /^glm/i },
   { id: "minimax", name: "MiniMax", country: "China", site: "https://www.minimax.io", catalogue: "minimax", router: "minimax", owns: /^minimax/i },
+  { id: "sarvam", name: "Sarvam AI", country: "India", site: "https://www.sarvam.ai", catalogue: "sarvam", router: "sarvamai", owns: /^sarvam-\d+b(?!.*conversations)/i },
 ];
 
 export const labById = Object.fromEntries(LABS.map((l) => [l.id, l])) as Record<LabId, Lab>;
@@ -32,6 +33,6 @@ export const labById = Object.fromEntries(LABS.map((l) => [l.id, l])) as Record<
 const ORGANISATIONS: [RegExp, LabId][] = [
   [/openai/i, "openai"], [/anthropic/i, "anthropic"], [/google/i, "google"], [/xai/i, "xai"], [/meta/i, "meta"],
   [/mistral/i, "mistral"], [/cohere/i, "cohere"], [/deepseek/i, "deepseek"], [/alibaba|qwen/i, "qwen"],
-  [/moonshot/i, "moonshot"], [/z\.?ai|zhipu/i, "zai"], [/minimax/i, "minimax"],
+  [/moonshot/i, "moonshot"], [/z\.?ai|zhipu/i, "zai"], [/minimax/i, "minimax"], [/sarvam/i, "sarvam"],
 ];
 export const labForOrganisation = (org: string) => ORGANISATIONS.find(([re]) => re.test(org))?.[1] ?? null;

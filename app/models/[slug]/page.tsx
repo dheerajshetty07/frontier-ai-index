@@ -5,7 +5,7 @@ import { CHECK_TEXT, InOut, Money } from "@/components/price";
 import { betterValue, successor } from "@/lib/compare";
 import { modelBySlug, models, priceChanges } from "@/lib/data";
 import { labById } from "@/lib/labs";
-import { date, money, tokens } from "@/lib/format";
+import { date, money, rupees, tokens } from "@/lib/format";
 import type { Model, PriceSource } from "@/lib/types";
 import { MEASURES } from "@/lib/measures";
 
@@ -50,6 +50,8 @@ export default async function ModelPage({ params }: Props) {
                     <div key={k} className="flex flex-col-reverse"><dt className="capitalize text-soft">{k}</dt><dd className="text-4xl font-[640] tracking-tight"><Money value={m.price![k]} check={m.priceCheck} /></dd></div>
                   ))}
                 </dl>
+                {m.localPrice && <p className="mt-5">{lab.name} charges in rupees: {rupees(m.localPrice.input)} in and {rupees(m.localPrice.output)} out. The dollar figure moves with the exchange rate.</p>}
+                {m.priceNote && <p className={m.localPrice ? "mt-1" : "mt-5"}>{m.priceNote}.</p>}
                 {m.upcomingPrice && <p className="mt-5">From {date(m.upcomingPrice.from)} this becomes {money(m.upcomingPrice.input)} in and {money(m.upcomingPrice.output)} out.</p>}
                 <h3 className="mt-7 font-semibold">Where we read it</h3>
                 <p className="text-soft">{CHECK_TEXT[m.priceCheck]}.</p>

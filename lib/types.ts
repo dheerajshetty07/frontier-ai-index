@@ -1,15 +1,18 @@
 export type LabId =
   | "openai" | "anthropic" | "google" | "xai" | "meta" | "mistral"
-  | "deepseek" | "qwen" | "moonshot" | "zai" | "minimax" | "cohere";
+  | "deepseek" | "qwen" | "moonshot" | "zai" | "minimax" | "cohere" | "sarvam";
 
 export type Price = { input: number; output: number };
+
+/** The price as printed, when the lab doesn't charge in dollars. */
+export type LocalPrice = Price & { currency: "INR" };
 
 /** A change the lab has already published, with the day it takes effect. */
 export type UpcomingPrice = Price & { from: string };
 
 /** Where a price was read. "official" is the lab's own price page. */
 export type PriceSource = "official" | "models.dev" | "openrouter";
-export type PriceReading = Price & { source: PriceSource; url: string };
+export type PriceReading = Price & { source: PriceSource; url: string; local?: LocalPrice };
 
 /**
  * confirmed   the lab's page and at least one catalogue agree
@@ -42,6 +45,9 @@ export type Model = {
   reasoning: boolean;
   price: Price | null;
   upcomingPrice: UpcomingPrice | null;
+  localPrice: LocalPrice | null;
+  /** The lab's own condition on the price, such as an introductory period. */
+  priceNote: string | null;
   priceReadings: PriceReading[];
   priceCheck: PriceCheck;
   epoch: Score | null;
