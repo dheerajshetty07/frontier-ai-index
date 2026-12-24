@@ -1,0 +1,236 @@
+[
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214|DeepSeek-V4.1-Flash-1214",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-12-12",
+  "title": "DeepSeek-V4.1-Flash-1214",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017|DeepSeek-V4.1-Flash-1017",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-10-17",
+  "title": "DeepSeek-V4.1-Flash-1017",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash|DeepSeek-V4.1-Flash",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-09-10",
+  "title": "DeepSeek-V4.1-Flash",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp|DeepSeek-V4-Flash-Vision-Exp",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-08-31",
+  "title": "DeepSeek-V4-Flash-Vision-Exp",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813|DeepSeek-V4-Pro-0813",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-08-13",
+  "title": "DeepSeek-V4-Pro-0813",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731|DeepSeek-V4-Flash-0731",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-07-31",
+  "title": "DeepSeek-V4-Flash-0731",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dflash_gemma4_12b_block7|dflash_gemma4_12b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dflash_gemma4_12b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dflash_gemma4_12b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dflash_qwen3_14b_block7|dflash_qwen3_14b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dflash_qwen3_14b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_14b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dflash_qwen3_4b_block7|dflash_qwen3_4b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dflash_qwen3_4b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_4b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dflash_qwen3_8b_block7|dflash_qwen3_8b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dflash_qwen3_8b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_8b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dspark_gemma4_12b_block7|dspark_gemma4_12b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dspark_gemma4_12b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dspark_gemma4_12b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dspark_qwen3_14b_block7|dspark_qwen3_14b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dspark_qwen3_14b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dspark_qwen3_14b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dspark_qwen3_4b_block7|dspark_qwen3_4b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dspark_qwen3_4b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dspark_qwen3_4b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/dspark_qwen3_8b_block7|dspark_qwen3_8b_block7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "dspark_qwen3_8b_block7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/dspark_qwen3_8b_block7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/eagle3_gemma4_12b_ttt7|eagle3_gemma4_12b_ttt7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "eagle3_gemma4_12b_ttt7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/eagle3_gemma4_12b_ttt7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/eagle3_qwen3_14b_ttt7|eagle3_qwen3_14b_ttt7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "eagle3_qwen3_14b_ttt7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_14b_ttt7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/eagle3_qwen3_4b_ttt7|eagle3_qwen3_4b_ttt7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "eagle3_qwen3_4b_ttt7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_4b_ttt7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/eagle3_qwen3_8b_ttt7|eagle3_qwen3_8b_ttt7",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-28",
+  "title": "eagle3_qwen3_8b_ttt7",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_8b_ttt7"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-DSpark|DeepSeek-V4-Flash-DSpark",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-27",
+  "title": "DeepSeek-V4-Flash-DSpark",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-DSpark"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-DSpark|DeepSeek-V4-Pro-DSpark",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-06-27",
+  "title": "DeepSeek-V4-Pro-DSpark",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-DSpark"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash|DeepSeek-V4-Flash",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-04-22",
+  "title": "DeepSeek-V4-Flash",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro|DeepSeek-V4-Pro",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-04-22",
+  "title": "DeepSeek-V4-Pro",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2|DeepSeek-OCR-2",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2026-01-27",
+  "title": "DeepSeek-OCR-2",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2|DeepSeek-V3.2",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2025-12-01",
+  "title": "DeepSeek-V3.2",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale|DeepSeek-V3.2-Speciale",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2025-11-28",
+  "title": "DeepSeek-V3.2-Speciale",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale"
+ },
+ {
+  "id": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2|DeepSeek-Math-V2",
+  "lab": "deepseek",
+  "kind": "weights",
+  "date": "2025-11-27",
+  "title": "DeepSeek-Math-V2",
+  "summary": null,
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2"
+ }
+]

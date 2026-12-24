@@ -1,0 +1,173 @@
+[
+ {
+  "id": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark|North-Mini-Code-1.0-dspark",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-12-10",
+  "title": "North-Mini-Code-1.0-dspark",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm|cohere-transcribe-2.0-nano-vllm",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-12-04",
+  "title": "cohere-transcribe-2.0-nano-vllm",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano|cohere-transcribe-2.0-nano",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-12-04",
+  "title": "cohere-transcribe-2.0-nano",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm|cohere-transcribe-2.0-vllm",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-12-04",
+  "title": "cohere-transcribe-2.0-vllm",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0|cohere-transcribe-2.0",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-12-04",
+  "title": "cohere-transcribe-2.0",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/tiny-aya-en-thinker|tiny-aya-en-thinker",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-09-02",
+  "title": "tiny-aya-en-thinker",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/tiny-aya-en-thinker"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/tiny-aya-l2-thinker|tiny-aya-l2-thinker",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-09-02",
+  "title": "tiny-aya-l2-thinker",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/tiny-aya-l2-thinker"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0-w4a16|North-Small-Translate-1.0-w4a16",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-08-14",
+  "title": "North-Small-Translate-1.0-w4a16",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0-w4a16"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0|North-Small-Translate-1.0",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-08-14",
+  "title": "North-Small-Translate-1.0",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct|North-Micro-Vision-Instruct",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-08-10",
+  "title": "North-Micro-Vision-Instruct",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026|cohere-transcribe-arabic-07-2026",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-06-18",
+  "title": "cohere-transcribe-arabic-07-2026",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-w4a16|North-Mini-Code-1.0-w4a16",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-06-16",
+  "title": "North-Mini-Code-1.0-w4a16",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-w4a16"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0|North-Mini-Code-1.0",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-06-05",
+  "title": "North-Mini-Code-1.0",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-w4a4|command-a-plus-05-2026-w4a4",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-05-18",
+  "title": "command-a-plus-05-2026-w4a4",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-w4a4"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026|cohere-transcribe-03-2026",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-03-24",
+  "title": "cohere-transcribe-03-2026",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/tiny-aya-earth|tiny-aya-earth",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-02-13",
+  "title": "tiny-aya-earth",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/tiny-aya-earth"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/tiny-aya-fire|tiny-aya-fire",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-02-13",
+  "title": "tiny-aya-fire",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/tiny-aya-fire"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/tiny-aya-global|tiny-aya-global",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-02-13",
+  "title": "tiny-aya-global",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/tiny-aya-global"
+ },
+ {
+  "id": "https://huggingface.co/CohereLabs/tiny-aya-water|tiny-aya-water",
+  "lab": "cohere",
+  "kind": "weights",
+  "date": "2026-02-13",
+  "title": "tiny-aya-water",
+  "summary": null,
+  "url": "https://huggingface.co/CohereLabs/tiny-aya-water"
+ }
+]

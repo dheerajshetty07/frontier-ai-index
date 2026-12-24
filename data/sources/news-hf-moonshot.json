@@ -1,0 +1,47 @@
+[
+ {
+  "id": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro|Kimi-K3.1-Pro",
+  "lab": "moonshot",
+  "kind": "weights",
+  "date": "2026-11-02",
+  "title": "Kimi-K3.1-Pro",
+  "summary": null,
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+ },
+ {
+  "id": "https://huggingface.co/moonshotai/Kimi-K3|Kimi-K3",
+  "lab": "moonshot",
+  "kind": "weights",
+  "date": "2026-06-13",
+  "title": "Kimi-K3",
+  "summary": null,
+  "url": "https://huggingface.co/moonshotai/Kimi-K3"
+ },
+ {
+  "id": "https://huggingface.co/moonshotai/Kimi-K2.7-Code|Kimi-K2.7-Code",
+  "lab": "moonshot",
+  "kind": "weights",
+  "date": "2026-06-11",
+  "title": "Kimi-K2.7-Code",
+  "summary": null,
+  "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code"
+ },
+ {
+  "id": "https://huggingface.co/moonshotai/Kimi-K2.6|Kimi-K2.6",
+  "lab": "moonshot",
+  "kind": "weights",
+  "date": "2026-04-14",
+  "title": "Kimi-K2.6",
+  "summary": null,
+  "url": "https://huggingface.co/moonshotai/Kimi-K2.6"
+ },
+ {
+  "id": "https://huggingface.co/moonshotai/Kimi-K2.5|Kimi-K2.5",
+  "lab": "moonshot",
+  "kind": "weights",
+  "date": "2026-01-01",
+  "title": "Kimi-K2.5",
+  "summary": null,
+  "url": "https://huggingface.co/moonshotai/Kimi-K2.5"
+ }
+]

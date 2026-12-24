@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-18-2026|Automatic (AUTO) video processing mode",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-18",
+  "title": "Automatic (AUTO) video processing mode",
+  "summary": "Added \"auto\" (media_processing=\"AUTO\" on generateContent) video processing so the server routes short clips through static processing and long videos through agentic processing without client-side duration checks.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-18-2026|Gemini Helium (gemini-helium) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-18",
+  "title": "Gemini Helium (gemini-helium) generally available (GA)",
+  "summary": "Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent).",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026|Gemini Live 1 (gemini-live-1) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-16",
+  "title": "Gemini Live 1 (gemini-live-1) generally available (GA)",
+  "summary": "Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket).",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026|Gemini Live Duplex 1 (gemini-live-duplex-1)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-16",
+  "title": "Gemini Live Duplex 1 (gemini-live-duplex-1)",
+  "summary": "Released Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; available on both the Free and Paid tiers with tiered concurrent-session caps, not for always-on applications).",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026|Live Interactions API (WebRTC and WebSocket)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-16",
+  "title": "Live Interactions API (WebRTC and WebSocket)",
+  "summary": "Added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped ephemeral auth_tokens and…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026|Gemini 4 Argon deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-15",
+  "title": "Gemini 4 Argon deprecation",
+  "summary": "gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026|Gemini Decision 2 (gemini-decision-2)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-15",
+  "title": "Gemini Decision 2 (gemini-decision-2)",
+  "summary": "Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta). Gemini Decision 2 evaluates text, images, video, audio, and PDFs with zero output tokens, returning yes/no (noul) probabilities…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026|Lyria 4 (lyria-4) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-15",
+  "title": "Lyria 4 (lyria-4) generally available (GA)",
+  "summary": "Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026|Lyria RealTime shutdown",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-15",
+  "title": "Lyria RealTime shutdown",
+  "summary": "As announced on December 8, 2026, lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) were shut down.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026|Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-11",
+  "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
+  "summary": "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026|Gemini Omni 1.1 Flash deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-10",
+  "title": "Gemini Omni 1.1 Flash deprecation",
+  "summary": "gemini-omni-1.1-flash is deprecated and is no longer available to select in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash at Gemini Omni 1.2 Flash…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026|Gemini Transcribe 1 (gemini-transcribe-1)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-10",
+  "title": "Gemini Transcribe 1 (gemini-transcribe-1)",
+  "summary": "Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026|Gemini Transcribe Live 1 (gemini-transcribe-live-1)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-10",
+  "title": "Gemini Transcribe Live 1 (gemini-transcribe-live-1)",
+  "summary": "Released Gemini Transcribe Live 1 on the Gemini Live API as a drop-in upgrade from gemini-3.5-transcribe-live.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026|Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-08",
+  "title": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)",
+  "summary": "Released Gemini Nano Banana 3 (gemini-nano-banana-3) on the paid tier (no Free tier) for image generation and editing with the Interactions API and generateContent.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026|Lyria RealTime deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-08",
+  "title": "Lyria RealTime deprecation",
+  "summary": "lyria-realtime-exp is deprecated and will shut down on December 15, 2026. Starting on that date, Lyria RealTime will no longer be available in the Gemini API or Google AI Studio.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026|Managed Agents Dashboard in Google AI Studio",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-08",
+  "title": "Managed Agents Dashboard in Google AI Studio",
+  "summary": "Launched the Managed Agents Dashboard (Observe > Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-04-2026|Durable implicit caching (SSD) for Gemini 4 models",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-04",
+  "title": "Durable implicit caching (SSD) for Gemini 4 models",
+  "summary": "Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-04-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-03-2026|Mid-conversation system instructions (Public Preview)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-03",
+  "title": "Mid-conversation system instructions (Public Preview)",
+  "summary": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-03-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-02-2026|Gemini 4 Live (gemini-4-live)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-02",
+  "title": "Gemini 4 Live (gemini-4-live)",
+  "summary": "Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper background reasoning on one endpoint.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-02-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-02-2026|Gemini 4 Live Translate (gemini-4-live-translate)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-02",
+  "title": "Gemini 4 Live Translate (gemini-4-live-translate)",
+  "summary": "Released Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs).",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-02-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026|Gemini 2.5 Flash deprecation and automatic routing",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-01",
+  "title": "Gemini 2.5 Flash deprecation and automatic routing",
+  "summary": "gemini-2.5-flash is deprecated. Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite at Gemini 3.5 Flash-Lite rates.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026|Gemini 2.5 Pro deprecation and automatic routing",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-01",
+  "title": "Gemini 2.5 Pro deprecation and automatic routing",
+  "summary": "gemini-2.5-pro is deprecated. Effective December 1, 2026, API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at Gemini 3.8 Flash rates.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026|Gemini 4 Argon deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-01",
+  "title": "Gemini 4 Argon deprecation",
+  "summary": "gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026|Gemini Carbon and Gemini 4 Argon standard pricing",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-12-01",
+  "title": "Gemini Carbon and Gemini 4 Argon standard pricing",
+  "summary": "The introductory pricing period for Gemini Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-19-2026|Genie 4 (genie-4) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-19",
+  "title": "Genie 4 (genie-4) generally available (GA)",
+  "summary": "Released Genie 4 (genie-4) on the Interactions API (v1beta) for real-time interactive world generation, streaming steerable 24 fps 16:9 video with synchronized 48 kHz stereo audio over WebRTC and WebSockets.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-19-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-19-2026|Tool retrieval (Preview)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-19",
+  "title": "Tool retrieval (Preview)",
+  "summary": "The Interactions API can now search your tool library and load function schemas on demand, so large tool sets no longer have to be sent in full on every request.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-19-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-18-2026|Gemini Neon (gemini-4-neon) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-18",
+  "title": "Gemini Neon (gemini-4-neon) generally available (GA)",
+  "summary": "Released Gemini Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-18-2026|Multimodal file processing and slicing",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-18",
+  "title": "Multimodal file processing and slicing",
+  "summary": "You can now pass Microsoft Office and OpenDocument files (Word, PowerPoint, and Excel) directly to the Gemini API, and slice documents, spreadsheets, videos, and audio in user prompts and function responses.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-17-2026|Voice editing in Gemini 3.5 Transcribe",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-17",
+  "title": "Voice editing in Gemini 3.5 Transcribe",
+  "summary": "gemini-3.5-transcribe and gemini-3.5-transcribe-live now support voice-driven editing, rewriting, and formatting of dictated speech or pre-existing text (source_text).",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-17-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-12-2026|Gemini Hydrogen (gemini-4-hydrogen) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-12",
+  "title": "Gemini Hydrogen (gemini-4-hydrogen) generally available (GA)",
+  "summary": "Released Gemini Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-12-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-11-2026|Gemini Decision 1 and the Decisions API",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-11",
+  "title": "Gemini Decision 1 and the Decisions API",
+  "summary": "Released Gemini Decision 1 (gemini-decision-1) and the Decisions API for fast, calibrated binary, categorical, and rubric decisions across text, images, audio, video, and PDFs with zero output tokens.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-11-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-10-2026|Gemini Carbon (gemini-4-carbon) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-10",
+  "title": "Gemini Carbon (gemini-4-carbon) generally available (GA)",
+  "summary": "Released Gemini Carbon (gemini-4-carbon), our most capable reasoning model built for sustained agentic coding, multimodal knowledge work, scientific reasoning, and cybersecurity defense, available at introductory…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-10-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-06-2026|Gemini Embedding 2 Preview deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-06",
+  "title": "Gemini Embedding 2 Preview deprecation",
+  "summary": "gemini-embedding-2-preview is deprecated. Effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2 at Gemini Embedding 2 rates. Update your model string to gemini-embedding-2.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-06-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026|Expanded Office and OpenDocument file support",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-05",
+  "title": "Expanded Office and OpenDocument file support",
+  "summary": "The Gemini API now accepts PowerPoint 97-2003 (PPT), OpenDocument Presentation (ODP), and OpenDocument Spreadsheet (ODS) files as input, and adds page-image processing for Word 97-2003 (DOC) files.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026|Gemini Omni 1.1 Flash automatic routing notice",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-05",
+  "title": "Gemini Omni 1.1 Flash automatic routing notice",
+  "summary": "Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash at Gemini Omni 1.2 Flash rates.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026|Gemini Omni 1.2 Flash generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-05",
+  "title": "Gemini Omni 1.2 Flash generally available (GA)",
+  "summary": "Released Gemini Omni 1.2 Flash (gemini-omni-1.2-flash), featuring up to 15-second video generation and conversational editing (3 to 10 seconds for first and last frame interpolation, and 3 to 10 seconds per-turn video…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026|More file types and file URIs in function responses",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-05",
+  "title": "More file types and file URIs in function responses",
+  "summary": "Tools can now return Office and OpenDocument files, audio, and video to the model. GenerateContent API: Function response parts now accept audio, video, and Office and OpenDocument files, in addition to images, PDFs…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-05-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-04-2026|Voice remixing for Gemini 3.8 TTS",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-04",
+  "title": "Voice remixing for Gemini 3.8 TTS",
+  "summary": "Released Voice remixing, which lets you modify an existing prebuilt or designed voice using natural-language instructions to create a new, independent stored voice.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-04-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-02-2026|Gemini 2.5 Flash deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-02",
+  "title": "Gemini 2.5 Flash deprecation",
+  "summary": "gemini-2.5-flash is deprecated and is no longer available to select in Google AI Studio. Effective December 1, 2026, all API requests to gemini-2.5-flash will automatically route to gemini-3.5-flash-lite and be billed…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-02-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-02-2026|Gemini 2.5 Pro deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-11-02",
+  "title": "Gemini 2.5 Pro deprecation",
+  "summary": "gemini-2.5-pro is deprecated and is no longer available to select in Google AI Studio. Effective December 1, 2026, all API requests to gemini-2.5-pro will automatically route to gemini-3.8-flash and be billed at Gemini…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-02-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-30-2026|Computer Use generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-30",
+  "title": "Computer Use generally available (GA)",
+  "summary": "Released the Computer Use tool to general availability (GA) across the Interactions and GenerateContent APIs.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-30-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-27-2026|Gemini API CLI (gemini-api) beta",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-27",
+  "title": "Gemini API CLI (gemini-api) beta",
+  "summary": "Released the Gemini API CLI (gemini-api), a stateless, zero-dependency command-line client for AI coding agents, scripts, and CI pipelines.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-27-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-26-2026|Generate Content API storage on by default",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-26",
+  "title": "Generate Content API storage on by default",
+  "summary": "New projects using the Generate Content API (generateContent, streamGenerateContent, and batchGenerateContent) on the paid tier now store requests by default (store=true), matching the Interactions API.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-26-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-13-2026|Gemini 4 Argon (gemini-4-argon) generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-13",
+  "title": "Gemini 4 Argon (gemini-4-argon) generally available (GA)",
+  "summary": "Released Gemini 4 Argon (gemini-4-argon), our most capable model built for complex coding, agentic, math, and science tasks. For API changes, pricing, and migration guidance, see What's new in Gemini 4 Argon.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-13-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-08-2026|Deep Research Agent deep-research-pro-preview-12-2025 deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-08",
+  "title": "Deep Research Agent deep-research-pro-preview-12-2025 deprecation",
+  "summary": "The deep-research-pro-preview-12-2025 agent is deprecated and will be shut down on October 23, 2026. Migrate your requests to one of the newer Deep Research agent versions: deep-research-preview-04-2026: Designed for…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-08-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-08-2026|Gemini 3.5 Flash deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-08",
+  "title": "Gemini 3.5 Flash deprecation",
+  "summary": "gemini-3.5-flash is deprecated and has been replaced by gemini-3.6-flash. It is no longer available to select in Google AI Studio, and API requests to gemini-3.5-flash are automatically routed to gemini-3.6-flash.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-08-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-08-2026|Gemini 3.7 Flash deprecation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-08",
+  "title": "Gemini 3.7 Flash deprecation",
+  "summary": "gemini-3.7-flash is deprecated and has been replaced by gemini-3.8-flash. It is no longer available to select in Google AI Studio, and API requests to gemini-3.7-flash are automatically routed to gemini-3.8-flash.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-08-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-06-2026|Deprecation announcement",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-06",
+  "title": "Deprecation announcement",
+  "summary": "The gemini-3.1-flash-image model is deprecated (no shutdown date announced). Migrate to gemini-nano-banana-2.1.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-06-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#10-06-2026|Gemini Nano Banana 2.1 generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-10-06",
+  "title": "Gemini Nano Banana 2.1 generally available (GA)",
+  "summary": "Released Gemini Nano Banana 2.1 (gemini-nano-banana-2.1), the latest high-efficiency image generation and conversational editing model.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#10-06-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#09-22-2026|Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-09-22",
+  "title": "Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS generally available (GA)",
+  "summary": "Released our next-generation text-to-speech (TTS) audio models and the Gemini API Voices endpoint (/v1beta/voices): Gemini 3.8 Flash TTS (gemini-3.8-flash-tts): Flagship creative TTS model engineered for studio-grade…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#09-22-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#09-18-2026|Gemini 2.5 models access update",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-09-18",
+  "title": "Gemini 2.5 models access update",
+  "summary": "To ensure reliable performance for everyone, we are limiting access to the 2.5 models to users who have actively used them in the past.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#09-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#09-17-2026|Antigravity Agent 09-2026",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-09-17",
+  "title": "Antigravity Agent 09-2026",
+  "summary": "Released antigravity-preview-09-2026, which replaces and deprecates antigravity-preview-05-2026. If you run on a remote sandbox (environment: \"remote\") and read only output_text or model_output steps, update the agent…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#09-17-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#09-15-2026|Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-09-15",
+  "title": "Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking generally available (GA)",
+  "summary": "Released our next-generation Live API models for real-time multimodal dialogue and agentic tool use: Gemini 3.8 Live (gemini-3.8-live): Engineered for sub-second conversational latency with native audio understanding…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#09-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#09-03-2026|Lyria 3.5 generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-09-03",
+  "title": "Lyria 3.5 generally available (GA)",
+  "summary": "Released the next generation of Google's music generation model: lyria-3.5: Full-length song generation with improved musical coherence, natural vocals, and fine-grained duration and structural control.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#09-03-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#09-02-2026|Gemini 3.8 Flash generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-09-02",
+  "title": "Gemini 3.8 Flash generally available (GA)",
+  "summary": "Released gemini-3.8-flash, our most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#09-02-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#09-01-2026|Agentic video understanding",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-09-01",
+  "title": "Agentic video understanding",
+  "summary": "Released agentic video understanding for Gemini 3.7 Flash, 3.6 Flash, and 3.5 Flash-Lite across the Interactions and GenerateContent APIs.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#09-01-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#08-27-2026|Gemini Omni Flash generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-08-27",
+  "title": "Gemini Omni Flash generally available (GA)",
+  "summary": "Released gemini-omni-1.1-flash, the GA version of our fast, conversational video generation and editing model.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#08-27-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#08-26-2026|Gemini 3.5 Transcribe generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-08-26",
+  "title": "Gemini 3.5 Transcribe generally available (GA)",
+  "summary": "Released two dedicated speech-to-text models based on Gemini's audio understanding: Gemini 3.5 Transcribe (gemini-3.5-transcribe): High-accuracy, low-latency non-streaming speech-to-text with utterance-based language…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#08-26-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#08-13-2026|Gemini 3.7 Flash generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-08-13",
+  "title": "Gemini 3.7 Flash generally available (GA)",
+  "summary": "Released our most intelligent workhorse model yet for coding and agents: Gemini 3.7 Flash (gemini-3.7-flash): Substantial improvements across software engineering, web development, and agentic workflows, available at an…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#08-13-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#07-30-2026|Deprecation announcement",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-07-30",
+  "title": "Deprecation announcement",
+  "summary": "The gemini-robotics-er-1.6-preview model will be shut down on August 31, 2026.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#07-30-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#07-30-2026|Gemini Robotics ER 2 in public preview",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-07-30",
+  "title": "Gemini Robotics ER 2 in public preview",
+  "summary": "Released two new embodied reasoning model endpoints for robotics: gemini-robotics-er-2-preview: Advanced spatial reasoning, agentic code execution, multi-step tool orchestration, video moment finding, progress…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#07-30-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#07-21-2026|Deprecated parameters",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-07-21",
+  "title": "Deprecated parameters",
+  "summary": "The sampling parameters temperature, top_p and top_k are now deprecated. See the Gemini 3.6 Flash guide for details.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#07-21-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#07-21-2026|Gemini 3.6 Flash and Gemini 3.5 Flash-Lite generally available (GA)",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-07-21",
+  "title": "Gemini 3.6 Flash and Gemini 3.5 Flash-Lite generally available (GA)",
+  "summary": "Released stable, production-ready versions of our latest 3.x Flash models: Gemini 3.6 Flash (gemini-3.6-flash): Features improved token efficiency and code/agentic planning capabilities at a lower price point than 3.5…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#07-21-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#07-06-2026|Developer logs support for the Interactions API: logs for supported Interactions API calls are now viewable in the AI Studio dashboard.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-07-06",
+  "title": "Developer logs support for the Interactions API: logs for supported Interactions API calls are now viewable in the AI Studio dashboard.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#07-06-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#06-30-2026|Gemini Omni Flash in public preview",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-06-30",
+  "title": "Gemini Omni Flash in public preview",
+  "summary": "Released gemini-omni-flash-preview, a high-performance multimodal model designed for high-speed video generation and conversational video editing.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#06-30-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#06-30-2026|Released gemini-3.1-flash-lite-image (Nano Banana 2 Lite) to general availability (GA), our built-in multimodal model optimized for…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-06-30",
+  "title": "Released gemini-3.1-flash-lite-image (Nano Banana 2 Lite) to general availability (GA), our built-in multimodal model optimized for…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#06-30-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#06-24-2026|Computer Use",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-06-24",
+  "title": "Computer Use",
+  "summary": "Launched public preview support for the Computer Use tool in Gemini 3.5 Flash. This release includes simplified actions with intents, built-in support for browser, mobile, and desktop environments, configurable safety…",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#06-24-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#06-17-2026|Streaming support for speech generation",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-06-17",
+  "title": "Streaming support for speech generation",
+  "summary": "Streaming via streamGenerateContent (and stream: true in the Interactions API) is now supported for the gemini-3.1-flash-tts-preview model. To learn more, see the Text-to-Speech guide.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#06-17-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#06-15-2026|Deprecation announcement",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-06-15",
+  "title": "Deprecation announcement",
+  "summary": "The experimental GMP Contextual View tool (a fixed interface for Grounding with Google Maps outputs) will shut down on June 15, 2026:",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#06-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#06-01-2026|The following Gemini 2.0 models are now shut down: gemini-2.0-flash gemini-2.0-flash-001 gemini-2.0-flash-lite gemini-2.0-flash-lite-001…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-06-01",
+  "title": "The following Gemini 2.0 models are now shut down: gemini-2.0-flash gemini-2.0-flash-001 gemini-2.0-flash-lite gemini-2.0-flash-lite-001…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#06-01-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-28-2026|Deprecation announcement: The gemini-3.1-flash-image-preview and gemini-3-pro-image-preview models are deprecated and will be shut down on…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-28",
+  "title": "Deprecation announcement: The gemini-3.1-flash-image-preview and gemini-3-pro-image-preview models are deprecated and will be shut down on…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-28-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-28-2026|Released gemini-3.1-flash-image (Nano Banana 2) and gemini-3-pro-image (Nano Banana Pro), the generally available (GA) versions of our…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-28",
+  "title": "Released gemini-3.1-flash-image (Nano Banana 2) and gemini-3-pro-image (Nano Banana Pro), the generally available (GA) versions of our…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-28-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-28-2026|Video-to-image generation support",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-28",
+  "title": "Video-to-image generation support",
+  "summary": "You can now pass a video file (via direct upload or as a public YouTube URL) as multimodal context alongside a text prompt to generate high-quality thumbnails, cinematic movie posters, or summary infographics.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-28-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-25-2026|The gemini-3.1-flash-lite-preview model has been shut down. Use gemini-3.1-flash-lite instead.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-25",
+  "title": "The gemini-3.1-flash-lite-preview model has been shut down. Use gemini-3.1-flash-lite instead.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-25-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-19-2026|Launched the Managed Agents in the Gemini API in public preview. This enables developers to build and deploy autonomous, stateful agents…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-19",
+  "title": "Launched the Managed Agents in the Gemini API in public preview. This enables developers to build and deploy autonomous, stateful agents…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-19-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-19-2026|Released gemini-3.5-flash, the generally available (GA) version of Gemini 3.5 Flash, our most intelligent model for sustained frontier…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-19",
+  "title": "Released gemini-3.5-flash, the generally available (GA) version of Gemini 3.5 Flash, our most intelligent model for sustained frontier…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-19-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-19-2026|Released the general-purpose Antigravity Agent managed agent, antigravity-preview-05-2026, in public preview.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-19",
+  "title": "Released the general-purpose Antigravity Agent managed agent, antigravity-preview-05-2026, in public preview.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-19-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-07-2026|Deprecation announcement: The gemini-3.1-flash-lite-preview model is deprecating on 5/11/26 and will be shut down on May 25, 2026.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-07",
+  "title": "Deprecation announcement: The gemini-3.1-flash-lite-preview model is deprecating on 5/11/26 and will be shut down on May 25, 2026.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-07-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-07-2026|Released gemini-3.1-flash-lite, the generally available (GA) version of Gemini 3.1 Flash-Lite, optimized for speed, scale, and cost…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-07",
+  "title": "Released gemini-3.1-flash-lite, the generally available (GA) version of Gemini 3.1 Flash-Lite, optimized for speed, scale, and cost…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-07-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-06-2026|Upcoming breaking change",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-06",
+  "title": "Upcoming breaking change",
+  "summary": "The Interactions API request and response schema (outputs → steps) and output format configuration (response_format) are changing.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-06-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-05-2026|Updated File Search to support multimodal search. You can now natively embed and search through images using the gemini-embedding-2 model.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-05",
+  "title": "Updated File Search to support multimodal search. You can now natively embed and search through images using the gemini-embedding-2 model.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-05-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#05-04-2026|Launched event-driven Webhooks support in the Gemini API to replace polling workflows for the Batch API and long-running operations.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-05-04",
+  "title": "Launched event-driven Webhooks support in the Gemini API to replace polling workflows for the Batch API and long-running operations.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#05-04-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-30-2026|The gemini-robotics-er-1.5-preview model has been shut down. Use gemini-robotics-er-1.6-preview instead.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-30",
+  "title": "The gemini-robotics-er-1.5-preview model has been shut down. Use gemini-robotics-er-1.6-preview instead.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-30-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-22-2026|Released gemini-embedding-2 as generally available (GA). To learn more, see the Embeddings page.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-22",
+  "title": "Released gemini-embedding-2 as generally available (GA). To learn more, see the Embeddings page.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-22-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-21-2026|Released new versions of the Deep Research agent with collaborative planning, visualization support, MCP server integration, and File…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-21",
+  "title": "Released new versions of the Deep Research agent with collaborative planning, visualization support, MCP server integration, and File…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-21-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-15-2026|Launched Gemini 3.1 Flash TTS Preview, our cost-efficient, expressive, and steerable text to speech model.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-15",
+  "title": "Launched Gemini 3.1 Flash TTS Preview, our cost-efficient, expressive, and steerable text to speech model.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-14-2026|Deprecation announcement: The gemini-robotics-er-1.5-preview model will be shut down on April 30, 2026 at 9AM PST.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-14",
+  "title": "Deprecation announcement: The gemini-robotics-er-1.5-preview model will be shut down on April 30, 2026 at 9AM PST.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-14-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-14-2026|Released gemini-robotics-er-1.6-preview, our updated robotics model.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-14",
+  "title": "Released gemini-robotics-er-1.6-preview, our updated robotics model.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-14-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-02-2026|Released gemma-4-26b-a4b-it and gemma-4-31b-it, available on AI Studio and through the Gemini API, as part of the Gemma 4 launch.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-02",
+  "title": "Released gemma-4-26b-a4b-it and gemma-4-31b-it, available on AI Studio and through the Gemini API, as part of the Gemma 4 launch.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-02-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#04-01-2026|Introduced the new Flex and Priority inference tiers, offering more options for optimizing cost or latency.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-04-01",
+  "title": "Introduced the new Flex and Priority inference tiers, offering more options for optimizing cost or latency.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#04-01-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-31-2026|Launched Veo 3.1 Lite Preview, veo-3.1-lite-generate-preview, our most cost-efficient video generation model, designed for rapid iteration…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-31",
+  "title": "Launched Veo 3.1 Lite Preview, veo-3.1-lite-generate-preview, our most cost-efficient video generation model, designed for rapid iteration…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-31-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-31-2026|The gemini-2.5-flash-lite-preview-09-2025 model has been shut down. Use gemini-3.1-flash-lite-preview instead.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-31",
+  "title": "The gemini-2.5-flash-lite-preview-09-2025 model has been shut down. Use gemini-3.1-flash-lite-preview instead.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-31-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-26-2026|Released gemini-3.1-flash-live-preview, the latest audio-to-audio (A2A) model designed for real-time dialogue and voice-first AI…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-26",
+  "title": "Released gemini-3.1-flash-live-preview, the latest audio-to-audio (A2A) model designed for real-time dialogue and voice-first AI…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-26-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-25-2026|Launched Lyria 3 music generation models: lyria-3-clip-preview (30-second clips) and lyria-3-pro-preview (full-length songs).",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-25",
+  "title": "Launched Lyria 3 music generation models: lyria-3-clip-preview (30-second clips) and lyria-3-pro-preview (full-length songs).",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-25-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-23-2026|Rolled out Prepay and Postpay billing plans in AI Studio. Existing accounts may be affected; read the Billing documentation for more…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-23",
+  "title": "Rolled out Prepay and Postpay billing plans in AI Studio. Existing accounts may be affected; read the Billing documentation for more…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-23-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-18-2026|Grounding with Google Maps is now supported for Gemini 3 models going forward.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-18",
+  "title": "Grounding with Google Maps is now supported for Gemini 3 models going forward.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-18-2026|Released the new Built-in Tools and Function Calling Combination feature, making it possible to use Gemini's built-in tools alongside…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-18",
+  "title": "Released the new Built-in Tools and Function Calling Combination feature, making it possible to use Gemini's built-in tools alongside…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-16-2026|Introduced revamped Usage Tiers and Billing Account spend caps for a better user billing experience.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-16",
+  "title": "Introduced revamped Usage Tiers and Billing Account spend caps for a better user billing experience.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-16-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-12-2026|Introduced project-level spend caps to billing in AI Studio.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-12",
+  "title": "Introduced project-level spend caps to billing in AI Studio.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-12-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-10-2026|Deprecation announcement: The gemini-2.5-flash-lite-preview-09-2025 model will be shut down on March 31, 2026.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-10",
+  "title": "Deprecation announcement: The gemini-2.5-flash-lite-preview-09-2025 model will be shut down on March 31, 2026.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-10-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-10-2026|Released gemini-embedding-2-preview, our first multimodal embedding model.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-10",
+  "title": "Released gemini-embedding-2-preview, our first multimodal embedding model.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-10-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-09-2026|The Gemini 3 Pro Preview model has been shut down. The gemini-3-pro-preview now points to gemini-3.1-pro-preview.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-09",
+  "title": "The Gemini 3 Pro Preview model has been shut down. The gemini-3-pro-preview now points to gemini-3.1-pro-preview.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-09-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#03-03-2026|Launched Gemini 3.1 Flash-Lite Preview, the first Flash-Lite model in the Gemini 3 series.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-03-03",
+  "title": "Launched Gemini 3.1 Flash-Lite Preview, the first Flash-Lite model in the Gemini 3 series.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#03-03-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#02-26-2026|Deprecation announcement: Gemini 3 Pro Preview (gemini-3-pro-preview) will be shut down March 9, 2026.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-02-26",
+  "title": "Deprecation announcement: Gemini 3 Pro Preview (gemini-3-pro-preview) will be shut down March 9, 2026.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#02-26-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#02-26-2026|Launched Nano Banana 2, Gemini 3.1 Flash Image Preview, a high-efficiency model optimized for speed and high-volume use cases.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-02-26",
+  "title": "Launched Nano Banana 2, Gemini 3.1 Flash Image Preview, a high-efficiency model optimized for speed and high-volume use cases.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#02-26-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#02-19-2026|Launched a separate endpoint gemini-3.1-pro-preview-customtools, which is better at prioritizing custom tools, for users building with a…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-02-19",
+  "title": "Launched a separate endpoint gemini-3.1-pro-preview-customtools, which is better at prioritizing custom tools, for users building with a…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#02-19-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#02-19-2026|Released Gemini 3.1 Pro Preview, our latest iteration in the new Gemini 3 series family.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-02-19",
+  "title": "Released Gemini 3.1 Pro Preview, our latest iteration in the new Gemini 3 series family.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#02-19-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#02-18-2026|Deprecation announcement: The following models will be shut down June 1, 2026: gemini-2.0-flash gemini-2.0-flash-001 gemini-2.0-flash-lite…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-02-18",
+  "title": "Deprecation announcement: The following models will be shut down June 1, 2026: gemini-2.0-flash gemini-2.0-flash-001 gemini-2.0-flash-lite…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#02-18-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#02-17-2026|The following models are shut down: gemini-2.5-flash-preview-09-25 imagen-4.0-generate-preview-06-06 imagen-4.0-ultra-generate-preview-06-06",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-02-17",
+  "title": "The following models are shut down: gemini-2.5-flash-preview-09-25 imagen-4.0-generate-preview-06-06 imagen-4.0-ultra-generate-preview-06-06",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#02-17-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-29-2026|Launched support for the Computer Use tool in gemini-3-pro-preview and gemini-3-flash-preview.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-29",
+  "title": "Launched support for the Computer Use tool in gemini-3-pro-preview and gemini-3-flash-preview.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-29-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-21-2026|Changed the latest aliases: gemini-pro-latest switched to gemini-3-pro-preview gemini-flash-latest switched to gemini-3-flash-preview",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-21",
+  "title": "Changed the latest aliases: gemini-pro-latest switched to gemini-3-pro-preview gemini-flash-latest switched to gemini-3-flash-preview",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-21-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-15-2026|Deprecation announcement: The following models will be shut down February 17, 2026: gemini-2.5-flash-preview-09-25…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-15",
+  "title": "Deprecation announcement: The following models will be shut down February 17, 2026: gemini-2.5-flash-preview-09-25…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-15-2026|The gemini-2.5-flash-image-preview model has been shut down.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-15",
+  "title": "The gemini-2.5-flash-image-preview model has been shut down.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-15-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-14-2026|The text-embedding-004 model has been shut down.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-14",
+  "title": "The text-embedding-004 model has been shut down.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-14-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-13-2026|Added 4k output resolutions for Veo and more support for portrait videos in all resolutions.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-13",
+  "title": "Added 4k output resolutions for Veo and more support for portrait videos in all resolutions.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-13-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-12-2026|Launched model lifecycle feature. Some models will now specify the lifecycle stage and deprecation timeline.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-12",
+  "title": "Launched model lifecycle feature. Some models will now specify the lifecycle stage and deprecation timeline.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-12-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#01-08-2026|Launched support for Cloud Storage buckets and any public and private DB pre-signed URL as data input source for the Gemini API.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2026-01-08",
+  "title": "Launched support for Cloud Storage buckets and any public and private DB pre-signed URL as data input source for the Gemini API.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#01-08-2026"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-19-2025|Introduced a breaking change to the Interactions API in v1beta. The total_reasoning_tokens field has been renamed to total_thought_tokens…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-19",
+  "title": "Introduced a breaking change to the Interactions API in v1beta. The total_reasoning_tokens field has been renamed to total_thought_tokens…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-19-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-17-2025|Launched Gemini 3 Flash Preview, gemini-3-flash-preview, delivering fast frontier-class performance that rivals larger models at a fraction…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-17",
+  "title": "Launched Gemini 3 Flash Preview, gemini-3-flash-preview, delivering fast frontier-class performance that rivals larger models at a fraction…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-17-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-12-2025|Released gemini-2.5-flash-native-audio-preview-12-2025, a new native audio model for the Live API.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-12",
+  "title": "Released gemini-2.5-flash-native-audio-preview-12-2025, a new native audio model for the Live API.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-12-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2025|Launched the Gemini Deep Research agent in preview. It can autonomously plan, execute, and synthesize results for multi-step research…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-11",
+  "title": "Launched the Gemini Deep Research agent in preview. It can autonomously plan, execute, and synthesize results for multi-step research…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2025|Launched the Interactions API. This API provides a unified interface for interacting with Gemini models and agents.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-11",
+  "title": "Launched the Interactions API. This API provides a unified interface for interacting with Gemini models and agents.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2025|Launched enhancements to our text-to-speech models, Gemini 2.5 Flash TTS preview (optimized for low latency) and Gemini 2.5 Pro TTS preview…",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-10",
+  "title": "Launched enhancements to our text-to-speech models, Gemini 2.5 Flash TTS preview (optimized for low latency) and Gemini 2.5 Pro TTS preview…",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-09-2025|The following Gemini Live API models are now shut down: - gemini-2.0-flash-live-001 - gemini-live-2.5-flash-preview",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-09",
+  "title": "The following Gemini Live API models are now shut down: - gemini-2.0-flash-live-001 - gemini-live-2.5-flash-preview",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-09-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-05-2025|Gemini 3 billing for Grounding with Google Search will begin on January 5, 2026.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-05",
+  "title": "Gemini 3 billing for Grounding with Google Search will begin on January 5, 2026.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-05-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-04-2025|Deprecation announcement: The gemini-2.5-flash-image-preview model will be shut down January 15, 2026.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-04",
+  "title": "Deprecation announcement: The gemini-2.5-flash-image-preview model will be shut down January 15, 2026.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-04-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#12-03-2025|Deprecation announcement: The text-embedding-004 model will be shut down January 14, 2026.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-12-03",
+  "title": "Deprecation announcement: The text-embedding-004 model will be shut down January 14, 2026.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-03-2025"
+ },
+ {
+  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-20-2025|Released Gemini 3 Pro Image Preview, gemini-3-pro-image-preview, the next iteration to the Nano Banana model.",
+  "lab": "google",
+  "kind": "api",
+  "date": "2025-11-20",
+  "title": "Released Gemini 3 Pro Image Preview, gemini-3-pro-image-preview, the next iteration to the Nano Banana model.",
+  "summary": null,
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-20-2025"
+ }
+]

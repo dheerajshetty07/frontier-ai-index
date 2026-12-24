@@ -1,0 +1,32 @@
+[
+ {
+  "model": "muse-wonder-1.0",
+  "input": 4,
+  "output": 20
+ },
+ {
+  "model": "muse-spark-1.3",
+  "input": 1.25,
+  "output": 4.25
+ },
+ {
+  "model": "muse-spark-1.2",
+  "input": 1.25,
+  "output": 4.25
+ },
+ {
+  "model": "muse-spark-1.1",
+  "input": 1.25,
+  "output": 4.25
+ },
+ {
+  "model": "muse-ember-1.1",
+  "input": 0.07,
+  "output": 0.35
+ },
+ {
+  "model": "muse-ember-1.0",
+  "input": 0.1,
+  "output": 0.5
+ }
+]

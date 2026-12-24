@@ -1,0 +1,173 @@
+[
+ {
+  "id": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview|NemoChonk-Flash-422B-A24B-Preview",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-12-16",
+  "title": "NemoChonk-Flash-422B-A24B-Preview",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview|NemoChonk-Nano-95B-A7B-Preview",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-12-16",
+  "title": "NemoChonk-Nano-95B-A7B-Preview",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B|Mistral-Multimodal-Embed-1B",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-11-18",
+  "title": "Mistral-Multimodal-Embed-1B",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Timestral-123M|Timestral-123M",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-10-14",
+  "title": "Timestral-123M",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Timestral-123M"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Timestral-209M|Timestral-209M",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-10-14",
+  "title": "Timestral-209M",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Timestral-209M"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Timestral-28M|Timestral-28M",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-10-14",
+  "title": "Timestral-28M",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Timestral-28M"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Timestral-5M|Timestral-5M",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-10-14",
+  "title": "Timestral-5M",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Timestral-5M"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/LIDstral-Arabic|LIDstral-Arabic",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-10-08",
+  "title": "LIDstral-Arabic",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/LIDstral-Arabic"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic|Voxtral-Mini-4B-Realtime-Arabic",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-10-08",
+  "title": "Voxtral-Mini-4B-Realtime-Arabic",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B|Mistral-Large-4-1T-A52B",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-09-30",
+  "title": "Mistral-Large-4-1T-A52B",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Shieldstral-1.0-3B|Shieldstral-1.0-3B",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-07-16",
+  "title": "Shieldstral-1.0-3B",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Shieldstral-1.0-3B"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B|Leanstral-1.5-119B-A6B",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-07-01",
+  "title": "Leanstral-1.5-119B-A6B",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B|Mistral-Medium-3.5-128B",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-03-31",
+  "title": "Mistral-Medium-3.5-128B",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Leanstral-2603|Leanstral-2603",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-03-11",
+  "title": "Leanstral-2603",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Leanstral-2603"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603|Mistral-Small-4-119B-2603",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-01-23",
+  "title": "Mistral-Small-4-119B-2603",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602|Voxtral-Mini-4B-Realtime-2602",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2026-01-21",
+  "title": "Voxtral-Mini-4B-Realtime-2602",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512|Devstral-2-123B-Instruct-2512",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2025-11-28",
+  "title": "Devstral-2-123B-Instruct-2512",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512|Devstral-Small-2-24B-Instruct-2512",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2025-11-28",
+  "title": "Devstral-Small-2-24B-Instruct-2512",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512"
+ },
+ {
+  "id": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512|Mistral-Large-3-675B-Instruct-2512",
+  "lab": "mistral",
+  "kind": "weights",
+  "date": "2025-11-28",
+  "title": "Mistral-Large-3-675B-Instruct-2512",
+  "summary": null,
+  "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512"
+ }
+]

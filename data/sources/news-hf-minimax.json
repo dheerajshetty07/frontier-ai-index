@@ -1,0 +1,110 @@
+[
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE|MiniMax-H3-Image-PE",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-11-08",
+  "title": "MiniMax-H3-Image-PE",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image|MiniMax-H3-Image",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-11-03",
+  "title": "MiniMax-H3-Image",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash|MiniMax-M3.1-Flash",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-10-17",
+  "title": "MiniMax-M3.1-Flash",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-Music3|MiniMax-Music3",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-08-07",
+  "title": "MiniMax-Music3",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-H3|MiniMax-H3",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-07-28",
+  "title": "MiniMax-H3",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8|MiniMax-M3-MXFP8",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-06-02",
+  "title": "MiniMax-M3-MXFP8",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-M3|MiniMax-M3",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-06-02",
+  "title": "MiniMax-M3",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7|MiniMax-M2.7",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "MiniMax-M2.7",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5|MiniMax-M2.5",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2026-02-12",
+  "title": "MiniMax-M2.5",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1|MiniMax-M2.1",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2025-12-20",
+  "title": "MiniMax-M2.1",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/VTP-Large-f16d64|VTP-Large-f16d64",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2025-12-16",
+  "title": "VTP-Large-f16d64",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/VTP-Large-f16d64"
+ },
+ {
+  "id": "https://huggingface.co/MiniMaxAI/VTP-Small-f16d64|VTP-Small-f16d64",
+  "lab": "minimax",
+  "kind": "weights",
+  "date": "2025-12-16",
+  "title": "VTP-Small-f16d64",
+  "summary": null,
+  "url": "https://huggingface.co/MiniMaxAI/VTP-Small-f16d64"
+ }
+]

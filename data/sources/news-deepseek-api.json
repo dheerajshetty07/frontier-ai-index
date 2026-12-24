@@ -1,0 +1,101 @@
+[
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update|DeepSeek-V4.1-Flash-1214 Update",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-12-14",
+  "title": "DeepSeek-V4.1-Flash-1214 Update",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis|Releasing the full suite of application APIs",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-11-13",
+  "title": "Releasing the full suite of application APIs",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#releasing-the-full-suite-of-application-apis"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update|DeepSeek-V4.1-Flash-1017 Update",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-10-17",
+  "title": "DeepSeek-V4.1-Flash-1017 Update",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1017-update"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#opening-up-the-in-house-search-api|Opening up the in-house search API",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-10-17",
+  "title": "Opening up the in-house search API",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#opening-up-the-in-house-search-api"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release|DeepSeek-V4.1-Flash Release",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-09-10",
+  "title": "DeepSeek-V4.1-Flash Release",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v4-flash-vision-exp-release|DeepSeek-V4-Flash-Vision-Exp Release",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-08-21",
+  "title": "DeepSeek-V4-Flash-Vision-Exp Release",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v4-flash-vision-exp-release"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v4-pro-update|DeepSeek-V4-Pro Update",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-08-13",
+  "title": "DeepSeek-V4-Pro Update",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v4-pro-update"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v4-flash-update|DeepSeek-V4-Flash Update",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-07-31",
+  "title": "DeepSeek-V4-Flash Update",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v4-flash-update"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v4|DeepSeek-V4",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-04-24",
+  "title": "DeepSeek-V4",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v4"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v32-speciale|DeepSeek-V3.2-Speciale",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2025-12-01",
+  "title": "DeepSeek-V3.2-Speciale",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v32-speciale"
+ },
+ {
+  "id": "https://api-docs.deepseek.com/updates#deepseek-v32|DeepSeek-V3.2",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2025-12-01",
+  "title": "DeepSeek-V3.2",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#deepseek-v32"
+ }
+]

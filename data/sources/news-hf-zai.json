@@ -1,0 +1,182 @@
+[
+ {
+  "id": "https://huggingface.co/zai-org/GLM-5.4|GLM-5.4",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-12-01",
+  "title": "GLM-5.4",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-5.4"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-5.3-Flash|GLM-5.3-Flash",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-08-25",
+  "title": "GLM-5.3-Flash",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-5.3|GLM-5.3",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-08-25",
+  "title": "GLM-5.3",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-5.3"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-5.2|GLM-5.2",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-06-16",
+  "title": "GLM-5.2",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-5.2"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/SCAIL-2|SCAIL-2",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-06-09",
+  "title": "SCAIL-2",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/SCAIL-2"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-5.1|GLM-5.1",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-04-03",
+  "title": "GLM-5.1",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-5.1"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-5|GLM-5",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-02-11",
+  "title": "GLM-5",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-5"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-OCR|GLM-OCR",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-01-30",
+  "title": "GLM-OCR",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-OCR"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-4.7-Flash|GLM-4.7-Flash",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-01-19",
+  "title": "GLM-4.7-Flash",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-Image|GLM-Image",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2026-01-08",
+  "title": "GLM-Image",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-Image"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-4.7|GLM-4.7",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-22",
+  "title": "GLM-4.7",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-4.7"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/RealVideo|RealVideo",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-11",
+  "title": "RealVideo",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/RealVideo"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-TTS|GLM-TTS",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-10",
+  "title": "GLM-TTS",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-TTS"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/AutoGLM-Phone-9B-Multilingual|AutoGLM-Phone-9B-Multilingual",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-09",
+  "title": "AutoGLM-Phone-9B-Multilingual",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/AutoGLM-Phone-9B-Multilingual"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-ASR-Nano-2512|GLM-ASR-Nano-2512",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-09",
+  "title": "GLM-ASR-Nano-2512",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/AutoGLM-Phone-9B|AutoGLM-Phone-9B",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-08",
+  "title": "AutoGLM-Phone-9B",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/AutoGLM-Phone-9B"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/SCAIL-Preview|SCAIL-Preview",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-08",
+  "title": "SCAIL-Preview",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/SCAIL-Preview"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-4.6V-Flash|GLM-4.6V-Flash",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-07",
+  "title": "GLM-4.6V-Flash",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-4.6V-Flash"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/GLM-4.6V|GLM-4.6V",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-07",
+  "title": "GLM-4.6V",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/GLM-4.6V"
+ },
+ {
+  "id": "https://huggingface.co/zai-org/SSVAE|SSVAE",
+  "lab": "zai",
+  "kind": "weights",
+  "date": "2025-12-04",
+  "title": "SSVAE",
+  "summary": null,
+  "url": "https://huggingface.co/zai-org/SSVAE"
+ }
+]

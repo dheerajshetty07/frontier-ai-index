@@ -1,0 +1,367 @@
+[
+ {
+  "model": "qwen4-max",
+  "input": 1.5,
+  "output": 4.5
+ },
+ {
+  "model": "qwen3.8-max",
+  "input": 2,
+  "output": 6
+ },
+ {
+  "model": "qwen3.8-max-0902",
+  "input": 2,
+  "output": 6
+ },
+ {
+  "model": "qwen3.7-max",
+  "input": 2.5,
+  "output": 7.5
+ },
+ {
+  "model": "qwen3.7-max-2026-06-08",
+  "input": 2.5,
+  "output": 7.5
+ },
+ {
+  "model": "qwen3.7-max-2026-05-20",
+  "input": 2.5,
+  "output": 7.5
+ },
+ {
+  "model": "qwen3.7-max-preview",
+  "input": 2.5,
+  "output": 7.5
+ },
+ {
+  "model": "qwen3.7-max-2026-05-17",
+  "input": 2.5,
+  "output": 7.5
+ },
+ {
+  "model": "qwen-max",
+  "input": 1.6,
+  "output": 6.4
+ },
+ {
+  "model": "qwen3.7-plus",
+  "input": 0.4,
+  "output": 1.6
+ },
+ {
+  "model": "qwen3.7-plus-2026-05-26",
+  "input": 0.4,
+  "output": 1.6
+ },
+ {
+  "model": "qwen3.6-plus",
+  "input": 0.5,
+  "output": 3
+ },
+ {
+  "model": "qwen3.6-plus-2026-04-02",
+  "input": 0.5,
+  "output": 3
+ },
+ {
+  "model": "qwen3.5-plus",
+  "input": 0.4,
+  "output": 2.4
+ },
+ {
+  "model": "qwen3.5-plus-2026-04-20",
+  "input": 0.4,
+  "output": 2.4
+ },
+ {
+  "model": "qwen3.5-plus-2026-02-15",
+  "input": 0.4,
+  "output": 2.4
+ },
+ {
+  "model": "qwen-plus",
+  "input": 0.4,
+  "output": 1.2
+ },
+ {
+  "model": "qwen-plus-latest",
+  "input": 0.4,
+  "output": 1.2
+ },
+ {
+  "model": "qwen-plus-2025-12-01",
+  "input": 0.4,
+  "output": 1.2
+ },
+ {
+  "model": "qwen-plus-2025-07-14",
+  "input": 0.4,
+  "output": 1.2
+ },
+ {
+  "model": "qwen-plus-2025-04-28",
+  "input": 0.4,
+  "output": 1.2
+ },
+ {
+  "model": "qwen-plus-2025-01-25",
+  "input": 0.4,
+  "output": 1.2
+ },
+ {
+  "model": "qwen3.8-flash",
+  "input": 0.15,
+  "output": 0.47
+ },
+ {
+  "model": "qwen3.7-flash",
+  "input": 0.03,
+  "output": 0.13
+ },
+ {
+  "model": "qwen3.7-flash-2026-07-15",
+  "input": 0.03,
+  "output": 0.13
+ },
+ {
+  "model": "qwen3.6-flash",
+  "input": 0.25,
+  "output": 1.5
+ },
+ {
+  "model": "qwen3.6-flash-2026-04-16",
+  "input": 0.25,
+  "output": 1.5
+ },
+ {
+  "model": "qwen3.5-flash",
+  "input": 0.1,
+  "output": 0.4
+ },
+ {
+  "model": "qwen3.5-flash-2026-02-23",
+  "input": 0.1,
+  "output": 0.4
+ },
+ {
+  "model": "qwen-flash",
+  "input": 0.05,
+  "output": 0.4
+ },
+ {
+  "model": "qwen-flash-2025-07-28",
+  "input": 0.05,
+  "output": 0.4
+ },
+ {
+  "model": "qwen3.8-omni-flash",
+  "input": 0.15,
+  "output": 0.016
+ },
+ {
+  "model": "qwen3.5-omni-plus",
+  "input": 1.4,
+  "output": 11
+ },
+ {
+  "model": "qwen3.5-omni-plus-2026-03-15",
+  "input": 1.4,
+  "output": 11
+ },
+ {
+  "model": "qwen3.5-omni-flash",
+  "input": 0.4,
+  "output": 3
+ },
+ {
+  "model": "qwen3.5-omni-flash-2026-03-15",
+  "input": 0.4,
+  "output": 3
+ },
+ {
+  "model": "qwen3-omni-flash",
+  "input": 0.43,
+  "output": 3.81
+ },
+ {
+  "model": "qwen3.5-omni-plus-realtime",
+  "input": 2.1,
+  "output": 16.5
+ },
+ {
+  "model": "qwen3.5-omni-plus-realtime-2026-03-15",
+  "input": 2.1,
+  "output": 16.5
+ },
+ {
+  "model": "qwen3.5-omni-flash-realtime",
+  "input": 0.55,
+  "output": 4.5
+ },
+ {
+  "model": "qwen3.5-omni-flash-realtime-2026-03-15",
+  "input": 0.55,
+  "output": 4.5
+ },
+ {
+  "model": "qwen3-omni-flash-realtime-2025-09-15",
+  "input": 0.52,
+  "output": 4.57
+ },
+ {
+  "model": "qwen3-vl-plus",
+  "input": 0.2,
+  "output": 1.6
+ },
+ {
+  "model": "qwen-vl-ocr",
+  "input": 0.07,
+  "output": 0.16
+ },
+ {
+  "model": "qwen-vl-ocr-2025-11-20",
+  "input": 0.07,
+  "output": 0.16
+ },
+ {
+  "model": "qwen3-coder-flash",
+  "input": 0.3,
+  "output": 1.5
+ },
+ {
+  "model": "qwen3-coder-flash-2025-07-28",
+  "input": 0.3,
+  "output": 1.5
+ },
+ {
+  "model": "qwen-mt-plus",
+  "input": 2.46,
+  "output": 7.37
+ },
+ {
+  "model": "qwen-mt-flash",
+  "input": 0.16,
+  "output": 0.49
+ },
+ {
+  "model": "qwen-mt-lite",
+  "input": 0.12,
+  "output": 0.36
+ },
+ {
+  "model": "qwen4-35b-a3b",
+  "input": 0.06,
+  "output": 0.36
+ },
+ {
+  "model": "qwen3.8-2.4t-a95b",
+  "input": 2,
+  "output": 6
+ },
+ {
+  "model": "qwen3.8-27b",
+  "input": 0.5,
+  "output": 3
+ },
+ {
+  "model": "qwen3.6-35b-a3b",
+  "input": 0.375,
+  "output": 2.25
+ },
+ {
+  "model": "qwen3.6-27b",
+  "input": 0.6,
+  "output": 3.6
+ },
+ {
+  "model": "qwen3.5-397b-a17b",
+  "input": 0.6,
+  "output": 3.6
+ },
+ {
+  "model": "qwen3.5-122b-a10b",
+  "input": 0.4,
+  "output": 3.2
+ },
+ {
+  "model": "qwen3.5-27b",
+  "input": 0.3,
+  "output": 2.4
+ },
+ {
+  "model": "qwen3.5-35b-a3b",
+  "input": 0.25,
+  "output": 2
+ },
+ {
+  "model": "qwen-image-3.0-pro",
+  "input": 0.003,
+  "output": 0.04
+ },
+ {
+  "model": "qwen-image-3.0",
+  "input": 0.003,
+  "output": 0.03
+ },
+ {
+  "model": "qwen-audio-3.1-realtime-plus",
+  "input": 0.8,
+  "output": 6.4
+ },
+ {
+  "model": "qwen-audio-3.1-realtime-flash",
+  "input": 0.23,
+  "output": 0.93
+ },
+ {
+  "model": "qwen-audio-3.0-realtime-plus",
+  "input": 0.8,
+  "output": 6.4
+ },
+ {
+  "model": "qwen-audio-3.0-realtime-flash",
+  "input": 0.23,
+  "output": 0.93
+ },
+ {
+  "model": "qwen3.8-livetranslate-flash-realtime",
+  "input": 7.5,
+  "output": 0.55
+ },
+ {
+  "model": "qwen3.5-livetranslate-flash-realtime",
+  "input": 7.5,
+  "output": 0.55
+ },
+ {
+  "model": "qwen3.5-livetranslate-flash-realtime-2026-05-19",
+  "input": 7.5,
+  "output": 0.55
+ },
+ {
+  "model": "qwen3-livetranslate-flash",
+  "input": 1.577,
+  "output": 0.631
+ },
+ {
+  "model": "qwen3-livetranslate-flash-2025-12-01",
+  "input": 1.577,
+  "output": 0.631
+ },
+ {
+  "model": "qwen-plus-character",
+  "input": 0.5,
+  "output": 1.4
+ },
+ {
+  "model": "qwen-flash-character",
+  "input": 0.05,
+  "output": 0.4
+ },
+ {
+  "model": "qwen-plus-character-ja",
+  "input": 0.5,
+  "output": 1.4
+ }
+]

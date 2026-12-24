@@ -1,0 +1,128 @@
+[
+ {
+  "id": "https://docs.cohere.com/changelog/parse-v5-1|Announcing Cohere Parse 5.1",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-12-16",
+  "title": "Announcing Cohere Parse 5.1",
+  "summary": "Announcement for Parse 5.1, an upgrade to Cohere's document parsing model with higher accuracy, 80 languages, and higher throughput.",
+  "url": "https://docs.cohere.com/changelog/parse-v5-1"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/transcribe-2|Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-12-07",
+  "title": "Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
+  "summary": "Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.",
+  "url": "https://docs.cohere.com/changelog/transcribe-2"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/embed-rerank-v5-openrouter|Embed 5 and Rerank 5 Are Now Available on OpenRouter",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-11-04",
+  "title": "Embed 5 and Rerank 5 Are Now Available on OpenRouter",
+  "summary": "Cohere's Embed 5 and Rerank 5 models, in Pro and Fast variants, are now available on OpenRouter through its Embeddings and Rerank APIs.",
+  "url": "https://docs.cohere.com/changelog/embed-rerank-v5-openrouter"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/model-vault-open-models|Open Models and Regional Serving in Model Vault",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-11-03",
+  "title": "Open Models and Regional Serving in Model Vault",
+  "summary": "Model Vault now runs leading open models alongside Cohere's models, with Zero Data Retention by default and serving in the US, EU, and Canada.",
+  "url": "https://docs.cohere.com/changelog/model-vault-open-models"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/rerank-v5|Announcing Cohere's Rerank 5 Models",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-10-21",
+  "title": "Announcing Cohere's Rerank 5 Models",
+  "summary": "Announcement for Rerank 5 Pro and Fast, Cohere's most advanced reranking models for enterprise retrieval, with Context Focus and calibrated relevance scores.",
+  "url": "https://docs.cohere.com/changelog/rerank-v5"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/embed-v5|Announcing Cohere's Embed 5 Models",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-09-30",
+  "title": "Announcing Cohere's Embed 5 Models",
+  "summary": "Release announcement for Embed 5 Pro and Embed 5 Fast, Cohere's most powerful family of embeddings models for enterprise search and retrieval.",
+  "url": "https://docs.cohere.com/changelog/embed-v5"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/north-small-translate-1-0|Announcing Cohere's North Small Translate",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-09-09",
+  "title": "Announcing Cohere's North Small Translate",
+  "summary": "This announcement covers the release of North Small Translate, Cohere's open-weights machine translation model.",
+  "url": "https://docs.cohere.com/changelog/north-small-translate-1-0"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/parse|Meet Cohere Parse",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-08-27",
+  "title": "Meet Cohere Parse",
+  "summary": "This announcement covers the release of Cohere Parse, Cohere's document parsing model for visual understanding and document intelligence workflows.",
+  "url": "https://docs.cohere.com/changelog/parse"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/transcribe-arabic|Meet Cohere Transcribe Arabic",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-07-07",
+  "title": "Meet Cohere Transcribe Arabic",
+  "summary": "This announcement covers the release of Cohere Transcribe Arabic, Cohere's specialist speech recognition model for transcribing Arabic audio.",
+  "url": "https://docs.cohere.com/changelog/transcribe-arabic"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/north-mini-code-1-0|Announcing Cohere's North Mini Code",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-06-09",
+  "title": "Announcing Cohere's North Mini Code",
+  "summary": "This announcement covers the release of North Mini Code, Cohere's first open-source agentic coding model.",
+  "url": "https://docs.cohere.com/changelog/north-mini-code-1-0"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/command-a-plus-05-2026|Announcing Cohere's Command A+",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-05-20",
+  "title": "Announcing Cohere's Command A+",
+  "summary": "This announcement covers the release of Command A+, Cohere's last model in the Command A family.",
+  "url": "https://docs.cohere.com/changelog/command-a-plus-05-2026"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/2026-04-04-embed-v2-aya-8b-retirement|Retirement of Embed v2.0 and Aya Expanse / Vision 8B",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-04-04",
+  "title": "Retirement of Embed v2.0 and Aya Expanse / Vision 8B",
+  "summary": "Effective April 4, 2026, five models are no longer available on the Cohere API. Migrate to Embed v3/v4 and Command or Aya 32B alternatives.",
+  "url": "https://docs.cohere.com/changelog/2026-04-04-embed-v2-aya-8b-retirement"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/cohere-transcribe-03-2026|Announcing the Cohere Transcribe model",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2026-03-26",
+  "title": "Announcing the Cohere Transcribe model",
+  "summary": "This announcement covers the release of Cohere Transcribe, Cohere's first transcription model.",
+  "url": "https://docs.cohere.com/changelog/cohere-transcribe-03-2026"
+ },
+ {
+  "id": "https://docs.cohere.com/changelog/rerank-v4.0|Cohere's Rerank v4.0 Model is Here!",
+  "lab": "cohere",
+  "kind": "api",
+  "date": "2025-12-11",
+  "title": "Cohere's Rerank v4.0 Model is Here!",
+  "summary": "Release announcment for Rerank 4.0 - our new state of the art model for ranking.",
+  "url": "https://docs.cohere.com/changelog/rerank-v4.0"
+ }
+]

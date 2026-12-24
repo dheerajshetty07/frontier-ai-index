@@ -1,0 +1,497 @@
+[
+ {
+  "id": "https://huggingface.co/google/glr-v4|glr-v4",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-12-16",
+  "title": "glr-v4",
+  "summary": null,
+  "url": "https://huggingface.co/google/glr-v4"
+ },
+ {
+  "id": "https://huggingface.co/google/gmr-v4|gmr-v4",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-12-16",
+  "title": "gmr-v4",
+  "summary": null,
+  "url": "https://huggingface.co/google/gmr-v4"
+ },
+ {
+  "id": "https://huggingface.co/google/gnm-expression-mapper-v4|gnm-expression-mapper-v4",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-12-16",
+  "title": "gnm-expression-mapper-v4",
+  "summary": null,
+  "url": "https://huggingface.co/google/gnm-expression-mapper-v4"
+ },
+ {
+  "id": "https://huggingface.co/google/gnm-v4|gnm-v4",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-12-15",
+  "title": "gnm-v4",
+  "summary": null,
+  "url": "https://huggingface.co/google/gnm-v4"
+ },
+ {
+  "id": "https://huggingface.co/google/magenta-realtime-3|magenta-realtime-3",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-12-07",
+  "title": "magenta-realtime-3",
+  "summary": null,
+  "url": "https://huggingface.co/google/magenta-realtime-3"
+ },
+ {
+  "id": "https://huggingface.co/google/medgemma-2-26B-A4B-it|medgemma-2-26B-A4B-it",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-12-01",
+  "title": "medgemma-2-26B-A4B-it",
+  "summary": null,
+  "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+ },
+ {
+  "id": "https://huggingface.co/google/medgemma-2-E4B-it|medgemma-2-E4B-it",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-12-01",
+  "title": "medgemma-2-E4B-it",
+  "summary": null,
+  "url": "https://huggingface.co/google/medgemma-2-E4B-it"
+ },
+ {
+  "id": "https://huggingface.co/google/embeddinggemma-biomed|embeddinggemma-biomed",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-11-20",
+  "title": "embeddinggemma-biomed",
+  "summary": null,
+  "url": "https://huggingface.co/google/embeddinggemma-biomed"
+ },
+ {
+  "id": "https://huggingface.co/google/cellgemma-e4b|cellgemma-e4b",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-09-27",
+  "title": "cellgemma-e4b",
+  "summary": null,
+  "url": "https://huggingface.co/google/cellgemma-e4b"
+ },
+ {
+  "id": "https://huggingface.co/google/embeddinggemma-2|embeddinggemma-2",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-09-14",
+  "title": "embeddinggemma-2",
+  "summary": null,
+  "url": "https://huggingface.co/google/embeddinggemma-2"
+ },
+ {
+  "id": "https://huggingface.co/google/gnm-v3|gnm-v3",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-09-01",
+  "title": "gnm-v3",
+  "summary": null,
+  "url": "https://huggingface.co/google/gnm-v3"
+ },
+ {
+  "id": "https://huggingface.co/google/timesfm-3.0-pytorch|timesfm-3.0-pytorch",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-08-24",
+  "title": "timesfm-3.0-pytorch",
+  "summary": null,
+  "url": "https://huggingface.co/google/timesfm-3.0-pytorch"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv1-b14|tipsv1-b14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-08-19",
+  "title": "tipsv1-b14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv1-b14"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv1-g14-lowres|tipsv1-g14-lowres",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-08-19",
+  "title": "tipsv1-g14-lowres",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv1-g14-lowres"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv1-g14|tipsv1-g14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-08-19",
+  "title": "tipsv1-g14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv1-g14"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv1-l14|tipsv1-l14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-08-19",
+  "title": "tipsv1-l14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv1-l14"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv1-s14|tipsv1-s14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-08-19",
+  "title": "tipsv1-s14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv1-s14"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv1-so400m14|tipsv1-so400m14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-08-19",
+  "title": "tipsv1-so400m14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv1-so400m14"
+ },
+ {
+  "id": "https://huggingface.co/google/tabfm-1.1.0-pytorch|tabfm-1.1.0-pytorch",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-07-31",
+  "title": "tabfm-1.1.0-pytorch",
+  "summary": null,
+  "url": "https://huggingface.co/google/tabfm-1.1.0-pytorch"
+ },
+ {
+  "id": "https://huggingface.co/google/tabfm-1.0.0-jax|tabfm-1.0.0-jax",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-29",
+  "title": "tabfm-1.0.0-jax",
+  "summary": null,
+  "url": "https://huggingface.co/google/tabfm-1.0.0-jax"
+ },
+ {
+  "id": "https://huggingface.co/google/tabfm-1.0.0-pytorch|tabfm-1.0.0-pytorch",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-29",
+  "title": "tabfm-1.0.0-pytorch",
+  "summary": null,
+  "url": "https://huggingface.co/google/tabfm-1.0.0-pytorch"
+ },
+ {
+  "id": "https://huggingface.co/google/diffusiongemma-26B-A4B-it|diffusiongemma-26B-A4B-it",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-09",
+  "title": "diffusiongemma-26B-A4B-it",
+  "summary": null,
+  "url": "https://huggingface.co/google/diffusiongemma-26B-A4B-it"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-12B-it-qat-w4a16-ct|gemma-4-12B-it-qat-w4a16-ct",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-05",
+  "title": "gemma-4-12B-it-qat-w4a16-ct",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-12B-it-qat-w4a16-ct"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-unquantized-assistant|gemma-4-12B-it-qat-q4_0-unquantized-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-04",
+  "title": "gemma-4-12B-it-qat-q4_0-unquantized-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-unquantized-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-unquantized|gemma-4-12B-it-qat-q4_0-unquantized",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-04",
+  "title": "gemma-4-12B-it-qat-q4_0-unquantized",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-unquantized"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct|gemma-4-31B-it-qat-w4a16-ct",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-04",
+  "title": "gemma-4-31B-it-qat-w4a16-ct",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E2B-it-qat-w4a16-ct|gemma-4-E2B-it-qat-w4a16-ct",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-04",
+  "title": "gemma-4-E2B-it-qat-w4a16-ct",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E2B-it-qat-w4a16-ct"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E4B-it-qat-w4a16-ct|gemma-4-E4B-it-qat-w4a16-ct",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-04",
+  "title": "gemma-4-E4B-it-qat-w4a16-ct",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E4B-it-qat-w4a16-ct"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E2B-it-qat-mobile-transformers|gemma-4-E2B-it-qat-mobile-transformers",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-02",
+  "title": "gemma-4-E2B-it-qat-mobile-transformers",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E2B-it-qat-mobile-transformers"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E4B-it-qat-mobile-transformers|gemma-4-E4B-it-qat-mobile-transformers",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-02",
+  "title": "gemma-4-E4B-it-qat-mobile-transformers",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E4B-it-qat-mobile-transformers"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E2B-it-qat-mobile-ct|gemma-4-E2B-it-qat-mobile-ct",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-01",
+  "title": "gemma-4-E2B-it-qat-mobile-ct",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E2B-it-qat-mobile-ct"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E4B-it-qat-mobile-ct|gemma-4-E4B-it-qat-mobile-ct",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-06-01",
+  "title": "gemma-4-E4B-it-qat-mobile-ct",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E4B-it-qat-mobile-ct"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-unquantized-assistant|gemma-4-26B-A4B-it-qat-q4_0-unquantized-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-29",
+  "title": "gemma-4-26B-A4B-it-qat-q4_0-unquantized-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-unquantized-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-31B-it-qat-q4_0-unquantized-assistant|gemma-4-31B-it-qat-q4_0-unquantized-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-29",
+  "title": "gemma-4-31B-it-qat-q4_0-unquantized-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-31B-it-qat-q4_0-unquantized-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-unquantized-assistant|gemma-4-E2B-it-qat-q4_0-unquantized-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-29",
+  "title": "gemma-4-E2B-it-qat-q4_0-unquantized-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-unquantized-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-unquantized-assistant|gemma-4-E4B-it-qat-q4_0-unquantized-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-29",
+  "title": "gemma-4-E4B-it-qat-q4_0-unquantized-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-unquantized-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/magenta-realtime-2|magenta-realtime-2",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-28",
+  "title": "magenta-realtime-2",
+  "summary": null,
+  "url": "https://huggingface.co/google/magenta-realtime-2"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-12B-it-assistant|gemma-4-12B-it-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-23",
+  "title": "gemma-4-12B-it-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-12B-it-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-12B-it|gemma-4-12B-it",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-23",
+  "title": "gemma-4-12B-it",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-12B-it"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-12B|gemma-4-12B",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-05-23",
+  "title": "gemma-4-12B",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-12B"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-unquantized|gemma-4-E4B-it-qat-q4_0-unquantized",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-30",
+  "title": "gemma-4-E4B-it-qat-q4_0-unquantized",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-unquantized"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-unquantized|gemma-4-26B-A4B-it-qat-q4_0-unquantized",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-29",
+  "title": "gemma-4-26B-A4B-it-qat-q4_0-unquantized",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-unquantized"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-unquantized|gemma-4-E2B-it-qat-q4_0-unquantized",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-29",
+  "title": "gemma-4-E2B-it-qat-q4_0-unquantized",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-unquantized"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-31B-it-qat-q4_0-unquantized|gemma-4-31B-it-qat-q4_0-unquantized",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-28",
+  "title": "gemma-4-31B-it-qat-q4_0-unquantized",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-31B-it-qat-q4_0-unquantized"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-26B-A4B-it-assistant|gemma-4-26B-A4B-it-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-23",
+  "title": "gemma-4-26B-A4B-it-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-26B-A4B-it-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-31B-it-assistant|gemma-4-31B-it-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-23",
+  "title": "gemma-4-31B-it-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-31B-it-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E2B-it-assistant|gemma-4-E2B-it-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-23",
+  "title": "gemma-4-E2B-it-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E2B-it-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/gemma-4-E4B-it-assistant|gemma-4-E4B-it-assistant",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-23",
+  "title": "gemma-4-E4B-it-assistant",
+  "summary": null,
+  "url": "https://huggingface.co/google/gemma-4-E4B-it-assistant"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv2-b14-dpt|tipsv2-b14-dpt",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "tipsv2-b14-dpt",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv2-b14-dpt"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv2-b14|tipsv2-b14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "tipsv2-b14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv2-b14"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv2-g14-dpt|tipsv2-g14-dpt",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "tipsv2-g14-dpt",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv2-g14-dpt"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv2-g14|tipsv2-g14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "tipsv2-g14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv2-g14"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv2-l14-dpt|tipsv2-l14-dpt",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "tipsv2-l14-dpt",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv2-l14-dpt"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv2-so400m14-dpt|tipsv2-so400m14-dpt",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "tipsv2-so400m14-dpt",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv2-so400m14-dpt"
+ },
+ {
+  "id": "https://huggingface.co/google/tipsv2-so400m14|tipsv2-so400m14",
+  "lab": "google",
+  "kind": "weights",
+  "date": "2026-04-09",
+  "title": "tipsv2-so400m14",
+  "summary": null,
+  "url": "https://huggingface.co/google/tipsv2-so400m14"
+ }
+]
