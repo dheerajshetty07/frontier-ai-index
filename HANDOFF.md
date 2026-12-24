@@ -34,6 +34,7 @@ Possible later: alerts on the Watchlist. It has none today, and the page should 
 - Speed isn't shown. OpenRouter only returns speed figures with an API key.
 - Monthly costs come from `lib/usage.ts`: a task, how many a day, and words in and out. The word counts are our guesses and the page says so. There is no coding agent option because no reliable token figure was found; the $13 a day quoted for Claude Code is typed in by hand (read December 2026), so recheck it now and then.
 - Phone styles use `max-sm:` or `sm:hidden`, so they can't affect desktop. Each chart is drawn twice, once per size, and CSS shows one.
+- The README is written for hiring managers. Its figures are from December 23, 2026 and don't update themselves. Add the live link at the top once the site is deployed.
 - Sarvam charges in rupees. Its price is converted at the ECB daily rate, and price changes are judged on the rupee figure. No Epoch or Arena data covers it yet, so it isn't in the graphs. `sarvam-105b` switched to new weights (1711) on November 22, 2026, but keeps its February release date.
 - xAI's news page blocks automated readers, and Moonshot and Cohere don't publish readable token prices. Those models rely on catalogues.
 - Qwen's blog feed stopped in September 2025, so Qwen news comes only from Hugging Face uploads.
