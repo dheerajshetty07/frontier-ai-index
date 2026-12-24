@@ -187,9 +187,9 @@
    "variant": "Gemini Helium (xHigh)"
   },
   "coding": {
-   "value": 1539,
-   "low": 1518,
-   "high": 1560
+   "value": 1537,
+   "low": 1516,
+   "high": 1558
   },
   "tests": {
    "science": {
@@ -257,15 +257,15 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": {
-   "value": 1403,
-   "low": 1392,
-   "high": 1415,
+   "value": 1401,
+   "low": 1391,
+   "high": 1412,
    "variant": "Mistral 5 Flash (max)"
   },
   "coding": {
-   "value": 1443,
-   "low": 1420,
-   "high": 1467
+   "value": 1438,
+   "low": 1417,
+   "high": 1458
   },
   "tests": {},
   "announcement": {
@@ -314,15 +314,15 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": {
-   "value": 1364,
-   "low": 1352,
-   "high": 1376,
+   "value": 1360,
+   "low": 1349,
+   "high": 1371,
    "variant": "Mistral 5 Nano (max)"
   },
   "coding": {
-   "value": 1432,
-   "low": 1408,
-   "high": 1455
+   "value": 1427,
+   "low": 1406,
+   "high": 1448
   },
   "tests": {},
   "announcement": {
@@ -429,15 +429,15 @@
    "high": 179.24
   },
   "arena": {
-   "value": 1547,
-   "low": 1537,
+   "value": 1548,
+   "low": 1538,
    "high": 1558,
    "variant": "GPT-6.3 Astra (Max)"
   },
   "coding": {
-   "value": 1566,
-   "low": 1544,
-   "high": 1589
+   "value": 1572,
+   "low": 1550,
+   "high": 1594
   },
   "tests": {
    "science": {
@@ -653,14 +653,14 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": {
-   "value": 1445,
-   "low": 1435,
-   "high": 1455,
+   "value": 1442,
+   "low": 1432,
+   "high": 1451,
    "variant": "MiniMax-M4"
   },
   "coding": {
-   "value": 1476,
-   "low": 1453,
+   "value": 1478,
+   "low": 1457,
    "high": 1499
   },
   "tests": {},
@@ -786,14 +786,14 @@
    "high": 174.55
   },
   "arena": {
-   "value": 1524,
-   "low": 1518,
-   "high": 1530,
+   "value": 1527,
+   "low": 1521,
+   "high": 1533,
    "variant": "Gemini 4 Neon (xHigh)"
   },
   "coding": {
-   "value": 1548,
-   "low": 1537,
+   "value": 1549,
+   "low": 1538,
    "high": 1560
   },
   "tests": {
@@ -874,12 +874,12 @@
   "arena": {
    "value": 1404,
    "low": 1398,
-   "high": 1410,
+   "high": 1409,
    "variant": "GPT-6.2 Astra (Max)"
   },
   "coding": {
    "value": 1449,
-   "low": 1439,
+   "low": 1440,
    "high": 1459
   },
   "tests": {
@@ -958,15 +958,15 @@
    "high": 172.89
   },
   "arena": {
-   "value": 1414,
-   "low": 1409,
-   "high": 1420,
+   "value": 1413,
+   "low": 1408,
+   "high": 1419,
    "variant": "GPT-6.2 Sol (Max)"
   },
   "coding": {
-   "value": 1451,
-   "low": 1442,
-   "high": 1461
+   "value": 1450,
+   "low": 1441,
+   "high": 1459
   },
   "tests": {
    "science": {
@@ -1120,15 +1120,15 @@
    "high": 168.51
   },
   "arena": {
-   "value": 1507,
+   "value": 1506,
    "low": 1500,
-   "high": 1513,
+   "high": 1512,
    "variant": "Gemini 4 Hydrogen (xHigh)"
   },
   "coding": {
-   "value": 1512,
-   "low": 1500,
-   "high": 1524
+   "value": 1514,
+   "low": 1503,
+   "high": 1526
   },
   "tests": {
    "science": {
@@ -1214,9 +1214,9 @@
    "variant": "Gemini 4 Carbon (High)"
   },
   "coding": {
-   "value": 1549,
-   "low": 1537,
-   "high": 1561
+   "value": 1550,
+   "low": 1538,
+   "high": 1562
   },
   "tests": {
    "science": {
@@ -1300,9 +1300,9 @@
    "variant": "Claude Fable 5.2 (Max)"
   },
   "coding": {
-   "value": 1492,
-   "low": 1477,
-   "high": 1506
+   "value": 1490,
+   "low": 1476,
+   "high": 1505
   },
   "tests": {
    "science": {
@@ -1443,15 +1443,15 @@
    "high": 170.79
   },
   "arena": {
-   "value": 1426,
-   "low": 1419,
-   "high": 1432,
+   "value": 1425,
+   "low": 1418,
+   "high": 1431,
    "variant": "GPT-6.1 Terra (Max)"
   },
   "coding": {
-   "value": 1476,
-   "low": 1464,
-   "high": 1487
+   "value": 1477,
+   "low": 1465,
+   "high": 1488
   },
   "tests": {
    "science": {
@@ -1517,15 +1517,15 @@
    "high": 163.6
   },
   "arena": {
-   "value": 1461,
-   "low": 1455,
-   "high": 1468,
+   "value": 1457,
+   "low": 1451,
+   "high": 1463,
    "variant": "Kimi K3.1 Pro (Max)"
   },
   "coding": {
    "value": 1492,
-   "low": 1481,
-   "high": 1504
+   "low": 1480,
+   "high": 1503
   },
   "tests": {
    "science": {
@@ -1647,7 +1647,7 @@
   "arena": {
    "value": 1505,
    "low": 1500,
-   "high": 1511,
+   "high": 1510,
    "variant": "Muse Wonder (Max)"
   },
   "coding": {
@@ -1716,14 +1716,14 @@
   },
   "arena": {
    "value": 1400,
-   "low": 1394,
+   "low": 1395,
    "high": 1405,
    "variant": "Claude Haiku 5.5 (High)"
   },
   "coding": {
-   "value": 1454,
-   "low": 1445,
-   "high": 1463
+   "value": 1453,
+   "low": 1444,
+   "high": 1462
   },
   "tests": {
    "science": {
@@ -1881,9 +1881,9 @@
    "variant": "GPT-6.1 Sol (Max)"
   },
   "coding": {
-   "value": 1492,
-   "low": 1482,
-   "high": 1502
+   "value": 1493,
+   "low": 1483,
+   "high": 1503
   },
   "tests": {
    "science": {
@@ -1962,12 +1962,12 @@
   },
   "arena": {
    "value": 1470,
-   "low": 1465,
+   "low": 1464,
    "high": 1475,
    "variant": "Claude Sonnet 5.5 (xHigh)"
   },
   "coding": {
-   "value": 1501,
+   "value": 1500,
    "low": 1491,
    "high": 1510
   },
@@ -2049,13 +2049,13 @@
   "arena": {
    "value": 1510,
    "low": 1505,
-   "high": 1516,
+   "high": 1515,
    "variant": "Claude Opus 5.5 (High)"
   },
   "coding": {
-   "value": 1538,
-   "low": 1528,
-   "high": 1547
+   "value": 1537,
+   "low": 1527,
+   "high": 1546
   },
   "tests": {
    "science": {
@@ -2133,13 +2133,13 @@
    "high": 158.83
   },
   "arena": {
-   "value": 1389,
+   "value": 1388,
    "low": 1385,
    "high": 1392,
    "variant": "GPT-6 Luna (Max)"
   },
   "coding": {
-   "value": 1431,
+   "value": 1430,
    "low": 1425,
    "high": 1436
   },
@@ -2219,9 +2219,9 @@
    "high": 166.57
   },
   "arena": {
-   "value": 1400,
+   "value": 1399,
    "low": 1395,
-   "high": 1405,
+   "high": 1404,
    "variant": "GPT-6 Sol (Max)"
   },
   "coding": {
@@ -2305,14 +2305,14 @@
    "high": 158.23
   },
   "arena": {
-   "value": 1398,
-   "low": 1393,
-   "high": 1403,
+   "value": 1399,
+   "low": 1394,
+   "high": 1404,
    "variant": "Grok 4.7 (xHigh)"
   },
   "coding": {
    "value": 1425,
-   "low": 1417,
+   "low": 1416,
    "high": 1433
   },
   "tests": {
@@ -2438,7 +2438,7 @@
    "variant": "GPT-6 Astra (Max)"
   },
   "coding": {
-   "value": 1496,
+   "value": 1497,
    "low": 1488,
    "high": 1505
   },
@@ -2524,15 +2524,15 @@
    "high": 160.26
   },
   "arena": {
-   "value": 1500,
+   "value": 1501,
    "low": 1497,
-   "high": 1504,
+   "high": 1505,
    "variant": "Gemini 3.8 Flash (High)"
   },
   "coding": {
-   "value": 1509,
+   "value": 1508,
    "low": 1503,
-   "high": 1514
+   "high": 1513
   },
   "tests": {
    "science": {
@@ -2618,9 +2618,9 @@
    "variant": "Muse Spark 1.3 (Max)"
   },
   "coding": {
-   "value": 1510,
-   "low": 1503,
-   "high": 1517
+   "value": 1511,
+   "low": 1504,
+   "high": 1518
   },
   "tests": {
    "math": {
@@ -2763,9 +2763,9 @@
    "variant": "GLM-5.3-Flash"
   },
   "coding": {
-   "value": 1509,
-   "low": 1503,
-   "high": 1515
+   "value": 1510,
+   "low": 1504,
+   "high": 1516
   },
   "tests": {
    "science": {
@@ -2875,9 +2875,9 @@
    "high": 159.01
   },
   "arena": {
-   "value": 1477,
+   "value": 1476,
    "low": 1472,
-   "high": 1481,
+   "high": 1480,
    "variant": "GLM-5.3 (Max)"
   },
   "coding": {
@@ -3184,14 +3184,14 @@
    "high": 159.59
   },
   "arena": {
-   "value": 1486,
-   "low": 1482,
-   "high": 1490,
+   "value": 1487,
+   "low": 1483,
+   "high": 1491,
    "variant": "Qwen3.8-Max"
   },
   "coding": {
-   "value": 1502,
-   "low": 1496,
+   "value": 1503,
+   "low": 1497,
    "high": 1509
   },
   "tests": {
@@ -3267,14 +3267,14 @@
   },
   "arena": {
    "value": 1506,
-   "low": 1502,
+   "low": 1501,
    "high": 1511,
    "variant": "Claude Opus 5 (Max)"
   },
   "coding": {
    "value": 1531,
    "low": 1524,
-   "high": 1539
+   "high": 1538
   },
   "tests": {
    "science": {
@@ -3360,9 +3360,9 @@
    "variant": "Gemini 3.5 Flash-Lite"
   },
   "coding": {
-   "value": 1454,
-   "low": 1447,
-   "high": 1461
+   "value": 1453,
+   "low": 1446,
+   "high": 1460
   },
   "tests": {
    "science": {
@@ -3440,7 +3440,7 @@
    "high": 156.74
   },
   "arena": {
-   "value": 1479,
+   "value": 1480,
    "low": 1475,
    "high": 1484,
    "variant": "Gemini 3.6 Flash (High)"
@@ -3834,7 +3834,7 @@
   },
   "coding": {
    "value": 1485,
-   "low": 1478,
+   "low": 1479,
    "high": 1491
   },
   "tests": {
@@ -3910,7 +3910,7 @@
   },
   "arena": {
    "value": 1448,
-   "low": 1443,
+   "low": 1444,
    "high": 1452,
    "variant": "Grok 4.5"
   },
@@ -4271,7 +4271,7 @@
   "coding": {
    "value": 1472,
    "low": 1466,
-   "high": 1479
+   "high": 1478
   },
   "tests": {
    "science": {
@@ -4335,7 +4335,7 @@
   "arena": {
    "value": 1424,
    "low": 1421,
-   "high": 1428,
+   "high": 1427,
    "variant": "MiniMax-M3"
   },
   "coding": {
@@ -4410,7 +4410,7 @@
   },
   "coding": {
    "value": 1491,
-   "low": 1485,
+   "low": 1486,
    "high": 1497
   },
   "tests": {
@@ -4741,7 +4741,7 @@
   "coding": {
    "value": 1494,
    "low": 1488,
-   "high": 1500
+   "high": 1499
   },
   "tests": {
    "science": {
@@ -4945,13 +4945,13 @@
   "arena": {
    "value": 1397,
    "low": 1393,
-   "high": 1401,
+   "high": 1400,
    "variant": "Grok 4.3"
   },
   "coding": {
    "value": 1414,
    "low": 1408,
-   "high": 1420
+   "high": 1419
   },
   "tests": {},
   "announcement": null
@@ -5074,7 +5074,7 @@
   },
   "coding": {
    "value": 1519,
-   "low": 1514,
+   "low": 1513,
    "high": 1525
   },
   "tests": {
@@ -5382,7 +5382,7 @@
    "variant": "Qwen3.6-Plus"
   },
   "coding": {
-   "value": 1467,
+   "value": 1468,
    "low": 1461,
    "high": 1474
   },
@@ -5708,7 +5708,7 @@
   "coding": {
    "value": 1497,
    "low": 1491,
-   "high": 1502
+   "high": 1503
   },
   "tests": {
    "science": {
@@ -6052,9 +6052,9 @@
    "variant": "GLM-5"
   },
   "coding": {
-   "value": 1462,
-   "low": 1455,
-   "high": 1469
+   "value": 1461,
+   "low": 1454,
+   "high": 1468
   },
   "tests": {
    "science": {
@@ -6116,7 +6116,7 @@
    "high": 157.84
   },
   "arena": {
-   "value": 1501,
+   "value": 1502,
    "low": 1498,
    "high": 1505,
    "variant": "Claude Opus 4.6 (High)"
@@ -6279,7 +6279,7 @@
   },
   "arena": {
    "value": 1436,
-   "low": 1430,
+   "low": 1429,
    "high": 1442,
    "variant": "GLM-4.7"
   },
@@ -6827,7 +6827,7 @@
   },
   "coding": {
    "value": 1434,
-   "low": 1426,
+   "low": 1425,
    "high": 1443
   },
   "tests": {},
