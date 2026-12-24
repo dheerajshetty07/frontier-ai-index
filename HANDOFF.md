@@ -7,7 +7,7 @@ Read this first when picking the project up. Update it whenever the state change
 The rebuild is on branch `rebuild`, with a first round of feedback applied and a second round of local testing next. It has not been pushed, merged or deployed.
 
 - Pipeline: 39 sources, all working at the last run.
-- Pages: Today, Models, model detail, Compare, lab, My models, Sources, RSS, `/models.json`.
+- Pages: Today, Models, model detail, Compare, lab, Watchlist, Sources, RSS, `/models.json`.
 - Automation: `.github/workflows/` is written but has never run on GitHub.
 
 ## Next steps
@@ -21,6 +21,8 @@ The rebuild is on branch `rebuild`, with a first round of feedback applied and a
 ## Decisions already made
 
 See `docs/DESIGN.md`. In short: no database, no Frontier Score, no shutdown dates, no globe, no AI-written text.
+
+Possible later: alerts on the Watchlist. It has none today, and the page should not suggest it does.
 
 ## Good to know
 

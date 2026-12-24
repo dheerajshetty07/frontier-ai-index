@@ -10,9 +10,9 @@ import { InOut } from "./price";
 
 type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "price" | "upcomingPrice" | "priceCheck" | "epoch">;
 type Saved = { ids: string[]; input: number; output: number };
-const KEY = "my-models", START: Saved = { ids: [], input: 10, output: 2 };
+const KEY = "watchlist", START: Saved = { ids: [], input: 10, output: 2 };
 
-export function MyModels({ models, changes }: { models: M[]; changes: PriceChange[] }) {
+export function Watchlist({ models, changes }: { models: M[]; changes: PriceChange[] }) {
   const [saved, setSaved] = useState<Saved | null>(null);
   const [copied, setCopied] = useState(false);
   const byId = useMemo(() => new Map(models.map((m) => [m.id, m])), [models]);
@@ -32,11 +32,11 @@ export function MyModels({ models, changes }: { models: M[]; changes: PriceChang
   }, [byId]);
   useEffect(() => { if (saved) try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch {} }, [saved]);
 
-  if (!saved) return <p className="text-soft">Loading your list</p>;
+  if (!saved) return <p className="text-soft">Loading your watchlist</p>;
   const mine = saved.ids.map((id) => byId.get(id)!);
   const set = (patch: Partial<Saved>) => { setSaved({ ...saved, ...patch }); setCopied(false); };
   const share = async () => {
-    const url = `${location.origin}/my-models?m=${saved.ids.join(",")}&in=${saved.input}&out=${saved.output}`;
+    const url = `${location.origin}/watchlist?m=${saved.ids.join(",")}&in=${saved.input}&out=${saved.output}`;
     try { await navigator.clipboard.writeText(url); setCopied(true); } catch { prompt("Copy this link", url); }
   };
 
@@ -54,14 +54,14 @@ export function MyModels({ models, changes }: { models: M[]; changes: PriceChang
         </label>
         <Amount label="Million input tokens a month" value={saved.input} onChange={(input) => set({ input })} />
         <Amount label="Million output tokens a month" value={saved.output} onChange={(output) => set({ output })} />
-        {mine.length > 0 && <button type="button" className="btn btn-quiet" onClick={share} aria-live="polite">{copied ? "Link copied" : "Copy link to this list"}</button>}
+        {mine.length > 0 && <button type="button" className="btn btn-quiet" onClick={share} aria-live="polite">{copied ? "Link copied" : "Copy link to watchlist"}</button>}
         {mine.length > 1 && <Link className="btn btn-quiet" href={`/compare?m=${saved.ids.slice(0, 4).join(",")}&in=${saved.input}&out=${saved.output}`}>Compare them</Link>}
       </div>
 
       {!mine.length && (
         <div className="sheet mt-8 max-w-2xl p-6">
           <p className="font-semibold">Add the models you use</p>
-          <p className="mt-1 text-soft">You&rsquo;ll see what each would cost a month at your usage, plus newer or cheaper models that score as well. Your list stays in this browser.</p>
+          <p className="mt-1 text-soft">You&rsquo;ll see what each would cost a month at your usage, plus newer or cheaper models that score as well. Your watchlist stays in this browser.</p>
         </div>
       )}
       <ul className="mt-8 space-y-4">

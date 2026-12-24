@@ -114,7 +114,7 @@ export default async function ModelPage({ params }: Props) {
           </section>
           <div className="space-y-2">
             <Link className="btn w-full" href={`/compare?m=${[m, next, ...value].filter((x) => x !== null).slice(0, 3).map((x) => x.id).join(",")}`}>Compare it</Link>
-            <Link className="btn btn-quiet w-full" href={`/my-models?add=${m.id}`}>Add to my models</Link>
+            <Link className="btn btn-quiet w-full" href={`/watchlist?add=${m.id}`}>Add to watchlist</Link>
           </div>
         </aside>
       </div>
