@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { Ago } from "@/components/ago";
 import { Credit } from "@/components/credit";
 import { Nav } from "@/components/nav";
@@ -40,6 +41,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <Credit />
           </div>
         </footer>
+        <Analytics />
       </body>
     </html>
   );

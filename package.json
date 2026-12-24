@@ -15,6 +15,7 @@
     "refresh": "node pipeline/run.ts"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "csv-parse": "^7.0.3",
     "fast-xml-parser": "^5.12.1",
     "fflate": "^0.8.4",
