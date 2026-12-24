@@ -51,11 +51,11 @@ export function FrontierChart({ points, end }: { points: ScoredPoint[]; end: str
           {g.rows.map((v) => (
             <g key={v}>
               <line x1={M.left} x2={W - M.right} y1={g.y(v)} y2={g.y(v)} stroke="var(--line)" />
-              <text x={M.left - 10} y={g.y(v) + 4} textAnchor="end" fontSize="13" fill="var(--soft)">{v}</text>
+              <text x={M.left - 10} y={g.y(v) + 4} textAnchor="end" className="axis" fill="var(--soft)">{v}</text>
             </g>
           ))}
           {g.months.map((d) => (
-            <text key={d} x={g.x(d)} y={H - 8} fontSize="13" fill="var(--soft)">{date(d, d.slice(5, 7) === "01" ? { month: "short", year: "numeric" } : { month: "short" })}</text>
+            <text key={d} x={g.x(d)} y={H - 8} className="axis" fill="var(--soft)">{date(d, d.slice(5, 7) === "01" ? { month: "short", year: "numeric" } : { month: "short" })}</text>
           ))}
           <path d={g.line} pathLength={1} className="draw" fill="none" stroke="var(--front)" strokeWidth="5" strokeLinejoin="round" />
           {ordered.map((p) => {
