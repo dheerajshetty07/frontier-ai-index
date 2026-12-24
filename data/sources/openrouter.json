@@ -282,8 +282,8 @@
  {
   "lab": "minimax",
   "key": "minimaxm31flash",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.075,
+  "output": 0.3,
   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
   "weights": "MiniMaxAI/MiniMax-M3.1-Flash"
  },
@@ -538,8 +538,8 @@
  {
   "lab": "zai",
   "key": "glm53",
-  "input": 0.0774,
-  "output": 1.554,
+  "input": 0.45,
+  "output": 2,
   "url": "https://openrouter.ai/z-ai/glm-5.3",
   "weights": "zai-org/GLM-5.3"
  },
@@ -890,8 +890,8 @@
  {
   "lab": "deepseek",
   "key": "deepseekv4pro",
-  "input": 0.89,
-  "output": 1.5016,
+  "input": 0.8789,
+  "output": 1.5146,
   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
   "weights": "deepseek-ai/DeepSeek-V4-Pro"
  },
@@ -938,8 +938,8 @@
  {
   "lab": "google",
   "key": "gemma426ba4bit",
-  "input": 0.075,
-  "output": 0.225,
+  "input": 0.0638,
+  "output": 0.1913,
   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
   "weights": "google/gemma-4-26B-A4B-it"
  },

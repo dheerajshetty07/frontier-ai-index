@@ -1165,7 +1165,7 @@
   "openWeights": false,
   "weightsUrl": null,
   "context": 1048576,
-  "maxOutput": 32768,
+  "maxOutput": 65536,
   "inputs": [
    "text",
    "image",
