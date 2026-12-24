@@ -1,0 +1,116 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import type { Model, NewsItem, PriceReading } from "../lib/types.ts";
+import { checkPrice, findAnnouncement, priceChanges } from "./derive.ts";
+import * as pages from "./html-news.ts";
+import { merge } from "./merge.ts";
+import * as news from "./news.ts";
+import * as prices from "./prices.ts";
+import { clip, day, key } from "./text.ts";
+
+test("names match across sources but versions stay distinct", () => {
+  assert.equal(key("Claude Opus 5.6"), key("claude-opus-5-6"));
+  assert.equal(key("GPT-6.3 Astra (Max)"), key("gpt-6.3-astra"));
+  assert.notEqual(key("Claude Opus 5"), key("Claude Opus 5.5"));
+});
+
+test("dates come out as days, and non-dates as null", () => {
+  assert.equal(day("Wed, 23 Dec 2026 00:00:00 GMT"), "2026-12-23");
+  assert.equal(day("December 18, 2026"), "2026-12-18");
+  assert.equal(day("What's new"), null);
+});
+
+test("clip ends on a sentence or a whole word", () => {
+  assert.equal(clip("One two three. Four five six.", 20), "One two three.");
+  assert.equal(clip("alpha beta gamma", 12), "alpha beta…");
+});
+
+test("markdown price table: ignores cache columns and keeps the first tier", () => {
+  const md = `| Model | Base input tokens | Cache hits and refreshes | Output tokens |
+| :-- | :-- | :-- | :-- |
+| Claude Opus 5.6 | $4 / MTok | $0.20 / MTok<sup>2</sup> | $20 / MTok |
+| Claude Opus 5.6 | $2 / MTok | $0.10 / MTok | $10 / MTok |`;
+  assert.deepEqual(prices.markdownTables(md), [{ model: "Claude Opus 5.6", input: 4, output: 20 }]);
+});
+
+test("markdown price table: quoted rows and struck-through list prices", () => {
+  const md = `> > | **Model** | **Input** | **Output** |
+> > | :- | :-: | :-: |
+> > | **MiniMax-M3** ≤ 512k input tokens Permanent 50% off | ~~\\$0.60~~ \\$0.30 | ~~\\$2.40~~ \\$1.20 |
+> > | **MiniMax-M4** US Hosting (by partners) | \\$1.20 | \\$4.65 |`;
+  assert.deepEqual(prices.markdownTables(md), [{ model: "MiniMax-M3", input: 0.3, output: 1.2 }]);
+});
+
+test("Gemini: reads today's price and the scheduled one", () => {
+  const cell = (a: string, b: string) => `<td>\nFree of charge\n</td><td>\n$${a} through December 31, 2026. $${b} starting January 1, 2027.\n</td></tr>`;
+  const md = `## Gemini 3.8 Flash {#gemini-3.8-flash}\nStandard\n<tr>Input price ${cell("0.75", "1.50")}<tr>Output price (including thinking tokens) ${cell("3.75", "7.50")}\nBatch\nInput price $0.1 Output price $0.2</tr>`;
+  assert.deepEqual(prices.gemini(md), [
+    { model: "gemini-3.8-flash", input: 0.75, output: 3.75, next: { input: 1.5, output: 7.5, from: "2027-01-01" } },
+  ]);
+});
+
+test("Meta: a price table applies to every model named above it", () => {
+  const md = "Models: `muse-spark-1.3` and `muse-spark-1.2`.\n| Cached input | $0.15 |\n| Input | $1.25 |\n| Output | $4.25 |";
+  assert.deepEqual(prices.meta(md).map((p) => p.model), ["muse-spark-1.3", "muse-spark-1.2"]);
+});
+
+test("DeepSeek: columns that don't line up give nothing, not a guess", () => {
+  const html = "<p>MODEL deepseek-flash (1) deepseek-v4-pro BASE URL 1M INPUT TOKENS (CACHE MISS) OFF-PEAK $0.15 PEAK $0.3 1M OUTPUT TOKENS OFF-PEAK $0.6 PEAK $1.2</p>";
+  assert.deepEqual(prices.deepseek(html), []);
+});
+
+test("Anthropic: launch posts outside /news/ are included, with the right date", () => {
+  const html = `<div><article><time>Dec 21, 2026</time><a href="/claude-opus-5-6"><h2>Introducing Claude Opus 5.6</h2><p>More intelligent.</p></a></article>
+  <article><time>Dec 17, 2026</time><a href="/news/conjectures"><h3>Introducing Claude Conjectures</h3></a></article></div>`;
+  assert.deepEqual(pages.anthropic(html).map((n) => [n.date, n.url]), [
+    ["2026-12-21", "https://www.anthropic.com/claude-opus-5-6"],
+    ["2026-12-17", "https://www.anthropic.com/news/conjectures"],
+  ]);
+});
+
+test("changelog: dated headings only", () => {
+  const md = "## What's new\n* **Undated**: skip\n## December 18, 2026 {#12-18-2026}\n*   **Gemini Helium**: Released [it](/x).";
+  assert.deepEqual(news.changelog(md, "google", "https://a.b/c").map((n) => [n.title, n.summary, n.url]), [
+    ["Gemini Helium", "Released it.", "https://a.b/c#12-18-2026"],
+  ]);
+});
+
+test("Hugging Face: quantised copies are not new releases", () => {
+  const json = JSON.stringify([
+    { id: "Qwen/Qwen4-35B-A3B", createdAt: "2026-12-03T00:00:00Z" },
+    { id: "Qwen/Qwen4-35B-A3B-FP8", createdAt: "2026-12-03T00:00:00Z" },
+  ]);
+  assert.equal(news.huggingface(json, "qwen").length, 1);
+});
+
+const post = (title: string, date: string): NewsItem => ({ id: title, lab: "openai", kind: "news", date, title, summary: null, url: "https://openai.com/x" });
+
+test("announcements: shared launch posts, odd hyphens, no version mix-ups", () => {
+  const model = (name: string) => ({ name, lab: "openai" as const, released: "2026-12-11" });
+  assert.ok(findAnnouncement(model("GPT-6.3 Astra"), [post("Introducing GPT\u20116.3 Astra", "2026-12-11")]));
+  assert.ok(findAnnouncement(model("GPT-6 Luna"), [post("Introducing GPT-6 Sol and Luna", "2026-12-10")]));
+  assert.equal(findAnnouncement(model("GPT-6 Astra"), [post("Introducing GPT-6.3 Astra", "2026-12-11")]), null);
+  assert.equal(findAnnouncement(model("GPT-6.3 Astra"), [post("Introducing GPT-6.3 Astra", "2026-11-01")]), null);
+});
+
+const r = (source: PriceReading["source"], input: number, output: number): PriceReading => ({ source, input, output, url: "" });
+
+test("price check outcomes", () => {
+  assert.equal(checkPrice([r("official", 4, 20), r("models.dev", 4, 20)]), "confirmed");
+  assert.equal(checkPrice([r("official", 1.5, 4.5), r("models.dev", 1.413, 4.24)]), "conflict");
+  assert.equal(checkPrice([r("models.dev", 1, 2), r("openrouter", 1, 2)]), "catalogues");
+  assert.equal(checkPrice([r("models.dev", 1, 2), r("openrouter", 2, 4)]), "disputed");
+  assert.equal(checkPrice([r("models.dev", 1, 2)]), "single");
+  assert.equal(checkPrice([]), "none");
+});
+
+test("a new source is not a price change; a new number is", () => {
+  const m = (p: PriceReading) => [{ id: "x", lab: "openai", name: "X", priceReadings: [p] } as unknown as Model];
+  assert.equal(priceChanges(m(r("models.dev", 1, 2)), m(r("official", 1.1, 2)), "2026-12-24").length, 0);
+  assert.deepEqual(priceChanges(m(r("official", 10, 50)), m(r("official", 8, 40)), "2026-12-24")[0].after, { input: 8, output: 40 });
+});
+
+test("merge keeps items that dropped off the page, and skips old and future ones", () => {
+  const kept = merge([post("A", "2026-12-01"), post("Old", "2025-01-01")], [post("B", "2026-12-05"), post("Soon", "2027-01-01")], "2026-01-01", "2026-12-23");
+  assert.deepEqual(kept.map((n) => n.title), ["B", "A"]);
+});

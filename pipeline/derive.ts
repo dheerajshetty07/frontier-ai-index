@@ -1,0 +1,108 @@
+import type { LabId, Model, NewsItem, PriceChange, PriceCheck, PriceReading } from "../lib/types.ts";
+import type { CatalogueModel, NamedScore, RouterModel } from "./sources.ts";
+import type { OfficialPrice } from "./prices.ts";
+import { key } from "./text.ts";
+
+const same = (a: { input: number; output: number }, b: { input: number; output: number }) =>
+  Math.abs(a.input - b.input) < 0.0005 && Math.abs(a.output - b.output) < 0.0005;
+
+export function checkPrice(readings: PriceReading[]): PriceCheck {
+  const official = readings.find((r) => r.source === "official");
+  const others = readings.filter((r) => r.source !== "official");
+  if (official) {
+    if (!others.length) return "official";
+    return others.some((r) => same(r, official)) ? "confirmed" : "conflict";
+  }
+  if (!others.length) return "none";
+  if (others.length === 1) return "single";
+  return same(others[0], others[1]) ? "catalogues" : "disputed";
+}
+
+const DAY = 864e5;
+
+const words = (s: string) =>
+  s.toLowerCase().replace(/[\u2010-\u2015]/g, "-").split(/[^a-z0-9.]+/).map((w) => w.replace(/\.+$/, "")).filter(Boolean);
+
+/**
+ * The lab's own post about this model: published within a week of release, with
+ * every word of the name in the title. "Introducing GPT-6 Sol and Luna" covers
+ * GPT-6 Luna; "Claude Opus 5.5" never matches Claude Opus 5.
+ */
+export function findAnnouncement(model: { name: string; lab: LabId; released: string }, news: NewsItem[]) {
+  const name = words(model.name);
+  const rank = (n: NewsItem) =>
+    (n.kind === "news" ? 0 : 2) + (/^introducing|available|released/i.test(n.title) ? 0 : 1) + (/system card|safety/i.test(n.title) ? 4 : 0);
+  // API changelogs mention models constantly; only a launch entry counts.
+  const isPost = (n: NewsItem) => n.kind === "news" || (n.kind === "api" && /launched|introducing|generally available|update$/i.test(n.title));
+  const best = news
+    .filter((n) => n.lab === model.lab && isPost(n) && Math.abs(Date.parse(n.date) - Date.parse(model.released)) <= 7 * DAY)
+    .filter((n) => { const t = new Set(words(n.title)); return name.every((w) => t.has(w)); })
+    .sort((a, b) => rank(a) - rank(b) || a.title.length - b.title.length)[0];
+  return best ? { title: best.title, url: best.url, date: best.date } : null;
+}
+
+const ARENA_ORG: Partial<Record<LabId, string>> = { qwen: "alibaba" };
+
+export type Inputs = {
+  catalogue: CatalogueModel[];
+  router: RouterModel[];
+  official: Partial<Record<LabId, { url: string; rows: OfficialPrice[] }>>;
+  epoch: NamedScore[];
+  arena: NamedScore[];
+  news: NewsItem[];
+};
+
+export function deriveModels(x: Inputs): Model[] {
+  const best = (list: NamedScore[]) => {
+    const map = new Map<string, NamedScore>();
+    for (const s of list) {
+      const k = key(s.name);
+      if (!map.has(k) || map.get(k)!.value < s.value) map.set(k, s);
+    }
+    return map;
+  };
+  const epoch = best(x.epoch);
+  const arena = best(x.arena);
+
+  return x.catalogue.map((c): Model => {
+    const names = new Set([key(c.id), key(c.name)]);
+    const page = x.official[c.lab];
+    const printed = page?.rows.find((r) => names.has(key(r.model)));
+    const routed = x.router.find((r) => r.lab === c.lab && names.has(r.key));
+
+    const readings: PriceReading[] = [];
+    if (printed) readings.push({ source: "official", url: page!.url, input: printed.input, output: printed.output });
+    if (c.input !== null && c.output !== null) readings.push({ source: "models.dev", url: "https://models.dev", input: c.input, output: c.output });
+    // For open weights, OpenRouter lists the cheapest third-party host, not the lab.
+    if (routed && !c.openWeights) readings.push({ source: "openrouter", url: routed.url, input: routed.input, output: routed.output });
+
+    const a = arena.get(key(c.name));
+    const e = epoch.get(key(c.name));
+    const labKey = ARENA_ORG[c.lab] ?? c.lab;
+    return {
+      id: c.id, slug: c.id.toLowerCase().replace(/[^a-z0-9.]+/g, "-"), lab: c.lab, name: c.name, released: c.released,
+      openWeights: c.openWeights, weightsUrl: routed?.weights ? `https://huggingface.co/${routed.weights}` : null,
+      context: c.context, maxOutput: c.maxOutput, inputs: c.inputs, reasoning: c.reasoning,
+      price: readings[0] ? { input: readings[0].input, output: readings[0].output } : null,
+      upcomingPrice: printed?.next ?? null,
+      priceReadings: readings, priceCheck: checkPrice(readings),
+      epoch: e ? { value: e.value, low: e.low, high: e.high } : null,
+      arena: a && a.lab.toLowerCase().startsWith(labKey.slice(0, 5)) ? { value: a.value, low: a.low, high: a.high, variant: a.name } : null,
+      announcement: findAnnouncement(c, x.news),
+    };
+  }).sort((a, b) => b.released.localeCompare(a.released) || a.name.localeCompare(b.name));
+}
+
+/** Only like-for-like readings count. A better source appearing is not a price change. */
+export function priceChanges(before: Model[], after: Model[], date: string): PriceChange[] {
+  const old = new Map(before.map((m) => [m.id, m]));
+  return after.flatMap((m) => {
+    const was = old.get(m.id)?.priceReadings[0];
+    const now = m.priceReadings[0];
+    if (!was || !now || was.source !== now.source || same(was, now)) return [];
+    return [{
+      modelId: m.id, lab: m.lab, name: m.name, date, source: now.source, url: now.url,
+      before: { input: was.input, output: was.output }, after: { input: now.input, output: now.output },
+    }];
+  });
+}
