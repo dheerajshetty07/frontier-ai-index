@@ -5,6 +5,7 @@ import { buildFeed, listNames } from "./feed.ts";
 import { leaders } from "./measures.ts";
 import { money, tokens } from "./format.ts";
 import type { Model, NewsItem } from "./types.ts";
+import { START, planFrom, planQuery, usageOf } from "./usage.ts";
 
 test("prices and context sizes read naturally", () => {
   assert.deepEqual([4, 2.5, 0.1, 0.07, 0.105].map(money), ["$4", "$2.50", "$0.10", "$0.07", "$0.105"]);
@@ -44,4 +45,19 @@ test("a leader needs a gap bigger than the margin of error", () => {
   assert.deepEqual(leaders([s(80, 2), s(90, 2)]), [1]);
   assert.deepEqual(leaders([s(70, 2), s(90, 5), s(85, 5)]), [1, 2]);
   assert.deepEqual(leaders([s(90, 1), null]), []);
+});
+
+test("usage: tasks a day become tokens a month", () => {
+  assert.deepEqual(usageOf(START), { input: 0.4, output: 0.24 });
+  assert.equal(cost({ input: 5, output: 25 }, usageOf(START)), 8);
+  assert.deepEqual(usageOf({ ...START, task: "tokens" }), { input: 10, output: 2 });
+});
+
+test("usage: a shared link brings back the same plan, and bad values fall back", () => {
+  const read = (q: string) => planFrom(new URLSearchParams(q));
+  const plan = { ...START, task: "documents" as const, day: 3, read: 4000, write: 0 };
+  assert.deepEqual(read(planQuery(plan)), plan);
+  assert.deepEqual(read("in=50&out=10"), { ...START, task: "tokens", in: 50, out: 10 });
+  assert.deepEqual(read("task=chat&day=-4&read=abc"), START);
+  assert.equal(read("m=x"), null);
 });

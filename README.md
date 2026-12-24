@@ -9,7 +9,7 @@ Most model trackers copy each other. This one reads each lab's price page, compa
 - **Today:** see what launched, what changed price, and how the frontier has moved.
 - **Models:** sort and filter every current model by price, score, context size or lab. Each model page lists every price reading with a link to its source.
 - **Compare:** put up to four models side by side on independent tests, price and context size, see score against price for every model, and share the link.
-- **Watchlist:** pick the models you use and your monthly tokens to see your cost, and newer or cheaper models that score as well.
+- **Watchlist:** pick the models you use and say what you do with AI and how often, to see your monthly cost, and newer or cheaper models that score as well.
 - **Sources:** see every page the site reads and whether it worked last time.
 
 There is also an RSS feed at `/feed.xml` and the full model data at `/models.json`.

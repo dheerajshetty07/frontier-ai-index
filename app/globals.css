@@ -101,6 +101,8 @@
   /* The chart scales with its box, so small screens need larger units. */
   .axis { font-size: 13px; }
   @media (max-width: 48rem) { .axis { font-size: 19px; } }
+  .axis-phone { font-size: 11.5px; }
+  @media (max-width: 39.99rem) { .btn, .field { min-height: 2.75rem; } .chip { min-height: 2.5rem; } }
   /* Comparison rows: the label sits beside the figures, or above them on phones. */
   .compare-row { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0.5rem 1rem; border-top: 1px solid var(--line); padding-block: 1rem; }
   .compare-head { grid-column: 1 / -1; }

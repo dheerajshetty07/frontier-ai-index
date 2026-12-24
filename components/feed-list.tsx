@@ -24,7 +24,7 @@ export function FeedList({ entries, showLab = true, step = 24 }: { entries: Feed
 
   return (
     <div>
-      <div className="-mx-1 flex flex-wrap gap-1" role="group" aria-label="Filter updates">
+      <div className="-mx-1 flex flex-wrap gap-1 max-sm:-mx-4 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-3 max-sm:[scrollbar-width:none]" role="group" aria-label="Filter updates">
         {VIEWS.map(([label, kinds], i) => entries.some((e) => kinds.includes(e.kind)) && (
           <button key={label} type="button" className="chip" aria-pressed={view === i} onClick={() => { setView(i); setCount(step); }}>{label}</button>
         ))}

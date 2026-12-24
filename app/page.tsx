@@ -24,7 +24,7 @@ export default function Today() {
       <div className="mt-8"><FrontierChart points={scored.filter((p) => p.date >= daysBefore(540))} end={status.checkedAt.slice(0, 10)} /></div>
 
       <div className="mt-14 grid gap-x-16 gap-y-12 lg:grid-cols-[1fr_19rem]">
-        <section aria-labelledby="latest">
+        <section aria-labelledby="latest" className="min-w-0">
           <h2 id="latest" className="mb-3">Latest from the labs</h2>
           <FeedList entries={feed.filter((e) => e.date >= daysBefore(120) || e.kind === "price")} />
         </section>

@@ -1,14 +1,15 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { cost, type Usage } from "@/lib/compare";
+import { cost } from "@/lib/compare";
 import { bigMoney, date, rupees, tokens } from "@/lib/format";
 import { LABS, labById } from "@/lib/labs";
 import { MEASURES, leaders, type Measure } from "@/lib/measures";
 import type { Model } from "@/lib/types";
-import { Amount } from "./amount";
+import { START, describe, planFrom, planQuery, usageOf } from "@/lib/usage";
 import { labColor } from "./lab-key";
 import { Money } from "./price";
+import { UsagePicker } from "./usage-picker";
 import { ValueChart } from "./value-chart";
 
 type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "price" | "priceCheck" | "localPrice" | "priceNote" | "epoch" | "coding" | "tests" | "context" | "maxOutput" | "openWeights">;
@@ -17,7 +18,7 @@ const MAX = 4;
 export function Compare({ models, start }: { models: M[]; start: string[] }) {
   const byId = useMemo(() => new Map(models.map((m) => [m.id, m])), [models]);
   const [ids, setIds] = useState(start);
-  const [usage, setUsage] = useState<Usage>({ input: 10, output: 2 });
+  const [plan, setPlan] = useState(START);
   const [ready, setReady] = useState(false);
   const [note, setNote] = useState("");
 
@@ -25,12 +26,11 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
     const q = new URLSearchParams(location.search);
     const wanted = [...new Set((q.get("m") ?? "").split(","))].filter((id) => byId.has(id)).slice(0, MAX);
     if (wanted.length) setIds(wanted);
-    const amount = (k: string, d: number) => { const n = Number(q.get(k)); return q.has(k) && Number.isFinite(n) && n >= 0 ? n : d; };
-    setUsage({ input: amount("in", 10), output: amount("out", 2) });
+    setPlan(planFrom(q) ?? START);
     setReady(true);
   }, [byId]);
   // The address always describes what's on screen, so copying it shares the comparison.
-  useEffect(() => { if (ready) history.replaceState(null, "", `/compare?m=${ids.join(",")}&in=${usage.input}&out=${usage.output}`); }, [ready, ids, usage]);
+  useEffect(() => { if (ready) history.replaceState(null, "", `/compare?m=${ids.join(",")}&${planQuery(plan)}`); }, [ready, ids, plan]);
 
   const toggle = (id: string) => {
     if (ids.includes(id)) { setIds(ids.filter((x) => x !== id)); setNote(`${byId.get(id)!.name} removed`); }
@@ -40,6 +40,7 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
   const share = async () => {
     try { await navigator.clipboard.writeText(location.href); setNote("Link copied"); } catch { setNote("Copy the address from your browser to share this"); }
   };
+  const usage = usageOf(plan);
   const chosen = ids.map((id) => byId.get(id)!);
   const cols = { "--n": Math.max(chosen.length, 1) } as React.CSSProperties;
 
@@ -62,14 +63,19 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
       {!chosen.length && <p className="sheet mt-6 p-6 text-soft">Add a model above, or select dots in the graph below.</p>}
       {chosen.length > 0 && (
         <div role="table" aria-label="Model comparison" className="sheet mt-6 px-4 pb-2 sm:px-6" style={cols}>
-          <div role="row" className="compare-row !border-t-0">
+          <div role="row" className="compare-row !border-t-0 max-sm:sticky max-sm:top-11 max-sm:z-[5] max-sm:-mx-4 max-sm:rounded-t-[10px] max-sm:border-b max-sm:border-line max-sm:bg-sheet max-sm:px-4 max-sm:py-2">
             <span role="columnheader" className="sr-only">Measure</span>
             {chosen.map((m) => (
               <div role="columnheader" key={m.id} className="compare-first">
-                <span aria-hidden className="mb-2 block h-1.5 w-8 rounded-full" style={{ background: labColor(m.lab) }} />
-                <Link href={`/models/${m.slug}`} className="font-semibold leading-tight underline-offset-3 hover:underline sm:text-lg">{m.name}</Link>
-                <span className="block text-sm text-soft">{labById[m.lab].name}</span>
-                <button type="button" className="a text-sm" onClick={() => toggle(m.id)} aria-label={`Remove ${m.name}`}>Remove</button>
+                <div className="flex items-center justify-between">
+                  <span aria-hidden className="block h-1.5 w-8 rounded-full sm:mb-2" style={{ background: labColor(m.lab) }} />
+                  <button type="button" className="-my-1 -mr-3 grid size-10 place-items-center text-soft sm:hidden" onClick={() => toggle(m.id)} aria-label={`Remove ${m.name}`}>
+                    <svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><path d="M2 2l10 10M12 2L2 12" /></svg>
+                  </button>
+                </div>
+                <Link href={`/models/${m.slug}`} className="font-semibold leading-tight underline-offset-3 hover:underline max-sm:block max-sm:text-[0.9rem] sm:text-lg">{m.name}</Link>
+                <span className="block text-sm text-soft max-sm:hidden">{labById[m.lab].name}</span>
+                <button type="button" className="a text-sm max-sm:hidden" onClick={() => toggle(m.id)} aria-label={`Remove ${m.name}`}>Remove</button>
               </div>
             ))}
           </div>
@@ -80,7 +86,7 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
           <h2 className="pb-2 pt-8">Price</h2>
           <Row name="Input" about="Per million tokens">{chosen.map((m) => <Cell key={m.id}>{m.price ? <><Money value={m.price.input} check={m.priceCheck} />{m.localPrice && <Small>{rupees(m.localPrice.input)}</Small>}{m.priceNote && <Small>{m.priceNote}</Small>}</> : <Missing>No API price</Missing>}</Cell>)}</Row>
           <Row name="Output" about="Per million tokens">{chosen.map((m) => <Cell key={m.id}>{m.price ? <><Money value={m.price.output} check={m.priceCheck} />{m.localPrice && <Small>{rupees(m.localPrice.output)}</Small>}</> : <Missing>No API price</Missing>}</Cell>)}</Row>
-          <Row name="Your month" about={`${usage.input} million in, ${usage.output} million out`}>{chosen.map((m) => <Cell key={m.id}>{m.price ? <strong>{bigMoney(cost(m.price, usage))}</strong> : <Missing>Unknown</Missing>}</Cell>)}</Row>
+          <Row name="Your month" about={<>{describe(plan)}. <a className="a" href="#usage">Change</a></>}>{chosen.map((m) => <Cell key={m.id}>{m.price ? <strong>{bigMoney(cost(m.price, usage))}</strong> : <Missing>Unknown</Missing>}</Cell>)}</Row>
 
           <h2 className="pb-2 pt-8">Details</h2>
           <Row name="Context" about="Most it can read at once, in tokens">{chosen.map((m) => <Cell key={m.id}>{tokens(m.context)}</Cell>)}</Row>
@@ -90,10 +96,7 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
         </div>
       )}
 
-      <div className="mt-5 flex flex-wrap gap-x-6 gap-y-4">
-        <Amount label="Million input tokens a month" value={usage.input} onChange={(input) => setUsage({ ...usage, input })} />
-        <Amount label="Million output tokens a month" value={usage.output} onChange={(output) => setUsage({ ...usage, output })} />
-      </div>
+      <div className="mt-5"><UsagePicker plan={plan} onChange={setPlan} /></div>
 
       <div className="mt-10"><ValueChart models={models} chosen={ids} onToggle={toggle} /></div>
       <p className="mt-6 max-w-[72ch] text-sm text-soft">Performance figures are independent, not the labs&rsquo; own claims. Each model is shown at its best tested setting, which can be slower and cost more. Shaded bars show the likely margin of error, and models are called tied when it reaches the top score. Speed isn&rsquo;t included because we haven&rsquo;t found a free source we trust.</p>

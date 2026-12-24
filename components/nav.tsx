@@ -7,15 +7,15 @@ const LINKS = [["/", "Today"], ["/models", "Models"], ["/compare", "Compare"], [
 export function Nav() {
   const path = usePathname();
   return (
-    <header className="sticky top-0 z-10 border-b border-line bg-paper">
-      <div className="wrap flex flex-wrap items-center gap-x-4 py-2 sm:min-h-16">
+    <header className="sticky top-0 z-10 border-b border-line bg-paper max-sm:-top-12">
+      <div className="wrap flex flex-wrap items-center gap-x-4 py-2 max-sm:pb-0 sm:min-h-16">
         <Link href="/" className="mr-auto py-1 text-lg font-[680] tracking-tight [font-stretch:112%]">Frontier AI Index</Link>
-        <nav aria-label="Main" className="order-last -mx-1.5 flex w-full sm:order-none sm:mx-0 sm:w-auto">
+        <nav aria-label="Main" className="order-last -mx-1.5 flex w-full max-sm:justify-between sm:order-none sm:mx-0 sm:w-auto">
           {LINKS.map(([href, label]) => {
             const on = href === "/" ? path === "/" : path.startsWith(href);
             return (
               <Link key={href} href={href} aria-current={on ? "page" : undefined}
-                className={`px-1.5 py-2 text-[0.95rem] whitespace-nowrap underline-offset-[7px] sm:px-3 ${on ? "font-semibold underline decoration-[3px]" : "text-soft hover:text-ink"}`}>
+                className={`px-1.5 py-2 text-[0.95rem] max-sm:flex max-sm:min-h-11 max-sm:items-center max-[359px]:px-1 max-[359px]:text-[0.85rem] whitespace-nowrap underline-offset-[7px] sm:px-3 ${on ? "font-semibold underline decoration-[3px]" : "text-soft hover:text-ink"}`}>
                 {label}
               </Link>
             );

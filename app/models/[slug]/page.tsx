@@ -55,12 +55,12 @@ export default async function ModelPage({ params }: Props) {
                 {m.upcomingPrice && <p className="mt-5">From {date(m.upcomingPrice.from)} this becomes {money(m.upcomingPrice.input)} in and {money(m.upcomingPrice.output)} out.</p>}
                 <h3 className="mt-7 font-semibold">Where we read it</h3>
                 <p className="text-soft">{CHECK_TEXT[m.priceCheck]}.</p>
-                <table className="mt-3 w-full border-collapse">
+                <table className="mt-3 w-full border-collapse max-[359px]:text-sm">
                   <thead className="sr-only"><tr><th>Source</th><th>Input</th><th>Output</th></tr></thead>
                   <tbody>
                     {m.priceReadings.map((r) => (
                       <tr key={r.source} className="border-t border-line">
-                        <td className="py-2.5"><a className="a" href={r.url}>{r.source === "official" ? `${lab.name}'s price page` : SOURCE[r.source]}</a></td>
+                        <td className="py-2.5 max-sm:pr-3"><a className="a" href={r.url}>{r.source === "official" ? `${lab.name}'s price page` : SOURCE[r.source]}</a></td>
                         <td className="num py-2.5">{money(r.input)} in</td>
                         <td className="num py-2.5 pl-4">{money(r.output)} out</td>
                       </tr>

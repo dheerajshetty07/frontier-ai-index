@@ -6,7 +6,7 @@ export const rupees = (n: number) => `₹${Number.isInteger(n) ? n : n.toFixed(2
 export const px = (n: number) => Math.round(n * 10) / 10;
 
 export const bigMoney = (n: number) =>
-  n.toLocaleString("en-US", { style: "currency", currency: "USD", minimumFractionDigits: n < 100 && !Number.isInteger(n) ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0 });
+  n > 0 && n < 0.01 ? "under $0.01" : n.toLocaleString("en-US", { style: "currency", currency: "USD", minimumFractionDigits: n < 100 && !Number.isInteger(n) ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0 });
 
 /** 1048576 and 1000000 are both "1M" to a reader. */
 export const tokens = (n: number | null) =>

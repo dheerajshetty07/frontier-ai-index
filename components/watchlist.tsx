@@ -1,16 +1,17 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { betterValue, cost, successor } from "@/lib/compare";
+import { betterValue, cost, successor, type Usage } from "@/lib/compare";
 import { labById, LABS } from "@/lib/labs";
 import { bigMoney, date, money } from "@/lib/format";
 import type { Model, PriceChange } from "@/lib/types";
-import { Amount } from "./amount";
+import { START, planFrom, planQuery, usageOf, type Plan } from "@/lib/usage";
 import { InOut } from "./price";
+import { UsagePicker } from "./usage-picker";
 
 type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "price" | "upcomingPrice" | "priceCheck" | "epoch">;
-type Saved = { ids: string[]; input: number; output: number };
-const KEY = "watchlist", START: Saved = { ids: [], input: 10, output: 2 };
+type Saved = { ids: string[]; plan: Plan };
+const KEY = "watchlist";
 
 export function Watchlist({ models, changes }: { models: M[]; changes: PriceChange[] }) {
   const [saved, setSaved] = useState<Saved | null>(null);
@@ -19,11 +20,10 @@ export function Watchlist({ models, changes }: { models: M[]; changes: PriceChan
 
   // A shared link wins over what this browser remembers.
   useEffect(() => {
-    let s = START;
-    try { s = { ...START, ...JSON.parse(localStorage.getItem(KEY) ?? "{}") }; } catch {}
+    let s: Saved = { ids: [], plan: START };
+    try { const old = JSON.parse(localStorage.getItem(KEY) ?? "{}"); s = { ids: old.ids ?? [], plan: { ...START, ...old.plan } }; } catch {}
     const q = new URLSearchParams(location.search);
-    const amount = (k: string, d: number) => { const n = Number(q.get(k)); return q.has(k) && Number.isFinite(n) && n >= 0 ? n : d; };
-    if (q.has("m")) s = { ids: q.get("m")!.split(","), input: amount("in", s.input), output: amount("out", s.output) };
+    if (q.has("m")) s = { ids: q.get("m")!.split(","), plan: planFrom(q) ?? s.plan };
     if (q.has("add")) s = { ...s, ids: [...s.ids, q.get("add")!] };
     s = { ...s, ids: [...new Set(s.ids)].filter((id) => byId.has(id)) };
     // Save before tidying the address, so running twice gives the same result.
@@ -34,15 +34,16 @@ export function Watchlist({ models, changes }: { models: M[]; changes: PriceChan
 
   if (!saved) return <p className="text-soft">Loading your watchlist</p>;
   const mine = saved.ids.map((id) => byId.get(id)!);
+  const usage = usageOf(saved.plan);
   const set = (patch: Partial<Saved>) => { setSaved({ ...saved, ...patch }); setCopied(false); };
   const share = async () => {
-    const url = `${location.origin}/watchlist?m=${saved.ids.join(",")}&in=${saved.input}&out=${saved.output}`;
+    const url = `${location.origin}/watchlist?m=${saved.ids.join(",")}&${planQuery(saved.plan)}`;
     try { await navigator.clipboard.writeText(url); setCopied(true); } catch { prompt("Copy this link", url); }
   };
 
   return (
     <>
-      <div className="flex flex-wrap items-end gap-x-6 gap-y-4">
+      <div className="flex flex-wrap items-end gap-x-6 gap-y-4 max-sm:gap-x-3">
         <label className="w-full sm:w-auto"><span className="mb-1 block text-sm text-soft">Add a model</span>
           <select className="field w-full sm:w-72" value="" onChange={(e) => set({ ids: [...saved.ids, e.target.value] })}>
             <option value="" disabled>Choose a model</option>
@@ -52,37 +53,36 @@ export function Watchlist({ models, changes }: { models: M[]; changes: PriceChan
             })}
           </select>
         </label>
-        <Amount label="Million input tokens a month" value={saved.input} onChange={(input) => set({ input })} />
-        <Amount label="Million output tokens a month" value={saved.output} onChange={(output) => set({ output })} />
         {mine.length > 0 && <button type="button" className="btn btn-quiet" onClick={share} aria-live="polite">{copied ? "Link copied" : "Copy link to watchlist"}</button>}
-        {mine.length > 1 && <Link className="btn btn-quiet" href={`/compare?m=${saved.ids.slice(0, 4).join(",")}&in=${saved.input}&out=${saved.output}`}>Compare them</Link>}
+        {mine.length > 1 && <Link className="btn btn-quiet" href={`/compare?m=${saved.ids.slice(0, 4).join(",")}&${planQuery(saved.plan)}`}>Compare them</Link>}
       </div>
+      <div className="mt-6"><UsagePicker plan={saved.plan} onChange={(plan) => set({ plan })} /></div>
 
       {!mine.length && (
-        <div className="sheet mt-8 max-w-2xl p-6">
+        <div className="sheet mt-4 max-w-2xl p-6">
           <p className="font-semibold">Add the models you use</p>
           <p className="mt-1 text-soft">You&rsquo;ll see what each would cost a month at your usage, plus newer or cheaper models that score as well. Your watchlist stays in this browser.</p>
         </div>
       )}
-      <ul className="mt-8 space-y-4">
+      <ul className="mt-4 space-y-4">
         {mine.map((m) => {
-          const newer = successor(m, models, saved);
-          const cheaper = betterValue(m, models, saved, 3).filter((x) => x.id !== newer?.id).slice(0, 2);
+          const newer = successor(m, models, usage);
+          const cheaper = betterValue(m, models, usage, 3).filter((x) => x.id !== newer?.id).slice(0, 2);
           const last = changes.find((c) => c.modelId === m.id);
           return (
             <li key={m.id} className="sheet grid gap-x-10 gap-y-5 p-5 sm:p-6 md:grid-cols-[1fr_1.35fr]">
               <div>
                 <h2><Link className="a" href={`/models/${m.slug}`}>{m.name}</Link></h2>
                 <p className="mt-0.5 text-sm text-soft">{labById[m.lab].name}{m.epoch && `, score ${m.epoch.value.toFixed(0)}`}</p>
-                {m.price && <p className="mt-3 text-2xl font-[640] tracking-tight">{bigMoney(cost(m.price, saved))} <span className="text-base font-normal text-soft">a month</span></p>}
+                {m.price && <p className="mt-3 text-2xl font-[640] tracking-tight">{bigMoney(cost(m.price, usage))} <span className="text-base font-normal text-soft">a month</span></p>}
                 <p className="mt-1"><InOut price={m.price} check={m.priceCheck} /></p>
                 <button type="button" className="a mt-3 text-sm" onClick={() => set({ ids: saved.ids.filter((id) => id !== m.id) })}>Remove {m.name}</button>
               </div>
               <div>
-                {m.upcomingPrice && <p className="mb-3"><strong>Price changes {date(m.upcomingPrice.from)}.</strong> Your month becomes {bigMoney(cost(m.upcomingPrice, saved))}.</p>}
+                {m.upcomingPrice && <p className="mb-3"><strong>Price changes {date(m.upcomingPrice.from)}.</strong> Your month becomes {bigMoney(cost(m.upcomingPrice, usage))}.</p>}
                 {last && <p className="mb-3">Price last changed <a className="a" href={last.url}>{date(last.date)}</a>: {money(last.before.input)} to {money(last.after.input)} in, {money(last.before.output)} to {money(last.after.output)} out.</p>}
-                {newer && <Option m={newer} from={m} usage={saved} why={`Newer from ${labById[m.lab].name}, similar price`} />}
-                {cheaper.map((c) => <Option key={c.id} m={c} from={m} usage={saved} why="Cheaper, scores as well or better" />)}
+                {newer && <Option m={newer} from={m} usage={usage} why={`Newer from ${labById[m.lab].name}, similar price`} />}
+                {cheaper.map((c) => <Option key={c.id} m={c} from={m} usage={usage} why="Cheaper, scores as well or better" />)}
                 {!newer && !cheaper.length && <p className="text-soft">{m.epoch ? "No newer model from this lab scores higher at a similar price, and nothing cheaper scores as well." : "This model has no Epoch score yet, so there is nothing to compare it with."}</p>}
               </div>
             </li>
@@ -94,7 +94,7 @@ export function Watchlist({ models, changes }: { models: M[]; changes: PriceChan
   );
 }
 
-function Option({ m, from, usage, why }: { m: M; from: M; usage: Saved; why: string }) {
+function Option({ m, from, usage, why }: { m: M; from: M; usage: Usage; why: string }) {
   const diff = m.price && from.price ? cost(m.price, usage) - cost(from.price, usage) : null;
   return (
     <div className="flex flex-wrap justify-between gap-x-6 border-t border-line py-2.5">

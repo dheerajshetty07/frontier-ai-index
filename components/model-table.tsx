@@ -19,6 +19,9 @@ const COLUMNS: Column[] = [
   { id: "context", label: "Context", hint: "Most tokens it can read at once", value: (m) => m.context, desc: true, className: "hidden md:table-cell" },
 ];
 
+/** Sort choices on phones, where some columns are hidden. */
+const SORT: Record<string, string> = { name: "Name", released: "Newest first", input: "Cheapest input", output: "Cheapest output", epoch: "Highest score", arena: "Highest Arena", context: "Largest context" };
+
 export function ModelTable({ rows, filters = true }: { rows: Row[]; filters?: boolean }) {
   const [query, setQuery] = useState("");
   const [lab, setLab] = useState<LabId | "">("");
@@ -41,9 +44,12 @@ export function ModelTable({ rows, filters = true }: { rows: Row[]; filters?: bo
     <>
       {filters && <div className="mb-4 flex flex-wrap items-center gap-3">
         <input type="search" className="field w-full sm:w-64" placeholder="Search models" aria-label="Search models" value={query} onChange={(e) => setQuery(e.target.value)} />
-        <select className="field" aria-label="Lab" value={lab} onChange={(e) => setLab(e.target.value as LabId | "")}>
+        <select className="field max-sm:min-w-0 max-sm:flex-[1_1_40%]" aria-label="Lab" value={lab} onChange={(e) => setLab(e.target.value as LabId | "")}>
           <option value="">All labs</option>
           {LABS.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
+        </select>
+        <select className="field min-w-0 flex-[1_1_40%] sm:hidden" aria-label="Sort by" value={sort.id} onChange={(e) => setSort({ id: e.target.value, desc: COLUMNS.find((c) => c.id === e.target.value)!.desc })}>
+          {COLUMNS.map((c) => <option key={c.id} value={c.id}>{SORT[c.id]}</option>)}
         </select>
         <label className="flex min-h-10 cursor-pointer items-center gap-2"><input type="checkbox" className="size-4 accent-(--link)" checked={open} onChange={(e) => setOpen(e.target.checked)} />Open weights only</label>
         <p className="ml-auto text-sm text-soft" aria-live="polite">{shown.length} of {rows.length} models</p>
@@ -57,8 +63,8 @@ export function ModelTable({ rows, filters = true }: { rows: Row[]; filters?: bo
                 return (
                   <th key={c.id} scope="col" aria-sort={on ? (sort.desc ? "descending" : "ascending") : undefined} className={`p-0 ${i ? "num" : "text-left"} ${c.className ?? ""}`}>
                     <button type="button" title={c.hint} onClick={() => setSort({ id: c.id, desc: on ? !sort.desc : c.desc })}
-                      className={`px-2 py-3 sm:px-4 ${on ? "font-semibold text-ink" : "hover:text-ink"}`}>
-                      {c.label}<span aria-hidden className="inline-block w-3 text-center">{on ? (sort.desc ? "↓" : "↑") : ""}</span>
+                      className={`px-2 py-3 max-[359px]:px-1 sm:px-4 ${on ? "font-semibold text-ink" : "hover:text-ink"}`}>
+                      {c.label}<span aria-hidden className={`inline-block w-3 text-center ${on ? "" : "max-[359px]:hidden"}`}>{on ? (sort.desc ? "↓" : "↑") : ""}</span>
                     </button>
                   </th>
                 );
@@ -68,14 +74,14 @@ export function ModelTable({ rows, filters = true }: { rows: Row[]; filters?: bo
           <tbody>
             {shown.map((m) => (
               <tr key={m.id} className="border-b border-line last:border-0 hover:bg-paper/60">
-                <th scope="row" className="px-2 py-2.5 text-left sm:px-4">
+                <th scope="row" className="px-2 py-2.5 text-left max-[359px]:pr-1 sm:px-4">
                   <Link href={`/models/${m.slug}`} className="a">{m.name}</Link>
-                  <span className="block text-sm font-normal text-soft">{labById[m.lab].name}{m.openWeights && ", open weights"}</span>
+                  <span className="block text-sm font-normal text-soft">{labById[m.lab].name}{m.openWeights && <span className="max-sm:hidden">, open weights</span>}<span className="sm:hidden">{sort.id === "released" ? `, ${date(m.released, { month: "short", day: "numeric" })}` : m.openWeights && ", open"}</span></span>
                 </th>
                 <td className="num hidden px-4 md:table-cell">{date(m.released)}</td>
-                <td className="num px-2 sm:px-4">{m.price ? <Money value={m.price.input} check={m.priceCheck} /> : <None />}</td>
-                <td className="num px-2 sm:px-4">{m.price ? <Money value={m.price.output} check={m.priceCheck} /> : <None />}</td>
-                <td className="num px-2 sm:px-4">{m.epoch ? m.epoch.value.toFixed(0) : <None />}</td>
+                <td className="num px-2 max-[359px]:px-1 sm:px-4">{m.price ? <Money value={m.price.input} check={m.priceCheck} /> : <None />}</td>
+                <td className="num px-2 max-[359px]:px-1 sm:px-4">{m.price ? <Money value={m.price.output} check={m.priceCheck} /> : <None />}</td>
+                <td className="num px-2 max-[359px]:px-1 sm:px-4">{m.epoch ? m.epoch.value.toFixed(0) : <None />}</td>
                 <td className="num hidden px-4 lg:table-cell">{m.arena ? m.arena.value.toFixed(0) : <None />}</td>
                 <td className="num hidden px-4 md:table-cell">{m.context ? tokens(m.context) : <None />}</td>
               </tr>

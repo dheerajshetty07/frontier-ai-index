@@ -36,6 +36,10 @@ Help people who choose, build with or follow AI models answer three questions: w
 
 5. Prices in another currency are converted at the European Central Bank's daily rate, with the printed price shown beside them. Converted prices agree with a catalogue when they are within 5%.
 
+## Usage
+
+People don't know how many tokens they use, so the site asks what they do and how often. Every assumption is visible and editable, and developers can still enter tokens. 100 tokens count as 75 words, OpenAI's rule of thumb.
+
 ## Performance rules
 
 1. Only independent results count, never a lab's own claims.
