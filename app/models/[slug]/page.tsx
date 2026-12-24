@@ -1,0 +1,126 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { CHECK_TEXT, InOut, Money } from "@/components/price";
+import { betterValue, successor } from "@/lib/compare";
+import { modelBySlug, models, priceChanges } from "@/lib/data";
+import { labById } from "@/lib/labs";
+import { date, money, tokens } from "@/lib/format";
+import type { Model, PriceSource } from "@/lib/types";
+
+type Props = { params: Promise<{ slug: string }> };
+export const dynamicParams = false;
+export const generateStaticParams = () => models.map(({ slug }) => ({ slug }));
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const m = modelBySlug.get((await params).slug);
+  if (!m) return {};
+  const price = m.price ? ` ${money(m.price.input)} in and ${money(m.price.output)} out per million tokens.` : "";
+  return { title: m.name, description: `${m.name} from ${labById[m.lab].name}, released ${date(m.released)}.${price}` };
+}
+
+const SOURCE: Record<PriceSource, string> = { official: "", "models.dev": "models.dev", openrouter: "OpenRouter" };
+
+export default async function ModelPage({ params }: Props) {
+  const m = modelBySlug.get((await params).slug);
+  if (!m) notFound();
+  const lab = labById[m.lab];
+  const next = successor(m, models);
+  const value = betterValue(m, models).filter((v) => v.id !== next?.id);
+  const history = priceChanges.filter((c) => c.modelId === m.id);
+
+  return (
+    <>
+      <p><Link className="a" href="/models">All models</Link></p>
+      <h1 className="mt-3">{m.name}</h1>
+      <p className="mt-3 max-w-[62ch] text-lg text-soft">
+        Released by <Link className="a" href={`/labs/${m.lab}`}>{lab.name}</Link> on {date(m.released, { month: "long", day: "numeric", year: "numeric" })}.
+        {m.announcement && <> Read the <a className="a" href={m.announcement.url}>lab&rsquo;s announcement</a>.</>}
+      </p>
+
+      <div className="mt-10 grid gap-x-16 gap-y-12 lg:grid-cols-[1fr_20rem]">
+        <div className="space-y-12">
+          <section className="sheet p-5 sm:p-7">
+            <h2>Price per million tokens</h2>
+            {m.price ? (
+              <>
+                <dl className="mt-4 flex flex-wrap gap-x-14 gap-y-4">
+                  {(["input", "output"] as const).map((k) => (
+                    <div key={k} className="flex flex-col-reverse"><dt className="capitalize text-soft">{k}</dt><dd className="text-4xl font-[640] tracking-tight"><Money value={m.price![k]} check={m.priceCheck} /></dd></div>
+                  ))}
+                </dl>
+                {m.upcomingPrice && <p className="mt-5">From {date(m.upcomingPrice.from)} this becomes {money(m.upcomingPrice.input)} in and {money(m.upcomingPrice.output)} out.</p>}
+                <h3 className="mt-7 font-semibold">Where we read it</h3>
+                <p className="text-soft">{CHECK_TEXT[m.priceCheck]}.</p>
+                <table className="mt-3 w-full border-collapse">
+                  <thead className="sr-only"><tr><th>Source</th><th>Input</th><th>Output</th></tr></thead>
+                  <tbody>
+                    {m.priceReadings.map((r) => (
+                      <tr key={r.source} className="border-t border-line">
+                        <td className="py-2.5"><a className="a" href={r.url}>{r.source === "official" ? `${lab.name}'s price page` : SOURCE[r.source]}</a></td>
+                        <td className="num py-2.5">{money(r.input)} in</td>
+                        <td className="num py-2.5 pl-4">{money(r.output)} out</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </>
+            ) : <p className="mt-3 text-soft">{lab.name} has not published an API price for this model{m.openWeights ? ". Its weights are free to download, so the cost depends on where you run it" : ""}.</p>}
+            {history.length > 0 && (
+              <>
+                <h3 className="mt-7 font-semibold">Past changes</h3>
+                <ul className="mt-2">
+                  {history.map((c) => <li key={c.date + c.after.input} className="border-t border-line py-2.5"><a className="a" href={c.url}>{date(c.date)}</a>: input {money(c.before.input)} to {money(c.after.input)}, output {money(c.before.output)} to {money(c.after.output)}</li>)}
+                </ul>
+              </>
+            )}
+          </section>
+
+          {(next || value.length > 0) && (
+            <section>
+              <h2>Worth considering instead</h2>
+              <ul className="mt-3">
+                {next && <Alternative m={next} why={`Newer from ${lab.name}, higher score at a similar price`} />}
+                {value.map((v) => <Alternative key={v.id} m={v} why="Scores as well or better, and costs less" />)}
+              </ul>
+              <p className="mt-2 text-sm text-soft">Based on Epoch scores, and three input tokens for every output token. Test on your own work before switching.</p>
+            </section>
+          )}
+        </div>
+
+        <aside className="space-y-10">
+          <section>
+            <h2>Scores</h2>
+            <dl className="mt-3">
+              <Fact term="Epoch index">{m.epoch ? <>{m.epoch.value.toFixed(0)} <span className="text-soft">({m.epoch.low.toFixed(0)} to {m.epoch.high.toFixed(0)})</span></> : "Not scored yet"}</Fact>
+              <Fact term="Arena text">{m.arena ? <>{m.arena.value.toFixed(0)} <span className="text-soft">({m.arena.low.toFixed(0)} to {m.arena.high.toFixed(0)})</span></> : "Not rated yet"}</Fact>
+            </dl>
+            <p className="mt-2 text-sm text-soft">Epoch combines many benchmarks. Arena comes from people choosing between two answers. Ranges show the likely margin of error.</p>
+          </section>
+          <section>
+            <h2>Details</h2>
+            <dl className="mt-3">
+              <Fact term="Context">{tokens(m.context)}</Fact>
+              <Fact term="Longest answer">{tokens(m.maxOutput)}</Fact>
+              <Fact term="Accepts">{m.inputs.join(", ")}</Fact>
+              <Fact term="Weights">{m.openWeights ? (m.weightsUrl ? <a className="a" href={m.weightsUrl}>Open</a> : "Open") : "Closed"}</Fact>
+              <Fact term="API name">{m.id}</Fact>
+            </dl>
+          </section>
+          <Link className="btn w-full" href={`/my-models?add=${m.id}`}>Add to my models</Link>
+        </aside>
+      </div>
+    </>
+  );
+}
+
+const Fact = ({ term, children }: { term: string; children: React.ReactNode }) => (
+  <div className="flex justify-between gap-6 border-t border-line py-2"><dt className="text-soft">{term}</dt><dd className="min-w-0 text-right wrap-anywhere">{children}</dd></div>
+);
+
+const Alternative = ({ m, why }: { m: Model; why: string }) => (
+  <li className="flex flex-wrap justify-between gap-x-6 gap-y-1 border-t border-line py-3">
+    <span><Link className="a" href={`/models/${m.slug}`}>{m.name}</Link><span className="block text-sm text-soft">{why}</span></span>
+    <span className="sm:text-right"><InOut price={m.price} check={m.priceCheck} /><span className="block text-sm text-soft">Score {m.epoch!.value.toFixed(0)}</span></span>
+  </li>
+);

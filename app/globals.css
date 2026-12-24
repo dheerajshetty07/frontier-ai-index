@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/*
+ * The look comes from checking documents: cool paper, blue-black ink, and a
+ * highlighter that marks figures confirmed at the source. Yellow means
+ * "checked" everywhere and is used for nothing else, except the frontier line.
+ */
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#eef2f5, #0f1a2b);
+  --sheet: light-dark(#ffffff, #16243a);
+  --ink: light-dark(#14213d, #e8edf5);
+  --soft: light-dark(#51607a, #a3b1c7);
+  --line: light-dark(#d3dbe4, #2b3c57);
+  --mark: light-dark(#ffe45c, #7a6812);
+  --front: light-dark(#e0b400, #f2d13d);
+  --link: light-dark(#0a5c66, #86d3da);
+  --up: light-dark(#a8321e, #ff9d88);
+  --down: light-dark(#1b6b40, #86d9a7);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-mark: var(--mark);
+  --color-front: var(--front);
+  --color-link: var(--link);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+}
+
+@layer base {
+  html { background: var(--paper); color: var(--ink); font-feature-settings: "tnum"; scroll-padding-top: 5rem; }
+  body { font-family: var(--font-sans); font-size: 1rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { text-wrap: balance; line-height: 1.12; }
+  h1 { font-size: clamp(2rem, 1.3rem + 2.9vw, 3.5rem); font-weight: 640; font-stretch: 112%; letter-spacing: -0.022em; }
+  h2 { font-size: 1.375rem; font-weight: 640; font-stretch: 106%; letter-spacing: -0.01em; }
+  :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 3px; }
+  button, select, input { font: inherit; color: inherit; }
+  button, select { cursor: pointer; }
+  th { font-weight: 500; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+  .sheet { background: var(--sheet); border-radius: 10px; }
+  .a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .a:hover { text-decoration-thickness: 2px; }
+  /* A highlighter stroke, slightly uneven like a real one. */
+  .mark { background: linear-gradient(178.5deg, transparent 12%, var(--mark) 15%, var(--mark) 88%, transparent 89%); padding: 0.05em 0.25em; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.5rem; padding: 0.35rem 1rem; border-radius: 6px; background: var(--ink); color: var(--paper); font-weight: 560; }
+  .btn:hover { background: color-mix(in oklab, var(--ink) 86%, var(--link)); }
+  .btn-quiet { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+  .btn-quiet:hover { background: transparent; box-shadow: inset 0 0 0 1px var(--soft); }
+  .field { min-height: 2.5rem; padding: 0.35rem 0.75rem; border-radius: 6px; background: var(--sheet); border: 1px solid var(--line); }
+  .field:hover { border-color: var(--soft); }
+  .chip { min-height: 2.25rem; padding: 0.2rem 0.8rem; border-radius: 6px; color: var(--soft); white-space: nowrap; }
+  .chip:hover { color: var(--ink); }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .num { text-align: right; white-space: nowrap; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.4s cubic-bezier(0.3, 0, 0.2, 1) 0.1s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+}
