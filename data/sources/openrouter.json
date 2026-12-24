@@ -570,8 +570,8 @@
  {
   "lab": "deepseek",
   "key": "deepseekv4pro0813",
-  "input": 1.32,
-  "output": 3.96,
+  "input": 0.66,
+  "output": 1.98,
   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
   "weights": "deepseek-ai/DeepSeek-V4-Pro-0813"
  },
