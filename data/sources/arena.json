@@ -2098,5 +2098,936 @@
   "value": 1266,
   "low": 1262,
   "high": 1270
+ },
+ {
+  "name": "Mistral Large (2411)",
+  "lab": "mistral",
+  "value": 1265,
+  "low": 1261,
+  "high": 1270
+ },
+ {
+  "name": "Athene 70B (0725)",
+  "lab": "nexusflow",
+  "value": 1265,
+  "low": 1260,
+  "high": 1271
+ },
+ {
+  "name": "GPT-4 Turbo Preview (1106)",
+  "lab": "openai",
+  "value": 1263,
+  "low": 1260,
+  "high": 1267
+ },
+ {
+  "name": "Hunyuan Large Vision",
+  "lab": "tencent",
+  "value": 1263,
+  "low": 1254,
+  "high": 1272
+ },
+ {
+  "name": "GPT-4 Turbo Preview (0125)",
+  "lab": "openai",
+  "value": 1262,
+  "low": 1258,
+  "high": 1266
+ },
+ {
+  "name": "Claude 3 Opus (20240229)",
+  "lab": "anthropic",
+  "value": 1262,
+  "low": 1259,
+  "high": 1265
+ },
+ {
+  "name": "Llama 3.1 70B Instruct",
+  "lab": "meta",
+  "value": 1261,
+  "low": 1257,
+  "high": 1265
+ },
+ {
+  "name": "Amazon Nova Pro 1.0",
+  "lab": "amazon",
+  "value": 1259,
+  "low": 1254,
+  "high": 1263
+ },
+ {
+  "name": "Llama 3.1 Tulu 3 70B",
+  "lab": "allenai",
+  "value": 1256,
+  "low": 1245,
+  "high": 1266
+ },
+ {
+  "name": "Claude 3.5 Haiku (20241022)",
+  "lab": "anthropic",
+  "value": 1255,
+  "low": 1252,
+  "high": 1259
+ },
+ {
+  "name": "Magistral Medium (2506)",
+  "lab": "mistral",
+  "value": 1255,
+  "low": 1248,
+  "high": 1261
+ },
+ {
+  "name": "Reka Core (20240904)",
+  "lab": "reka-ai",
+  "value": 1248,
+  "low": 1241,
+  "high": 1255
+ },
+ {
+  "name": "Granite-4.0-H-Small",
+  "lab": "ibm",
+  "value": 1241,
+  "low": 1233,
+  "high": 1250
+ },
+ {
+  "name": "Gemini 1.5 Flash (001)",
+  "lab": "google",
+  "value": 1239,
+  "low": 1235,
+  "high": 1244
+ },
+ {
+  "name": "Jamba 1.5 Large",
+  "lab": "ai21-labs",
+  "value": 1237,
+  "low": 1230,
+  "high": 1244
+ },
+ {
+  "name": "Mistral Small 24B Instruct (2501)",
+  "lab": "mistral",
+  "value": 1234,
+  "low": 1228,
+  "high": 1239
+ },
+ {
+  "name": "Gemma 2 27B IT",
+  "lab": "google",
+  "value": 1231,
+  "low": 1228,
+  "high": 1235
+ },
+ {
+  "name": "Qwen2.5-Coder-32B-Instruct",
+  "lab": "alibaba",
+  "value": 1230,
+  "low": 1222,
+  "high": 1238
+ },
+ {
+  "name": "Command R+ (08-2024)",
+  "lab": "cohere",
+  "value": 1229,
+  "low": 1222,
+  "high": 1235
+ },
+ {
+  "name": "Amazon Nova Lite 1.0",
+  "lab": "amazon",
+  "value": 1228,
+  "low": 1223,
+  "high": 1234
+ },
+ {
+  "name": "Llama 3.1 Nemotron 51B Instruct",
+  "lab": "nvidia",
+  "value": 1228,
+  "low": 1218,
+  "high": 1238
+ },
+ {
+  "name": "Gemma 2 9B IT SimPO",
+  "lab": "princeton",
+  "value": 1227,
+  "low": 1220,
+  "high": 1234
+ },
+ {
+  "name": "GLM-4 (0520)",
+  "lab": "zai",
+  "value": 1226,
+  "low": 1219,
+  "high": 1233
+ },
+ {
+  "name": "Gemini 1.5 Flash-8B (001)",
+  "lab": "google",
+  "value": 1226,
+  "low": 1222,
+  "high": 1230
+ },
+ {
+  "name": "Nemotron-4 340B Instruct",
+  "lab": "nvidia",
+  "value": 1225,
+  "low": 1220,
+  "high": 1230
+ },
+ {
+  "name": "Aya Expanse 32B",
+  "lab": "cohere",
+  "value": 1224,
+  "low": 1219,
+  "high": 1229
+ },
+ {
+  "name": "Llama 3 70B Instruct",
+  "lab": "meta",
+  "value": 1221,
+  "low": 1217,
+  "high": 1224
+ },
+ {
+  "name": "Claude 3 Sonnet (20240229)",
+  "lab": "anthropic",
+  "value": 1218,
+  "low": 1214,
+  "high": 1222
+ },
+ {
+  "name": "OLMo 2 32B Instruct (0325)",
+  "lab": "allenai",
+  "value": 1218,
+  "low": 1207,
+  "high": 1229
+ },
+ {
+  "name": "Reka Flash (20240904)",
+  "lab": "reka-ai",
+  "value": 1218,
+  "low": 1211,
+  "high": 1225
+ },
+ {
+  "name": "Phi-4",
+  "lab": "microsoft",
+  "value": 1217,
+  "low": 1212,
+  "high": 1221
+ },
+ {
+  "name": "Amazon Nova Micro 1.0",
+  "lab": "amazon",
+  "value": 1208,
+  "low": 1203,
+  "high": 1214
+ },
+ {
+  "name": "Gemma 2 9B IT",
+  "lab": "google",
+  "value": 1207,
+  "low": 1204,
+  "high": 1211
+ },
+ {
+  "name": "GPT-4 (0314)",
+  "lab": "openai",
+  "value": 1206,
+  "low": 1201,
+  "high": 1211
+ },
+ {
+  "name": "Command R+",
+  "lab": "cohere",
+  "value": 1204,
+  "low": 1200,
+  "high": 1208
+ },
+ {
+  "name": "Qwen2-72B-Instruct",
+  "lab": "alibaba",
+  "value": 1203,
+  "low": 1198,
+  "high": 1208
+ },
+ {
+  "name": "Hunyuan Standard 256K",
+  "lab": "tencent",
+  "value": 1202,
+  "low": 1190,
+  "high": 1213
+ },
+ {
+  "name": "Claude 3 Haiku (20240307)",
+  "lab": "anthropic",
+  "value": 1195,
+  "low": 1191,
+  "high": 1198
+ },
+ {
+  "name": "Llama 3.1 Tulu 3 8B",
+  "lab": "allenai",
+  "value": 1193,
+  "low": 1183,
+  "high": 1204
+ },
+ {
+  "name": "DeepSeek-Coder-V2",
+  "lab": "deepseek",
+  "value": 1191,
+  "low": 1185,
+  "high": 1198
+ },
+ {
+  "name": "Ministral 8B (2410)",
+  "lab": "mistral",
+  "value": 1191,
+  "low": 1182,
+  "high": 1200
+ },
+ {
+  "name": "Command R (08-2024)",
+  "lab": "cohere",
+  "value": 1187,
+  "low": 1181,
+  "high": 1194
+ },
+ {
+  "name": "Jamba 1.5 Mini",
+  "lab": "ai21-labs",
+  "value": 1187,
+  "low": 1180,
+  "high": 1194
+ },
+ {
+  "name": "Llama 3.1 8B Instruct",
+  "lab": "meta",
+  "value": 1187,
+  "low": 1182,
+  "high": 1191
+ },
+ {
+  "name": "GPT-4 (0613)",
+  "lab": "openai",
+  "value": 1186,
+  "low": 1182,
+  "high": 1190
+ },
+ {
+  "name": "Aya Expanse 8B",
+  "lab": "cohere",
+  "value": 1185,
+  "low": 1178,
+  "high": 1192
+ },
+ {
+  "name": "Mistral Large (2402)",
+  "lab": "mistral",
+  "value": 1176,
+  "low": 1172,
+  "high": 1181
+ },
+ {
+  "name": "Qwen1.5-110B-Chat",
+  "lab": "alibaba",
+  "value": 1175,
+  "low": 1169,
+  "high": 1180
+ },
+ {
+  "name": "Yi 1.5 34B Chat",
+  "lab": "zeroone-ai",
+  "value": 1173,
+  "low": 1168,
+  "high": 1178
+ },
+ {
+  "name": "Reka Flash 21B (Online, 20240226)",
+  "lab": "reka-ai",
+  "value": 1170,
+  "low": 1163,
+  "high": 1178
+ },
+ {
+  "name": "Qwen1.5-72B-Chat",
+  "lab": "alibaba",
+  "value": 1166,
+  "low": 1161,
+  "high": 1171
+ },
+ {
+  "name": "Llama 3 8B Instruct",
+  "lab": "meta",
+  "value": 1166,
+  "low": 1162,
+  "high": 1169
+ },
+ {
+  "name": "Mistral Medium",
+  "lab": "mistral",
+  "value": 1165,
+  "low": 1160,
+  "high": 1171
+ },
+ {
+  "name": "Reka Flash 21B (20240226)",
+  "lab": "reka-ai",
+  "value": 1165,
+  "low": 1159,
+  "high": 1171
+ },
+ {
+  "name": "Command R",
+  "lab": "cohere",
+  "value": 1163,
+  "low": 1158,
+  "high": 1168
+ },
+ {
+  "name": "Mixtral 8x22B Instruct v0.1",
+  "lab": "mistral",
+  "value": 1162,
+  "low": 1157,
+  "high": 1167
+ },
+ {
+  "name": "QwQ-32B-Preview",
+  "lab": "alibaba",
+  "value": 1162,
+  "low": 1150,
+  "high": 1173
+ },
+ {
+  "name": "InternLM2.5 20B Chat",
+  "lab": "internlm",
+  "value": 1158,
+  "low": 1151,
+  "high": 1165
+ },
+ {
+  "name": "Gemma 2 2B IT",
+  "lab": "google",
+  "value": 1156,
+  "low": 1152,
+  "high": 1160
+ },
+ {
+  "name": "Granite 3.1 8B Instruct",
+  "lab": "ibm",
+  "value": 1150,
+  "low": 1139,
+  "high": 1160
+ },
+ {
+  "name": "Gemini Pro (Dev API)",
+  "lab": "google",
+  "value": 1149,
+  "low": 1142,
+  "high": 1156
+ },
+ {
+  "name": "Zephyr ORPO 141B A35B v0.1",
+  "lab": "huggingface",
+  "value": 1144,
+  "low": 1133,
+  "high": 1154
+ },
+ {
+  "name": "Phi-3 Medium 4K Instruct",
+  "lab": "microsoft",
+  "value": 1138,
+  "low": 1132,
+  "high": 1143
+ },
+ {
+  "name": "Qwen1.5-32B-Chat",
+  "lab": "alibaba",
+  "value": 1137,
+  "low": 1131,
+  "high": 1143
+ },
+ {
+  "name": "Starling LM 7B Beta",
+  "lab": "nexusflow",
+  "value": 1132,
+  "low": 1125,
+  "high": 1139
+ },
+ {
+  "name": "Mixtral 8x7B Instruct v0.1",
+  "lab": "mistral",
+  "value": 1132,
+  "low": 1127,
+  "high": 1136
+ },
+ {
+  "name": "Gemini Pro",
+  "lab": "google",
+  "value": 1131,
+  "low": 1119,
+  "high": 1142
+ },
+ {
+  "name": "Yi 34B Chat",
+  "lab": "zeroone-ai",
+  "value": 1128,
+  "low": 1122,
+  "high": 1135
+ },
+ {
+  "name": "Qwen1.5-14B-Chat",
+  "lab": "alibaba",
+  "value": 1128,
+  "low": 1121,
+  "high": 1135
+ },
+ {
+  "name": "Granite 3.1 2B Instruct",
+  "lab": "ibm",
+  "value": 1127,
+  "low": 1116,
+  "high": 1138
+ },
+ {
+  "name": "GPT-3.5 Turbo (0125)",
+  "lab": "openai",
+  "value": 1125,
+  "low": 1120,
+  "high": 1130
+ },
+ {
+  "name": "Tulu 2 DPO 70B",
+  "lab": "allenai-uw",
+  "value": 1121,
+  "low": 1111,
+  "high": 1131
+ },
+ {
+  "name": "WizardLM 70B",
+  "lab": "microsoft",
+  "value": 1120,
+  "low": 1110,
+  "high": 1129
+ },
+ {
+  "name": "DBRX Instruct Preview",
+  "lab": "databricks",
+  "value": 1119,
+  "low": 1113,
+  "high": 1125
+ },
+ {
+  "name": "Llama 2 70B Chat",
+  "lab": "meta",
+  "value": 1115,
+  "low": 1110,
+  "high": 1121
+ },
+ {
+  "name": "Nous Hermes 2 Mixtral 8x7B DPO",
+  "lab": "nousresearch",
+  "value": 1112,
+  "low": 1100,
+  "high": 1124
+ },
+ {
+  "name": "Phi-3 Small 8K Instruct",
+  "lab": "microsoft",
+  "value": 1110,
+  "low": 1104,
+  "high": 1116
+ },
+ {
+  "name": "Llama 3.2 3B Instruct",
+  "lab": "meta",
+  "value": 1110,
+  "low": 1102,
+  "high": 1117
+ },
+ {
+  "name": "Starling LM 7B Alpha",
+  "lab": "uc-berkeley",
+  "value": 1108,
+  "low": 1100,
+  "high": 1116
+ },
+ {
+  "name": "OpenChat 3.5 (0106)",
+  "lab": "openchat",
+  "value": 1107,
+  "low": 1099,
+  "high": 1114
+ },
+ {
+  "name": "Vicuna 33B",
+  "lab": "lmsys",
+  "value": 1105,
+  "low": 1099,
+  "high": 1111
+ },
+ {
+  "name": "DeepSeek LLM 67B Chat",
+  "lab": "deepseek",
+  "value": 1105,
+  "low": 1094,
+  "high": 1117
+ },
+ {
+  "name": "Snowflake Arctic Instruct",
+  "lab": "snowflake",
+  "value": 1101,
+  "low": 1095,
+  "high": 1107
+ },
+ {
+  "name": "Llama 2 70B SteerLM Chat",
+  "lab": "nvidia",
+  "value": 1098,
+  "low": 1086,
+  "high": 1111
+ },
+ {
+  "name": "OpenChat 3.5",
+  "lab": "openchat",
+  "value": 1097,
+  "low": 1087,
+  "high": 1107
+ },
+ {
+  "name": "Granite 3.0 8B Instruct",
+  "lab": "ibm",
+  "value": 1096,
+  "low": 1088,
+  "high": 1105
+ },
+ {
+  "name": "GPT-3.5 Turbo (1106)",
+  "lab": "openai",
+  "value": 1094,
+  "low": 1085,
+  "high": 1103
+ },
+ {
+  "name": "Gemma 1.1 7B IT",
+  "lab": "google",
+  "value": 1094,
+  "low": 1088,
+  "high": 1100
+ },
+ {
+  "name": "OpenHermes 2.5 Mistral 7B",
+  "lab": "nousresearch",
+  "value": 1092,
+  "low": 1082,
+  "high": 1103
+ },
+ {
+  "name": "Mistral 7B Instruct v0.2",
+  "lab": "mistral",
+  "value": 1090,
+  "low": 1083,
+  "high": 1096
+ },
+ {
+  "name": "Llama 2 13B Chat",
+  "lab": "meta",
+  "value": 1084,
+  "low": 1078,
+  "high": 1091
+ },
+ {
+  "name": "Qwen1.5-7B-Chat",
+  "lab": "alibaba",
+  "value": 1083,
+  "low": 1074,
+  "high": 1093
+ },
+ {
+  "name": "SOLAR 10.7B Instruct v1.0",
+  "lab": "upstage",
+  "value": 1083,
+  "low": 1070,
+  "high": 1096
+ },
+ {
+  "name": "Dolphin 2.2.1 Mistral 7B",
+  "lab": "cognitive-computations",
+  "value": 1081,
+  "low": 1066,
+  "high": 1096
+ },
+ {
+  "name": "Phi-3 Mini 4K Instruct (June 2024)",
+  "lab": "microsoft",
+  "value": 1080,
+  "low": 1074,
+  "high": 1086
+ },
+ {
+  "name": "Granite 3.0 2B Instruct",
+  "lab": "ibm",
+  "value": 1080,
+  "low": 1072,
+  "high": 1088
+ },
+ {
+  "name": "WizardLM 13B",
+  "lab": "microsoft",
+  "value": 1077,
+  "low": 1067,
+  "high": 1086
+ },
+ {
+  "name": "Phi-3 Mini 4K Instruct",
+  "lab": "microsoft",
+  "value": 1073,
+  "low": 1067,
+  "high": 1080
+ },
+ {
+  "name": "Zephyr 7B Beta",
+  "lab": "huggingface",
+  "value": 1069,
+  "low": 1061,
+  "high": 1078
+ },
+ {
+  "name": "MPT 30B Chat",
+  "lab": "mosaicml",
+  "value": 1069,
+  "low": 1057,
+  "high": 1081
+ },
+ {
+  "name": "Code Llama 34B Instruct",
+  "lab": "meta",
+  "value": 1065,
+  "low": 1057,
+  "high": 1074
+ },
+ {
+  "name": "Zephyr 7B Alpha",
+  "lab": "huggingface",
+  "value": 1058,
+  "low": 1043,
+  "high": 1074
+ },
+ {
+  "name": "Vicuna 13B",
+  "lab": "lmsys",
+  "value": 1058,
+  "low": 1051,
+  "high": 1064
+ },
+ {
+  "name": "Code Llama 70B Instruct",
+  "lab": "meta",
+  "value": 1057,
+  "low": 1039,
+  "high": 1075
+ },
+ {
+  "name": "Gemma 7B IT",
+  "lab": "google",
+  "value": 1056,
+  "low": 1047,
+  "high": 1066
+ },
+ {
+  "name": "Llama 3.2 1B Instruct",
+  "lab": "meta",
+  "value": 1055,
+  "low": 1047,
+  "high": 1062
+ },
+ {
+  "name": "Falcon 180B Chat",
+  "lab": "tii",
+  "value": 1054,
+  "low": 1037,
+  "high": 1071
+ },
+ {
+  "name": "Llama 2 7B Chat",
+  "lab": "meta",
+  "value": 1053,
+  "low": 1046,
+  "high": 1060
+ },
+ {
+  "name": "Guanaco 33B",
+  "lab": "uw",
+  "value": 1053,
+  "low": 1041,
+  "high": 1065
+ },
+ {
+  "name": "Qwen-14B-Chat",
+  "lab": "alibaba",
+  "value": 1051,
+  "low": 1040,
+  "high": 1062
+ },
+ {
+  "name": "Phi-3 Mini 128K Instruct",
+  "lab": "microsoft",
+  "value": 1050,
+  "low": 1043,
+  "high": 1058
+ },
+ {
+  "name": "SmolLM2 1.7B Instruct",
+  "lab": "huggingface",
+  "value": 1042,
+  "low": 1028,
+  "high": 1056
+ },
+ {
+  "name": "StripedHyena Nous 7B",
+  "lab": "together-ai",
+  "value": 1038,
+  "low": 1028,
+  "high": 1049
+ },
+ {
+  "name": "OLMo 7B Instruct",
+  "lab": "allenai",
+  "value": 1032,
+  "low": 1021,
+  "high": 1043
+ },
+ {
+  "name": "Vicuna 7B",
+  "lab": "lmsys",
+  "value": 1031,
+  "low": 1022,
+  "high": 1040
+ },
+ {
+  "name": "PaLM 2",
+  "lab": "google",
+  "value": 1027,
+  "low": 1018,
+  "high": 1036
+ },
+ {
+  "name": "Mistral 7B Instruct",
+  "lab": "mistral",
+  "value": 1024,
+  "low": 1014,
+  "high": 1033
+ },
+ {
+  "name": "Gemma 1.1 2B IT",
+  "lab": "google",
+  "value": 1022,
+  "low": 1015,
+  "high": 1030
+ },
+ {
+  "name": "Gemma 2B IT",
+  "lab": "google",
+  "value": 1002,
+  "low": 991,
+  "high": 1014
+ },
+ {
+  "name": "Qwen1.5-4B-Chat",
+  "lab": "alibaba",
+  "value": 997,
+  "low": 988,
+  "high": 1006
+ },
+ {
+  "name": "Koala 13B",
+  "lab": "uc-berkeley",
+  "value": 990,
+  "low": 980,
+  "high": 999
+ },
+ {
+  "name": "ChatGLM3 6B",
+  "lab": "tsinghua",
+  "value": 972,
+  "low": 960,
+  "high": 984
+ },
+ {
+  "name": "GPT4All 13B Snoozy",
+  "lab": "nomic-ai",
+  "value": 956,
+  "low": 941,
+  "high": 971
+ },
+ {
+  "name": "MPT 7B Chat",
+  "lab": "mosaicml",
+  "value": 955,
+  "low": 944,
+  "high": 967
+ },
+ {
+  "name": "RWKV-4 Raven 14B",
+  "lab": "rwkv",
+  "value": 948,
+  "low": 937,
+  "high": 960
+ },
+ {
+  "name": "ChatGLM2 6B",
+  "lab": "tsinghua",
+  "value": 939,
+  "low": 925,
+  "high": 952
+ },
+ {
+  "name": "Alpaca 13B",
+  "lab": "stanford",
+  "value": 933,
+  "low": 922,
+  "high": 944
+ },
+ {
+  "name": "ChatGLM 6B",
+  "lab": "tsinghua",
+  "value": 918,
+  "low": 906,
+  "high": 931
+ },
+ {
+  "name": "OpenAssistant Pythia 12B",
+  "lab": "openassistant",
+  "value": 916,
+  "low": 905,
+  "high": 927
+ },
+ {
+  "name": "FastChat-T5 3B",
+  "lab": "lmsys",
+  "value": 894,
+  "low": 882,
+  "high": 907
+ },
+ {
+  "name": "StableLM Tuned Alpha 7B",
+  "lab": "stability-ai",
+  "value": 867,
+  "low": 854,
+  "high": 879
+ },
+ {
+  "name": "Dolly 2.0 12B",
+  "lab": "databricks",
+  "value": 851,
+  "low": 838,
+  "high": 864
+ },
+ {
+  "name": "LLaMA 13B",
+  "lab": "meta",
+  "value": 834,
+  "low": 818,
+  "high": 849
  }
 ]

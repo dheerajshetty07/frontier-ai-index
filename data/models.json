@@ -47,6 +47,15 @@
    "high": 180.18
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "facts": {
+    "value": 89.1,
+    "low": 87.2,
+    "high": 91,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fd5tsuHzE7Gu3UkKXDm6C5f.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -101,6 +110,15 @@
    "high": 172.79
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "facts": {
+    "value": 72.4,
+    "low": 69.6,
+    "high": 75.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPNnhoWpMf4AsU8n93S8T5X.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -162,6 +180,31 @@
    "high": 1513,
    "variant": "Gemini Helium (xHigh)"
   },
+  "coding": {
+   "value": 1539,
+   "low": 1518,
+   "high": 1560
+  },
+  "tests": {
+   "science": {
+    "value": 93.6,
+    "low": 90.5,
+    "high": 96.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2xXWrBVNs7hQ9AHubDvMSt.eval"
+   },
+   "math": {
+    "value": 88.8,
+    "low": 85.1,
+    "high": 92.4,
+    "url": null
+   },
+   "facts": {
+    "value": 72.7,
+    "low": 69.9,
+    "high": 75.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkMhLupVGjSzXSGmQnomweN.eval"
+   }
+  },
   "announcement": {
    "title": "Gemini Helium (gemini-helium) generally available (GA)",
    "url": "https://ai.google.dev/gemini-api/docs/changelog#12-18-2026",
@@ -211,6 +254,12 @@
    "high": 1415,
    "variant": "Mistral 5 Flash (max)"
   },
+  "coding": {
+   "value": 1443,
+   "low": 1420,
+   "high": 1467
+  },
+  "tests": {},
   "announcement": {
    "title": "Mistral 5. Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
@@ -260,6 +309,12 @@
    "high": 1376,
    "variant": "Mistral 5 Nano (max)"
   },
+  "coding": {
+   "value": 1432,
+   "low": 1408,
+   "high": 1455
+  },
+  "tests": {},
   "announcement": {
    "title": "Mistral 5. Nano and Flash",
    "url": "https://mistral.ai/news/mistral-5/",
@@ -303,6 +358,8 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": {
    "title": "DeepSeek-V4.1-Flash-1214 Update",
    "url": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update",
@@ -363,6 +420,31 @@
    "high": 1558,
    "variant": "GPT-6.3 Astra (Max)"
   },
+  "coding": {
+   "value": 1566,
+   "low": 1544,
+   "high": 1589
+  },
+  "tests": {
+   "science": {
+    "value": 96.5,
+    "low": 94.1,
+    "high": 99,
+    "url": null
+   },
+   "math": {
+    "value": 94.4,
+    "low": 91.7,
+    "high": 97.1,
+    "url": null
+   },
+   "facts": {
+    "value": 76.4,
+    "low": 73.8,
+    "high": 79,
+    "url": null
+   }
+  },
   "announcement": {
    "title": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -419,6 +501,27 @@
    "high": 162.97
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 92.3,
+    "low": 89.1,
+    "high": 95.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeWS7GkVRBou456gV4bfgt6.eval"
+   },
+   "math": {
+    "value": 80,
+    "low": 75.3,
+    "high": 84.7,
+    "url": null
+   },
+   "facts": {
+    "value": 29.6,
+    "low": 26.8,
+    "high": 32.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZkBM4S2PAWdY6jtakf4GcL.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -463,6 +566,27 @@
    "high": 152.96
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 88,
+    "low": 84.2,
+    "high": 91.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSZGDApfMM5CeyBWBD56CvT.eval"
+   },
+   "math": {
+    "value": 49.5,
+    "low": 43.7,
+    "high": 55.3,
+    "url": null
+   },
+   "facts": {
+    "value": 12.9,
+    "low": 10.8,
+    "high": 15,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RQ4abX6PfmL9cWTb8YQNV.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -514,6 +638,12 @@
    "high": 1455,
    "variant": "MiniMax-M4"
   },
+  "coding": {
+   "value": 1476,
+   "low": 1453,
+   "high": 1499
+  },
+  "tests": {},
   "announcement": null
  },
  {
@@ -559,6 +689,27 @@
    "high": 159.91
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 90.5,
+    "low": 87.1,
+    "high": 94,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiX99FekibijLF69a6xSPvf.eval"
+   },
+   "math": {
+    "value": 67.4,
+    "low": 61.9,
+    "high": 72.8,
+    "url": null
+   },
+   "facts": {
+    "value": 37,
+    "low": 34,
+    "high": 40,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJjagkYRRaBuoTJpLYDh9De.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -615,6 +766,31 @@
    "low": 1518,
    "high": 1530,
    "variant": "Gemini 4 Neon (xHigh)"
+  },
+  "coding": {
+   "value": 1548,
+   "low": 1537,
+   "high": 1560
+  },
+  "tests": {
+   "science": {
+    "value": 96.3,
+    "low": 93.8,
+    "high": 98.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoRxFiWKdd7DmcfFkg999ph.eval"
+   },
+   "math": {
+    "value": 91.2,
+    "low": 87.9,
+    "high": 94.5,
+    "url": null
+   },
+   "facts": {
+    "value": 75.2,
+    "low": 72.5,
+    "high": 77.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoNv3qiZwkezTmFHngNKsne.eval"
+   }
   },
   "announcement": {
    "title": "Introducing Gemini 4 Neon",
@@ -675,6 +851,31 @@
    "high": 1410,
    "variant": "GPT-6.2 Astra (Max)"
   },
+  "coding": {
+   "value": 1449,
+   "low": 1439,
+   "high": 1459
+  },
+  "tests": {
+   "science": {
+    "value": 96.8,
+    "low": 94.4,
+    "high": 99.2,
+    "url": null
+   },
+   "math": {
+    "value": 92.6,
+    "low": 89.6,
+    "high": 95.7,
+    "url": null
+   },
+   "facts": {
+    "value": 78.5,
+    "low": 76,
+    "high": 81,
+    "url": null
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-6.2 Astra and Sol",
    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -734,6 +935,31 @@
    "high": 1420,
    "variant": "GPT-6.2 Sol (Max)"
   },
+  "coding": {
+   "value": 1451,
+   "low": 1442,
+   "high": 1461
+  },
+  "tests": {
+   "science": {
+    "value": 96.2,
+    "low": 93.6,
+    "high": 98.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD2iF9SqjZaKyP3dyi7vHDq.eval"
+   },
+   "math": {
+    "value": 92.6,
+    "low": 89.6,
+    "high": 95.7,
+    "url": null
+   },
+   "facts": {
+    "value": 70.8,
+    "low": 68,
+    "high": 73.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF59Jq8ubsUwmvwK7q7xUfq.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-6.2 Astra and Sol",
    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -789,6 +1015,27 @@
    "high": 162.06
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 94,
+    "low": 90.9,
+    "high": 97.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJymHNEjNLezBkB7xketUQW.eval"
+   },
+   "math": {
+    "value": 78.6,
+    "low": 73.8,
+    "high": 83.4,
+    "url": null
+   },
+   "facts": {
+    "value": 54.1,
+    "low": 51,
+    "high": 57.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkJsZPr4qVFgYzKv39fBRk6.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -845,6 +1092,31 @@
    "low": 1500,
    "high": 1513,
    "variant": "Gemini 4 Hydrogen (xHigh)"
+  },
+  "coding": {
+   "value": 1512,
+   "low": 1500,
+   "high": 1524
+  },
+  "tests": {
+   "science": {
+    "value": 96.8,
+    "low": 94.5,
+    "high": 99.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXRQWGQeJDNvVcvSYCn247P.eval"
+   },
+   "math": {
+    "value": 88.1,
+    "low": 84.3,
+    "high": 91.8,
+    "url": null
+   },
+   "facts": {
+    "value": 70.9,
+    "low": 68.1,
+    "high": 73.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBTWvEjbekh8TC7kWurJnrR.eval"
+   }
   },
   "announcement": {
    "title": "Introducing Gemini 4 Hydrogen",
@@ -907,6 +1179,31 @@
    "high": 1545,
    "variant": "Gemini 4 Carbon (High)"
   },
+  "coding": {
+   "value": 1549,
+   "low": 1537,
+   "high": 1561
+  },
+  "tests": {
+   "science": {
+    "value": 96.5,
+    "low": 94.2,
+    "high": 98.9,
+    "url": null
+   },
+   "math": {
+    "value": 90.5,
+    "low": 87.1,
+    "high": 93.9,
+    "url": null
+   },
+   "facts": {
+    "value": 77.7,
+    "low": 75.1,
+    "high": 80.3,
+    "url": null
+   }
+  },
   "announcement": {
    "title": "Gemini 4 Carbon is now available",
    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
@@ -966,6 +1263,31 @@
    "high": 1487,
    "variant": "Claude Fable 5.2 (Max)"
   },
+  "coding": {
+   "value": 1492,
+   "low": 1477,
+   "high": 1506
+  },
+  "tests": {
+   "science": {
+    "value": 96,
+    "low": 93.4,
+    "high": 98.6,
+    "url": null
+   },
+   "math": {
+    "value": 95.1,
+    "low": 92.6,
+    "high": 97.6,
+    "url": null
+   },
+   "facts": {
+    "value": 94,
+    "low": 92.5,
+    "high": 95.5,
+    "url": null
+   }
+  },
   "announcement": {
    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -1022,6 +1344,15 @@
    "high": 160.36
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "math": {
+    "value": 72.6,
+    "low": 67.4,
+    "high": 77.8,
+    "url": null
+   }
+  },
   "announcement": null
  },
  {
@@ -1077,6 +1408,31 @@
    "high": 1432,
    "variant": "GPT-6.1 Terra (Max)"
   },
+  "coding": {
+   "value": 1476,
+   "low": 1464,
+   "high": 1487
+  },
+  "tests": {
+   "science": {
+    "value": 94.3,
+    "low": 91.4,
+    "high": 97.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5Jm2Rvv9sNx7M8nodinFAp.eval"
+   },
+   "math": {
+    "value": 90.9,
+    "low": 87.5,
+    "high": 94.2,
+    "url": null
+   },
+   "facts": {
+    "value": 57.3,
+    "low": 54.2,
+    "high": 60.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBixeio8A6SejZtUzFXFSXK.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-6.1 Terra",
    "url": "https://openai.com/index/introducing-gpt-6-1-terra",
@@ -1124,6 +1480,31 @@
    "high": 1468,
    "variant": "Kimi K3.1 Pro (Max)"
   },
+  "coding": {
+   "value": 1492,
+   "low": 1481,
+   "high": 1504
+  },
+  "tests": {
+   "science": {
+    "value": 94.2,
+    "low": 91.4,
+    "high": 97,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2bhYPjF6VRWc5CeERGq8g5.eval"
+   },
+   "math": {
+    "value": 78.2,
+    "low": 73.4,
+    "high": 83,
+    "url": null
+   },
+   "facts": {
+    "value": 62.2,
+    "low": 59.2,
+    "high": 65.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHumfsXVh5BZWuTo6Z8Gqnf.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -1164,6 +1545,8 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -1221,6 +1604,19 @@
    "high": 1511,
    "variant": "Muse Wonder (Max)"
   },
+  "coding": {
+   "value": 1525,
+   "low": 1516,
+   "high": 1534
+  },
+  "tests": {
+   "math": {
+    "value": 82.1,
+    "low": 77.6,
+    "high": 86.6,
+    "url": null
+   }
+  },
   "announcement": null
  },
  {
@@ -1276,6 +1672,31 @@
    "high": 1405,
    "variant": "Claude Haiku 5.5 (High)"
   },
+  "coding": {
+   "value": 1454,
+   "low": 1445,
+   "high": 1463
+  },
+  "tests": {
+   "science": {
+    "value": 89.6,
+    "low": 85.8,
+    "high": 93.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZEKWTGJiWFscHimMkiUmec.eval"
+   },
+   "math": {
+    "value": 75.1,
+    "low": 70.1,
+    "high": 80.1,
+    "url": null
+   },
+   "facts": {
+    "value": 23.8,
+    "low": 21.2,
+    "high": 26.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNwnrUMtveqHDYB2Um4ycmA.eval"
+   }
+  },
   "announcement": {
    "title": "We’ve launched Claude Haiku 5.5 (claude-haiku-5-5), our most capable model tuned for high-volume and latency-sensitive work.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview#october-7-2026",
@@ -1328,6 +1749,25 @@
    "low": 1409,
    "high": 1421,
    "variant": "Mistral Large 4"
+  },
+  "coding": {
+   "value": 1463,
+   "low": 1452,
+   "high": 1473
+  },
+  "tests": {
+   "science": {
+    "value": 90.2,
+    "low": 86.6,
+    "high": 93.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbrFy5AcCtkxoccgJToWYmR.eval"
+   },
+   "facts": {
+    "value": 22.4,
+    "low": 19.8,
+    "high": 25,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJYSfRXRddi6hYzpnSD3G7V.eval"
+   }
   },
   "announcement": {
    "title": "Introducing Mistral Large 4",
@@ -1388,6 +1828,31 @@
    "high": 1451,
    "variant": "GPT-6.1 Sol (Max)"
   },
+  "coding": {
+   "value": 1492,
+   "low": 1482,
+   "high": 1502
+  },
+  "tests": {
+   "science": {
+    "value": 95.4,
+    "low": 92.7,
+    "high": 98.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLspviLnbeZ82WCngWp6rwR.eval"
+   },
+   "math": {
+    "value": 93.7,
+    "low": 90.9,
+    "high": 96.5,
+    "url": null
+   },
+   "facts": {
+    "value": 73.9,
+    "low": 71.2,
+    "high": 76.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdfT5VD7cQug8XW6GQHyJUF.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-6.1 Sol",
    "url": "https://openai.com/index/introducing-gpt-6-1-sol",
@@ -1446,6 +1911,31 @@
    "low": 1465,
    "high": 1475,
    "variant": "Claude Sonnet 5.5 (xHigh)"
+  },
+  "coding": {
+   "value": 1501,
+   "low": 1491,
+   "high": 1510
+  },
+  "tests": {
+   "science": {
+    "value": 95.6,
+    "low": 92.9,
+    "high": 98.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQPk8jbJvo4986sbWtdte6J.eval"
+   },
+   "math": {
+    "value": 88.8,
+    "low": 85.1,
+    "high": 92.4,
+    "url": null
+   },
+   "facts": {
+    "value": 46.5,
+    "low": 43.4,
+    "high": 49.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGtJ5yd3ZPQ7HVcm6Q9ssQz.eval"
+   }
   },
   "announcement": {
    "title": "We’ve launched Claude Sonnet 5.5 (claude-sonnet-5-5). It’s available on the Claude API, Claude in Amazon Bedrock, Claude Platform on AWS…",
@@ -1506,6 +1996,31 @@
    "high": 1516,
    "variant": "Claude Opus 5.5 (High)"
   },
+  "coding": {
+   "value": 1538,
+   "low": 1528,
+   "high": 1547
+  },
+  "tests": {
+   "science": {
+    "value": 94.1,
+    "low": 91.1,
+    "high": 97,
+    "url": null
+   },
+   "math": {
+    "value": 91.2,
+    "low": 87.9,
+    "high": 94.5,
+    "url": null
+   },
+   "facts": {
+    "value": 72.2,
+    "low": 69.4,
+    "high": 75,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCgLfiGcNwMPVzxr8GdNUAK.eval"
+   }
+  },
   "announcement": {
    "title": "We’ve launched Claude Opus 5.5 (claude-opus-5-5), a model for long-running agentic coding and knowledge work.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview#september-22-2026",
@@ -1564,6 +2079,31 @@
    "low": 1385,
    "high": 1392,
    "variant": "GPT-6 Luna (Max)"
+  },
+  "coding": {
+   "value": 1431,
+   "low": 1425,
+   "high": 1436
+  },
+  "tests": {
+   "science": {
+    "value": 90.5,
+    "low": 86.8,
+    "high": 94.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7F3QFMAkwnCV62HcvxP96q.eval"
+   },
+   "math": {
+    "value": 78.9,
+    "low": 74.2,
+    "high": 83.7,
+    "url": null
+   },
+   "facts": {
+    "value": 41.4,
+    "low": 38.3,
+    "high": 44.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHX9sRVWJtZiNvneALnVzs8.eval"
+   }
   },
   "announcement": {
    "title": "Introducing GPT-6 Sol and Luna",
@@ -1624,6 +2164,31 @@
    "high": 1405,
    "variant": "GPT-6 Sol (Max)"
   },
+  "coding": {
+   "value": 1452,
+   "low": 1444,
+   "high": 1461
+  },
+  "tests": {
+   "science": {
+    "value": 94.3,
+    "low": 91.4,
+    "high": 97.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaJD7ZfFftu2cZoToJhhzF7.eval"
+   },
+   "math": {
+    "value": 89.8,
+    "low": 86.3,
+    "high": 93.3,
+    "url": null
+   },
+   "facts": {
+    "value": 60.7,
+    "low": 57.7,
+    "high": 63.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdonMeEKBZZdqpQsojKWJEm.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-6 Sol and Luna",
    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
@@ -1683,6 +2248,31 @@
    "high": 1403,
    "variant": "Grok 4.7 (xHigh)"
   },
+  "coding": {
+   "value": 1425,
+   "low": 1417,
+   "high": 1433
+  },
+  "tests": {
+   "science": {
+    "value": 92.7,
+    "low": 89.7,
+    "high": 95.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhxAhYJfXdPNanxatXpG5hC.eval"
+   },
+   "math": {
+    "value": 53,
+    "low": 47.2,
+    "high": 58.8,
+    "url": null
+   },
+   "facts": {
+    "value": 56,
+    "low": 52.9,
+    "high": 59.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6izDCw5ygCLZJEKPS8jV5T.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -1724,6 +2314,8 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -1778,6 +2370,31 @@
    "low": 1439,
    "high": 1448,
    "variant": "GPT-6 Astra (Max)"
+  },
+  "coding": {
+   "value": 1496,
+   "low": 1488,
+   "high": 1505
+  },
+  "tests": {
+   "science": {
+    "value": 95.8,
+    "low": 93.1,
+    "high": 98.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3h8STJpG2VzY9LiBUzwotv.eval"
+   },
+   "math": {
+    "value": 93.7,
+    "low": 90.9,
+    "high": 96.5,
+    "url": null
+   },
+   "facts": {
+    "value": 75.6,
+    "low": 72.9,
+    "high": 78.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPppwnX7EjXx2SeTcFN8Ujn.eval"
+   }
   },
   "announcement": {
    "title": "GPT-6 Astra: A new generation of intelligence",
@@ -1844,6 +2461,31 @@
    "high": 1504,
    "variant": "Gemini 3.8 Flash (High)"
   },
+  "coding": {
+   "value": 1509,
+   "low": 1503,
+   "high": 1514
+  },
+  "tests": {
+   "science": {
+    "value": 95.4,
+    "low": 92.6,
+    "high": 98.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBr3mjs2GrYcCwX9AMwcihU.eval"
+   },
+   "math": {
+    "value": 68.4,
+    "low": 63,
+    "high": 73.8,
+    "url": null
+   },
+   "facts": {
+    "value": 69.7,
+    "low": 66.9,
+    "high": 72.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgZ4bwozTKtpmZTqnqX3a33.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
    "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
@@ -1905,6 +2547,19 @@
    "high": 1497,
    "variant": "Muse Spark 1.3 (Max)"
   },
+  "coding": {
+   "value": 1510,
+   "low": 1503,
+   "high": 1517
+  },
+  "tests": {
+   "math": {
+    "value": 74.4,
+    "low": 69.3,
+    "high": 79.5,
+    "url": null
+   }
+  },
   "announcement": null
  },
  {
@@ -1960,6 +2615,25 @@
    "high": 1516,
    "variant": "Claude Fable 5.1 (Max)"
   },
+  "coding": {
+   "value": 1529,
+   "low": 1519,
+   "high": 1538
+  },
+  "tests": {
+   "math": {
+    "value": 90.2,
+    "low": 86.7,
+    "high": 93.6,
+    "url": null
+   },
+   "facts": {
+    "value": 70.8,
+    "low": 68,
+    "high": 73.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FExyL3GN8s34tizrXV3VmS3.eval"
+   }
+  },
   "announcement": {
    "title": "We’ve launched Claude Fable 5.1 (claude-fable-5-1), the successor to Claude Fable 5 for long-running agentic coding, knowledge work, and…",
    "url": "https://platform.claude.com/docs/en/release-notes/overview#september-1-2026",
@@ -2014,6 +2688,25 @@
    "high": 1474,
    "variant": "GLM-5.3-Flash"
   },
+  "coding": {
+   "value": 1509,
+   "low": 1503,
+   "high": 1515
+  },
+  "tests": {
+   "science": {
+    "value": 90.2,
+    "low": 86.8,
+    "high": 93.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJvt5BNr4ERbE9QGgMcEbmT.eval"
+   },
+   "math": {
+    "value": 55.8,
+    "low": 50,
+    "high": 61.6,
+    "url": null
+   }
+  },
   "announcement": null
  },
  {
@@ -2060,6 +2753,8 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -2107,6 +2802,31 @@
    "high": 1481,
    "variant": "GLM-5.3 (Max)"
   },
+  "coding": {
+   "value": 1500,
+   "low": 1493,
+   "high": 1507
+  },
+  "tests": {
+   "science": {
+    "value": 90.9,
+    "low": 87.8,
+    "high": 94,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdLDBahYBTGRNjbsXA5pyr3.eval"
+   },
+   "math": {
+    "value": 68.8,
+    "low": 63.4,
+    "high": 74.2,
+    "url": null
+   },
+   "facts": {
+    "value": 41,
+    "low": 38,
+    "high": 44,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTY8R8FV7zCwByEipkqyg2P.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -2153,6 +2873,31 @@
    "low": 1448,
    "high": 1456,
    "variant": "DeepSeek-V4-Pro"
+  },
+  "coding": {
+   "value": 1470,
+   "low": 1464,
+   "high": 1476
+  },
+  "tests": {
+   "science": {
+    "value": 90.9,
+    "low": 86.9,
+    "high": 94.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTPdRwHTJtaJYSu2Cxc5Czn.eval"
+   },
+   "math": {
+    "value": 45.3,
+    "low": 39.5,
+    "high": 51.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKUar3FaFjzq5SMKrEhtn8e.eval"
+   },
+   "facts": {
+    "value": 47,
+    "low": 43.9,
+    "high": 50.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSq9xqkVTmFvELpQy9KH5TM.eval"
+   }
   },
   "announcement": {
    "title": "DeepSeek-V4-Pro Update",
@@ -2213,6 +2958,31 @@
    "high": 1434,
    "variant": "Grok 4.6 (High)"
   },
+  "coding": {
+   "value": 1463,
+   "low": 1456,
+   "high": 1471
+  },
+  "tests": {
+   "science": {
+    "value": 94,
+    "low": 91.2,
+    "high": 96.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhnP6Z88x8bPEBRZ2PW6kps.eval"
+   },
+   "math": {
+    "value": 66,
+    "low": 60.5,
+    "high": 71.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZb2AKwa942D7dBTTcebAba.eval"
+   },
+   "facts": {
+    "value": 49.3,
+    "low": 46.2,
+    "high": 52.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTpHYtuPG6kYZFvMK7Z6Hqj.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -2270,6 +3040,19 @@
    "high": 1489,
    "variant": "Muse Spark 1.2 (xHigh)"
   },
+  "coding": {
+   "value": 1505,
+   "low": 1496,
+   "high": 1514
+  },
+  "tests": {
+   "facts": {
+    "value": 60.3,
+    "low": 57.3,
+    "high": 63.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmLLmVVvo6t23MM5yxq7ryW.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -2319,6 +3102,31 @@
    "low": 1482,
    "high": 1490,
    "variant": "Qwen3.8-Max"
+  },
+  "coding": {
+   "value": 1502,
+   "low": 1496,
+   "high": 1509
+  },
+  "tests": {
+   "science": {
+    "value": 92.7,
+    "low": 89.4,
+    "high": 96,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTEVNDC9QXBh7PQvX9kHZip.eval"
+   },
+   "math": {
+    "value": 74.7,
+    "low": 69.7,
+    "high": 79.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FABT89ieSWGnGj4RYMduHiG.eval"
+   },
+   "facts": {
+    "value": 45.8,
+    "low": 42.7,
+    "high": 48.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fbfftd5EzUK9yAekafEofvK.eval"
+   }
   },
   "announcement": null
  },
@@ -2374,6 +3182,31 @@
    "low": 1502,
    "high": 1511,
    "variant": "Claude Opus 5 (Max)"
+  },
+  "coding": {
+   "value": 1531,
+   "low": 1524,
+   "high": 1539
+  },
+  "tests": {
+   "science": {
+    "value": 93.9,
+    "low": 91,
+    "high": 96.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD3mtasTumfvjR4fjmnHWRy.eval"
+   },
+   "math": {
+    "value": 85.6,
+    "low": 81.5,
+    "high": 89.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fff7GeS7rdperjxSBZ7MHZY.eval"
+   },
+   "facts": {
+    "value": 59.9,
+    "low": 56.9,
+    "high": 62.9,
+    "url": null
+   }
   },
   "announcement": {
    "title": "We’ve launched Claude Opus 5 (claude-opus-5), a step-change improvement over Claude Opus 4.8.",
@@ -2435,6 +3268,25 @@
    "low": 1431,
    "high": 1440,
    "variant": "Gemini 3.5 Flash-Lite"
+  },
+  "coding": {
+   "value": 1454,
+   "low": 1447,
+   "high": 1461
+  },
+  "tests": {
+   "science": {
+    "value": 83.3,
+    "low": 78.1,
+    "high": 88.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fchbh6XstiqtUa5W9zuyfjS.eval"
+   },
+   "math": {
+    "value": 26,
+    "low": 20.9,
+    "high": 31.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8o2J9uQLKDCTiCFwYdkJRK.eval"
+   }
   },
   "announcement": {
    "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
@@ -2501,6 +3353,31 @@
    "high": 1484,
    "variant": "Gemini 3.6 Flash (High)"
   },
+  "coding": {
+   "value": 1491,
+   "low": 1484,
+   "high": 1498
+  },
+  "tests": {
+   "science": {
+    "value": 94.1,
+    "low": 91.4,
+    "high": 96.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F86SY5JbPB49xXhHFQW6tHu.eval"
+   },
+   "math": {
+    "value": 58.9,
+    "low": 53.2,
+    "high": 64.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fnb9LnDeeQyvRCqsbsTANGD.eval"
+   },
+   "facts": {
+    "value": 66.2,
+    "low": 63.3,
+    "high": 69.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF83pa7Gfsb4UNVttTnS5Hk.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
    "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber/",
@@ -2547,6 +3424,31 @@
    "low": 1471,
    "high": 1479,
    "variant": "Kimi K3 (Max)"
+  },
+  "coding": {
+   "value": 1505,
+   "low": 1499,
+   "high": 1511
+  },
+  "tests": {
+   "science": {
+    "value": 93.1,
+    "low": 90.2,
+    "high": 96,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FB8MaPUe3EYwUZASsNqE7C9.eval"
+   },
+   "math": {
+    "value": 72.2,
+    "low": 67,
+    "high": 77.4,
+    "url": null
+   },
+   "facts": {
+    "value": 50.6,
+    "low": 47.5,
+    "high": 53.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmZLWt2JSYvJyGhMvji7CT8.eval"
+   }
   },
   "announcement": null
  },
@@ -2598,6 +3500,21 @@
    "high": 146.73
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 82.3,
+    "low": 77,
+    "high": 87.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fi6i3gQf3ng2aAipvowPpws.eval"
+   },
+   "math": {
+    "value": 19.3,
+    "low": 14.7,
+    "high": 23.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdoNrgGQY5SytQV22WRqw5L.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -2652,6 +3569,31 @@
    "low": 1427,
    "high": 1436,
    "variant": "GPT-5.6 Luna (xHigh)"
+  },
+  "coding": {
+   "value": 1468,
+   "low": 1461,
+   "high": 1474
+  },
+  "tests": {
+   "science": {
+    "value": 91.6,
+    "low": 88.2,
+    "high": 95,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLWkDtkmd3TNmLzMhfZD5HW.eval"
+   },
+   "math": {
+    "value": 82.1,
+    "low": 77.6,
+    "high": 86.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYLAk5J3Wd8EruVXee8bAQb.eval"
+   },
+   "facts": {
+    "value": 41,
+    "low": 38,
+    "high": 44,
+    "url": null
+   }
   },
   "announcement": null
  },
@@ -2708,6 +3650,31 @@
    "high": 1462,
    "variant": "GPT-5.6 Sol (xHigh)"
   },
+  "coding": {
+   "value": 1495,
+   "low": 1489,
+   "high": 1502
+  },
+  "tests": {
+   "science": {
+    "value": 93.5,
+    "low": 90.4,
+    "high": 96.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnuKCgZReCBsXKCkNj9bK37.eval"
+   },
+   "math": {
+    "value": 89.1,
+    "low": 85.5,
+    "high": 92.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVBpT2WWYKBZtUxG9Z3svGh.eval"
+   },
+   "facts": {
+    "value": 69.7,
+    "low": 66.9,
+    "high": 72.5,
+    "url": null
+   }
+  },
   "announcement": null
  },
  {
@@ -2762,6 +3729,31 @@
    "low": 1445,
    "high": 1453,
    "variant": "GPT-5.6 Terra (xHigh)"
+  },
+  "coding": {
+   "value": 1485,
+   "low": 1478,
+   "high": 1491
+  },
+  "tests": {
+   "science": {
+    "value": 93.3,
+    "low": 90.3,
+    "high": 96.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4bLcFNu5zF6YuZf3qVKoHE.eval"
+   },
+   "math": {
+    "value": 86,
+    "low": 81.9,
+    "high": 90,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJ6evjTMgHkrun8txnEvzdN.eval"
+   },
+   "facts": {
+    "value": 43.2,
+    "low": 40.1,
+    "high": 46.3,
+    "url": null
+   }
   },
   "announcement": null
  },
@@ -2818,6 +3810,31 @@
    "high": 1452,
    "variant": "Grok 4.5"
   },
+  "coding": {
+   "value": 1475,
+   "low": 1468,
+   "high": 1481
+  },
+  "tests": {
+   "science": {
+    "value": 93.4,
+    "low": 90.6,
+    "high": 96.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9kSgmUd9vh4CBXz3tJhctN.eval"
+   },
+   "math": {
+    "value": 57.2,
+    "low": 51.4,
+    "high": 62.9,
+    "url": null
+   },
+   "facts": {
+    "value": 48.3,
+    "low": 45.2,
+    "high": 51.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7HWW3sjRstKzb9JpcnvLaV.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -2873,6 +3890,31 @@
    "high": 1446,
    "variant": "Claude Sonnet 5 (High)"
   },
+  "coding": {
+   "value": 1483,
+   "low": 1477,
+   "high": 1489
+  },
+  "tests": {
+   "science": {
+    "value": 90.5,
+    "low": 87,
+    "high": 94,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHhiYxEx3Bf8YDPUh34K4DC.eval"
+   },
+   "math": {
+    "value": 65.6,
+    "low": 60.1,
+    "high": 71.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FV6YuGpcu8MCbJNXKoJMA6b.eval"
+   },
+   "facts": {
+    "value": 33.7,
+    "low": 30.8,
+    "high": 36.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLPo74T9L3CawnKX5LLUrSZ.eval"
+   }
+  },
   "announcement": {
    "title": "We’ve launched Claude Sonnet 5 (claude-sonnet-5), the next generation of our Sonnet model family, at introductory pricing of $2 / $10 USD…",
    "url": "https://platform.claude.com/docs/en/release-notes/overview#june-30-2026",
@@ -2924,6 +3966,31 @@
    "high": 1474,
    "variant": "GLM-5.2 (Max)"
   },
+  "coding": {
+   "value": 1488,
+   "low": 1482,
+   "high": 1494
+  },
+  "tests": {
+   "science": {
+    "value": 91.9,
+    "low": 88.7,
+    "high": 95,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fc5kpB4axzmygRywWqBKFmv.eval"
+   },
+   "math": {
+    "value": 59.2,
+    "low": 53.4,
+    "high": 65,
+    "url": null
+   },
+   "facts": {
+    "value": 34.2,
+    "low": 31.3,
+    "high": 37.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWgjFZzojpiv54XqUhvfuUG.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -2946,6 +4013,8 @@
   "priceCheck": "none",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -3000,6 +4069,31 @@
    "low": 1488,
    "high": 1496,
    "variant": "Claude Fable 5 (High)"
+  },
+  "coding": {
+   "value": 1518,
+   "low": 1512,
+   "high": 1525
+  },
+  "tests": {
+   "science": {
+    "value": 93.9,
+    "low": 90.6,
+    "high": 97.2,
+    "url": null
+   },
+   "math": {
+    "value": 87,
+    "low": 83.1,
+    "high": 90.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FE28uZiJvrPgKtawbJpoZQ8.eval"
+   },
+   "facts": {
+    "value": 70.7,
+    "low": 67.9,
+    "high": 73.5,
+    "url": null
+   }
   },
   "announcement": {
    "title": "We’ve launched Claude Fable 5 (claude-fable-5), our most capable model open to all customers, alongside Claude Mythos 5 (claude-mythos-5)…",
@@ -3060,6 +4154,25 @@
    "high": 1458,
    "variant": "Qwen3.7-Plus"
   },
+  "coding": {
+   "value": 1472,
+   "low": 1466,
+   "high": 1479
+  },
+  "tests": {
+   "science": {
+    "value": 87.9,
+    "low": 83.3,
+    "high": 92.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FURoWjw9Htc6QPwABVcrybw.eval"
+   },
+   "math": {
+    "value": 34.4,
+    "low": 28.9,
+    "high": 39.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTt8tBXHoCEYqGLePWXkM8u.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3108,6 +4221,19 @@
    "low": 1421,
    "high": 1428,
    "variant": "MiniMax-M3"
+  },
+  "coding": {
+   "value": 1465,
+   "low": 1460,
+   "high": 1470
+  },
+  "tests": {
+   "science": {
+    "value": 90.9,
+    "low": 86.9,
+    "high": 94.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhDESmyGFrbZDomjff3rqzD.eval"
+   }
   },
   "announcement": null
  },
@@ -3164,6 +4290,31 @@
    "high": 1466,
    "variant": "Claude Opus 4.8 (High)"
   },
+  "coding": {
+   "value": 1491,
+   "low": 1485,
+   "high": 1497
+  },
+  "tests": {
+   "science": {
+    "value": 91,
+    "low": 87.3,
+    "high": 94.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdqgqP2uEPswfECCVj2Kbr9.eval"
+   },
+   "math": {
+    "value": 80,
+    "low": 75.3,
+    "high": 84.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGVmgtgKMwEqc54f3jA7auP.eval"
+   },
+   "facts": {
+    "value": 53,
+    "low": 49.9,
+    "high": 56.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FViC6pxQZUVS3E9M9iEubF7.eval"
+   }
+  },
   "announcement": {
    "title": "We’ve launched Claude Opus 4.8 (claude-opus-4-8), our most capable model.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview#may-28-2026",
@@ -3216,6 +4367,27 @@
    "high": 156.32
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 90.9,
+    "low": 86.9,
+    "high": 94.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FW6mTanyjvXhasFBzHukv4S.eval"
+   },
+   "math": {
+    "value": 64.6,
+    "low": 59,
+    "high": 70.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRG2biwnmGybSVTVxxMdRWa.eval"
+   },
+   "facts": {
+    "value": 55.8,
+    "low": 52.7,
+    "high": 58.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDMjUrG6eZEqwcQ4SqUoViu.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3239,6 +4411,8 @@
   "priceCheck": "none",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -3291,6 +4465,21 @@
    "high": 146.19
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 81.8,
+    "low": 76.4,
+    "high": 87.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnE4hmJo3QV6X5jeGWAeAze.eval"
+   },
+   "math": {
+    "value": 27.7,
+    "low": 22.5,
+    "high": 32.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMVZf59jt9uEoWG9w5W9apB.eval"
+   }
+  },
   "announcement": {
    "title": "Released gemini-3.1-flash-lite, the generally available (GA) version of Gemini 3.1 Flash-Lite, optimized for speed, scale, and cost…",
    "url": "https://ai.google.dev/gemini-api/docs/changelog#05-07-2026",
@@ -3345,6 +4534,27 @@
    "high": 145.99
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 83.3,
+    "low": 78.1,
+    "high": 88.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FH2FvRXagQRQmiNa7WrNMU2.eval"
+   },
+   "math": {
+    "value": 22.5,
+    "low": 17.6,
+    "high": 27.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRoscWx4NUGVqcHdko6QhKd.eval"
+   },
+   "facts": {
+    "value": 15.9,
+    "low": 13.6,
+    "high": 18.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFoMSS4FmH3VxpsvZiUJPCv.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3400,6 +4610,31 @@
    "high": 1475,
    "variant": "GPT-5.5 (High)"
   },
+  "coding": {
+   "value": 1494,
+   "low": 1488,
+   "high": 1500
+  },
+  "tests": {
+   "science": {
+    "value": 94,
+    "low": 91,
+    "high": 97,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFUv4EUwR78nAsdGbiwiLEr.eval"
+   },
+   "math": {
+    "value": 85.3,
+    "low": 81.1,
+    "high": 89.4,
+    "url": null
+   },
+   "facts": {
+    "value": 63,
+    "low": 60,
+    "high": 66,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTijCafTTJUFrJ6jPGvBbgq.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-5.5",
    "url": "https://openai.com/index/introducing-gpt-5-5",
@@ -3454,6 +4689,21 @@
    "high": 166.08
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 93.9,
+    "low": 90.8,
+    "high": 97,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcBmhJzrC3SkfZ7uVgGVYZX.eval"
+   },
+   "math": {
+    "value": 87.7,
+    "low": 83.9,
+    "high": 91.5,
+    "url": null
+   }
+  },
   "announcement": null
  },
  {
@@ -3498,6 +4748,21 @@
    "high": 148.83
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 85.9,
+    "low": 81,
+    "high": 90.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbuLf8Ne29xmzMZBRQkvrQG.eval"
+   },
+   "math": {
+    "value": 35.1,
+    "low": 29.5,
+    "high": 40.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVonoEhAsGSJ2FHU33qnhui.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3549,6 +4814,12 @@
    "high": 1401,
    "variant": "Grok 4.3"
   },
+  "coding": {
+   "value": 1414,
+   "low": 1408,
+   "high": 1420
+  },
+  "tests": {},
   "announcement": null
  },
  {
@@ -3593,6 +4864,21 @@
    "high": 145.77
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 84.8,
+    "low": 79.8,
+    "high": 89.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9kErpmgQ42wTvgJaFn478v.eval"
+   },
+   "math": {
+    "value": 20.4,
+    "low": 15.7,
+    "high": 25,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYRvn36dmMyDbS5e4XkF4Xi.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3647,6 +4933,31 @@
    "low": 1486,
    "high": 1494,
    "variant": "Claude Opus 4.7 (High)"
+  },
+  "coding": {
+   "value": 1519,
+   "low": 1514,
+   "high": 1525
+  },
+  "tests": {
+   "science": {
+    "value": 90.2,
+    "low": 86.5,
+    "high": 93.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVJezHrJ5YPCbpui8pZgcJg.eval"
+   },
+   "math": {
+    "value": 70.2,
+    "low": 64.9,
+    "high": 75.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZkNQ7GER7Mc9FSPmpUzgKH.eval"
+   },
+   "facts": {
+    "value": 51.7,
+    "low": 48.6,
+    "high": 54.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2c4rvmf5N7QXTugrFLMZ83.eval"
+   }
   },
   "announcement": {
    "title": "We’ve launched Claude Opus 4.7, our most capable model for complex reasoning and agentic coding, at the same $5 / $25 USD per MTok pricing…",
@@ -3709,6 +5020,19 @@
    "high": 1484,
    "variant": "Muse Spark 1.1"
   },
+  "coding": {
+   "value": 1499,
+   "low": 1493,
+   "high": 1505
+  },
+  "tests": {
+   "facts": {
+    "value": 57.8,
+    "low": 54.7,
+    "high": 60.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbCdwpRXgZtvQLYC4wA9JXr.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3756,6 +5080,31 @@
    "high": 1466,
    "variant": "GLM-5.1"
   },
+  "coding": {
+   "value": 1486,
+   "low": 1480,
+   "high": 1491
+  },
+  "tests": {
+   "science": {
+    "value": 89.9,
+    "low": 85.7,
+    "high": 94.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCBbeMKRRSeRsXnvSfn7Png.eval"
+   },
+   "math": {
+    "value": 36.8,
+    "low": 31.2,
+    "high": 42.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMhwme9odWJMzMjoYkW8r6B.eval"
+   },
+   "facts": {
+    "value": 34,
+    "low": 31.1,
+    "high": 36.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FR2fMFAtRXah864hMifdQGV.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3779,6 +5128,8 @@
   "priceCheck": "none",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -3806,6 +5157,27 @@
    "high": 147.66
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 86.6,
+    "low": 82.8,
+    "high": 90.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbpWovGLzH5MRm4E9A4X3ds.eval"
+   },
+   "math": {
+    "value": 40,
+    "low": 34.3,
+    "high": 45.7,
+    "url": null
+   },
+   "facts": {
+    "value": 10.9,
+    "low": 9,
+    "high": 12.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fb4oYaNUkP5yEZnyqT4H4k6.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3861,6 +5233,31 @@
    "high": 1440,
    "variant": "Qwen3.6-Plus"
   },
+  "coding": {
+   "value": 1467,
+   "low": 1461,
+   "high": 1474
+  },
+  "tests": {
+   "science": {
+    "value": 88.4,
+    "low": 83.9,
+    "high": 92.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Ff6ZdMtRpdfskGbrBCzrKSn.eval"
+   },
+   "math": {
+    "value": 38.2,
+    "low": 32.6,
+    "high": 43.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjbyVWnEvvFVNNc8AEF6WcQ.eval"
+   },
+   "facts": {
+    "value": 44.1,
+    "low": 41.1,
+    "high": 47.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4LWNorP8Fy8V8doxirNFcH.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -3915,6 +5312,31 @@
    "high": 1416,
    "variant": "GPT-5.4 mini (High)"
   },
+  "coding": {
+   "value": 1439,
+   "low": 1433,
+   "high": 1445
+  },
+  "tests": {
+   "science": {
+    "value": 86.9,
+    "low": 82.2,
+    "high": 91.6,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgKB2rCD7mHzFN2MCt2YCni.eval"
+   },
+   "math": {
+    "value": 51.2,
+    "low": 45.4,
+    "high": 57,
+    "url": null
+   },
+   "facts": {
+    "value": 29.4,
+    "low": 26.6,
+    "high": 32.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZ3pjKgAULY9j9wmzQpdqZG.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-5.4 mini and nano",
    "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
@@ -3959,6 +5381,8 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": {
    "title": "Introducing Mistral Small 4",
    "url": "https://mistral.ai/news/mistral-small-4/",
@@ -3995,6 +5419,8 @@
   "priceCheck": "single",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -4045,6 +5471,27 @@
    "high": 153.42
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 89.3,
+    "low": 85.7,
+    "high": 93,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSTxFZiSPAPScUuENvXBWLc.eval"
+   },
+   "math": {
+    "value": 44.9,
+    "low": 39.1,
+    "high": 50.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFLDt53waLTeshC7PK9uVy2.eval"
+   },
+   "facts": {
+    "value": 30.2,
+    "low": 27.4,
+    "high": 33,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGVm7khGvtdnQKGfkgAHD8q.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -4100,6 +5547,31 @@
    "high": 1473,
    "variant": "GPT-5.4 (High)"
   },
+  "coding": {
+   "value": 1497,
+   "low": 1491,
+   "high": 1502
+  },
+  "tests": {
+   "science": {
+    "value": 93.3,
+    "low": 89.8,
+    "high": 96.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfFatyce8UvpN7ZivdmrhAy.eval"
+   },
+   "math": {
+    "value": 78.6,
+    "low": 73.8,
+    "high": 83.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPaYEQ37A2n6giYBwZGBnXY.eval"
+   },
+   "facts": {
+    "value": 45.1,
+    "low": 42,
+    "high": 48.2,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAzCkm282PLhDdLJ8DnAQQc.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-5.4",
    "url": "https://openai.com/index/introducing-gpt-5-4",
@@ -4153,6 +5625,27 @@
    "high": 163.12
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "science": {
+    "value": 94.6,
+    "low": 91.5,
+    "high": 97.7,
+    "url": null
+   },
+   "math": {
+    "value": 82.5,
+    "low": 78,
+    "high": 86.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZFVa8dw7oiir6PhcF8XZMo.eval"
+   },
+   "facts": {
+    "value": 46.3,
+    "low": 43.2,
+    "high": 49.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRfSJbuuuMkeVHQj7xrth4u.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -4206,6 +5699,12 @@
    "high": 1483,
    "variant": "Gemini 3.1 Pro Preview"
   },
+  "coding": {
+   "value": 1483,
+   "low": 1478,
+   "high": 1487
+  },
+  "tests": {},
   "announcement": {
    "title": "Launched a separate endpoint gemini-3.1-pro-preview-customtools, which is better at prioritizing custom tools, for users building with a…",
    "url": "https://ai.google.dev/gemini-api/docs/changelog#02-19-2026",
@@ -4265,6 +5764,25 @@
    "high": 1461,
    "variant": "Claude Sonnet 4.6"
   },
+  "coding": {
+   "value": 1504,
+   "low": 1498,
+   "high": 1509
+  },
+  "tests": {
+   "science": {
+    "value": 87.4,
+    "low": 83.4,
+    "high": 91.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F58eQmyCfPa3FufhXJFvAL2.eval"
+   },
+   "facts": {
+    "value": 35.5,
+    "low": 32.5,
+    "high": 38.5,
+    "url": null
+   }
+  },
   "announcement": {
    "title": "We’ve launched Claude Sonnet 4.6, our latest balanced model combining speed and intelligence for everyday tasks.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview#february-17-2026",
@@ -4315,6 +5833,19 @@
    "low": 1442,
    "high": 1450,
    "variant": "GLM-5"
+  },
+  "coding": {
+   "value": 1462,
+   "low": 1455,
+   "high": 1469
+  },
+  "tests": {
+   "science": {
+    "value": 87.8,
+    "low": 83.2,
+    "high": 92.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fn4hyz75SVpwPEisKVVjvNg.eval"
+   }
   },
   "announcement": null
  },
@@ -4371,6 +5902,31 @@
    "high": 1505,
    "variant": "Claude Opus 4.6 (High)"
   },
+  "coding": {
+   "value": 1534,
+   "low": 1529,
+   "high": 1539
+  },
+  "tests": {
+   "science": {
+    "value": 90.5,
+    "low": 87.2,
+    "high": 93.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDiXCMhdfhcjaCUSzYWgACy.eval"
+   },
+   "math": {
+    "value": 66,
+    "low": 60.5,
+    "high": 71.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkgJ2d6XbKj3dZutDcBYSKU.eval"
+   },
+   "facts": {
+    "value": 47,
+    "low": 43.9,
+    "high": 50.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F85fhMxLaebWtLoi6oLpTbi.eval"
+   }
+  },
   "announcement": {
    "title": "We’ve launched Claude Opus 4.6, our most intelligent model for complex agentic tasks and long-horizon work.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview#february-5-2026",
@@ -4401,6 +5957,19 @@
    "low": 1345,
    "high": 1357,
    "variant": "GLM-4.7-Flash"
+  },
+  "coding": {
+   "value": 1382,
+   "low": 1371,
+   "high": 1393
+  },
+  "tests": {
+   "science": {
+    "value": 60.5,
+    "low": 54.8,
+    "high": 66.3,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGL7htq7XRnbzqpAVK5f862.eval"
+   }
   },
   "announcement": null
  },
@@ -4440,6 +6009,8 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -4486,6 +6057,25 @@
    "low": 1430,
    "high": 1442,
    "variant": "GLM-4.7"
+  },
+  "coding": {
+   "value": 1454,
+   "low": 1442,
+   "high": 1466
+  },
+  "tests": {
+   "science": {
+    "value": 83.3,
+    "low": 78.7,
+    "high": 88,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6phXzd4aCbnBUSQmBsaywa.eval"
+   },
+   "facts": {
+    "value": 32.2,
+    "low": 29.3,
+    "high": 35.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaYau6EG7CCaWVSyVq3vvQc.eval"
+   }
   },
   "announcement": null
  },
@@ -4535,6 +6125,8 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": {
    "title": "Launched Gemini 3 Flash Preview, gemini-3-flash-preview, delivering fast frontier-class performance that rivals larger models at a fraction…",
    "url": "https://ai.google.dev/gemini-api/docs/changelog#12-17-2025",
@@ -4593,6 +6185,31 @@
    "high": 1420,
    "variant": "GPT-5.2 (High)"
   },
+  "coding": {
+   "value": 1442,
+   "low": 1436,
+   "high": 1448
+  },
+  "tests": {
+   "science": {
+    "value": 91.4,
+    "low": 87.9,
+    "high": 94.9,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEjo6Fy7XYxUDcCwbejfcYX.eval"
+   },
+   "math": {
+    "value": 67.4,
+    "low": 61.9,
+    "high": 72.9,
+    "url": null
+   },
+   "facts": {
+    "value": 37.1,
+    "low": 34.1,
+    "high": 40.1,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FE3325ytkSNYP8ez53VA4fE.eval"
+   }
+  },
   "announcement": {
    "title": "Introducing GPT-5.2",
    "url": "https://openai.com/index/introducing-gpt-5-2",
@@ -4646,6 +6263,15 @@
    "high": 159.72
   },
   "arena": null,
+  "coding": null,
+  "tests": {
+   "math": {
+    "value": 74,
+    "low": 68.8,
+    "high": 79.2,
+    "url": null
+   }
+  },
   "announcement": null
  },
  {
@@ -4680,6 +6306,8 @@
   "priceCheck": "single",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -4714,6 +6342,8 @@
   "priceCheck": "single",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -4748,6 +6378,8 @@
   "priceCheck": "single",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -4803,6 +6435,25 @@
    "high": 1399,
    "variant": "Claude Haiku 4.5 (20251001)"
   },
+  "coding": {
+   "value": 1453,
+   "low": 1450,
+   "high": 1457
+  },
+  "tests": {
+   "science": {
+    "value": 71.2,
+    "low": 64.9,
+    "high": 77.5,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGEaAdb9UmoUFbEtBx7WzAR.eval"
+   },
+   "facts": {
+    "value": 12.6,
+    "low": 10.5,
+    "high": 14.7,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVhBM9HgJ2RuSVwXriRXMVJ.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -4846,6 +6497,12 @@
    "high": 1444,
    "variant": "GLM-4.6"
   },
+  "coding": {
+   "value": 1449,
+   "low": 1441,
+   "high": 1456
+  },
+  "tests": {},
   "announcement": null
  },
  {
@@ -4878,6 +6535,8 @@
   "priceCheck": "single",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -4921,6 +6580,12 @@
    "high": 1435,
    "variant": "GLM-4.5"
   },
+  "coding": {
+   "value": 1434,
+   "low": 1426,
+   "high": 1443
+  },
+  "tests": {},
   "announcement": null
  },
  {
@@ -4964,6 +6629,12 @@
    "high": 1388,
    "variant": "GLM-4.5-Air"
   },
+  "coding": {
+   "value": 1398,
+   "low": 1390,
+   "high": 1405
+  },
+  "tests": {},
   "announcement": null
  },
  {
@@ -4986,6 +6657,8 @@
   "priceCheck": "none",
   "epoch": null,
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  },
  {
@@ -5038,6 +6711,8 @@
    "high": 136.65
   },
   "arena": null,
+  "coding": null,
+  "tests": {},
   "announcement": null
  }
 ]
