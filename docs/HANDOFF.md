@@ -4,17 +4,16 @@ Read this first when picking the project up. Update it whenever the state change
 
 ## State (December 23, 2026)
 
-The rebuild is merged into `main` on GitHub. The new site has not been deployed.
+The rebuild is merged into `main` and live at https://frontier-ai-index.vercel.app/ from a Vercel project connected to this repo.
 
 - Pipeline: 39 sources, all working at the last run.
 - Pages: Today, Models, model detail, Compare, lab, Watchlist, Sources, RSS, `/models.json`.
-- Automation: `.github/workflows/` is written but has never run on GitHub.
+- Automation: the "Check" workflow passes on GitHub. "Refresh data" is scheduled but had not run yet as of December 24, 04:58 UTC.
 
 ## Next steps
 
-1. Create a Vercel project from this repo. Suggested name: `frontier-ai-index`. Framework is Next.js, with no root directory or environment variables needed.
-2. In GitHub, run "Refresh data" once by hand and check that it commits and Vercel deploys.
-3. Update the link in the repo's About box, then retire the old Vercel project once the new one works.
+1. Check that the first "Refresh data" run works on GitHub: that it commits and Vercel deploys.
+2. Update the link in the repo's About box, then retire the old Vercel project once the new one works.
 
 ## Decisions already made
 
@@ -32,7 +31,7 @@ Possible later: alerts on the Watchlist. It has none today, and the page should 
 - Speed isn't shown. OpenRouter only returns speed figures with an API key.
 - Monthly costs come from `lib/usage.ts`: a task, how many a day, and words in and out. The word counts are our guesses and the page says so. There is no coding agent option because no reliable token figure was found; the $13 a day quoted for Claude Code is typed in by hand (read December 2026), so recheck it now and then.
 - Phone styles use `max-sm:` or `sm:hidden`, so they can't affect desktop. Each chart is drawn twice, once per size, and CSS shows one.
-- The README is written for hiring managers. Its figures are from December 23, 2026 and don't update themselves. Add the live link at the top once the site is deployed.
+- The README is written for hiring managers. Its figures are from December 23, 2026 and don't update themselves.
 - Sarvam charges in rupees. Its price is converted at the ECB daily rate, and price changes are judged on the rupee figure. No Epoch or Arena data covers it yet, so it isn't in the graphs. `sarvam-105b` switched to new weights (1711) on November 22, 2026, but keeps its February release date.
 - xAI's news page blocks automated readers, and Moonshot and Cohere don't publish readable token prices. Those models rely on catalogues.
 - Qwen's blog feed stopped in September 2025, so Qwen news comes only from Hugging Face uploads.

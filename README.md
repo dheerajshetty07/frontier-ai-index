@@ -1,5 +1,7 @@
 # Frontier AI Index
 
+**[Open the live site](https://frontier-ai-index.vercel.app/)**
+
 **Which AI model is best, what does it cost, and can you trust the numbers?** Frontier AI Index tracks 101 current models from 13 labs. It reads prices from the labs' own pages where it can, checks them against independent sources, and links every figure back to where it came from.
 
 <picture>
