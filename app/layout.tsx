@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
 import { Ago } from "@/components/ago";
+import { Credit } from "@/components/credit";
 import { Nav } from "@/components/nav";
 import { SITE, REPO } from "@/lib/site";
 import { status } from "@/lib/data";
@@ -28,12 +29,15 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <Nav />
         <main id="main" className="wrap flex-1 pb-20 pt-8 sm:pt-12">{children}</main>
         <footer className="border-t border-line py-8 text-sm text-soft">
-          <div className="wrap flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
-            <p>Data checked <Ago iso={status.checkedAt} />. Scores from <a className="a" href="https://epoch.ai/benchmarks">Epoch AI</a> and <a className="a" href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena</a> (CC BY 4.0).</p>
-            <div className="flex items-center gap-5">
-              <a className="a" href="/feed.xml">RSS</a>
-              <a className="a" href={REPO}>Code on GitHub</a>
+          <div className="wrap flex flex-wrap items-end justify-between gap-x-8 gap-y-6">
+            <div className="space-y-3">
+              <p>Data checked <Ago iso={status.checkedAt} />. Scores from <a className="a" href="https://epoch.ai/benchmarks">Epoch AI</a> and <a className="a" href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena</a> (CC BY 4.0).</p>
+              <div className="flex items-center gap-5">
+                <a className="a" href="/feed.xml">RSS</a>
+                <a className="a" href={REPO}>Code on GitHub</a>
+              </div>
             </div>
+            <Credit />
           </div>
         </footer>
       </body>
