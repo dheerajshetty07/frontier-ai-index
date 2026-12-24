@@ -4,7 +4,7 @@ Read this first when picking the project up. Update it whenever the state change
 
 ## State (December 23, 2026)
 
-The rebuild is on branch `rebuild` on GitHub. It has not been merged into `main` or deployed.
+The rebuild is merged into `main` on GitHub. The new site has not been deployed.
 
 - Pipeline: 39 sources, all working at the last run.
 - Pages: Today, Models, model detail, Compare, lab, Watchlist, Sources, RSS, `/models.json`.
@@ -12,10 +12,9 @@ The rebuild is on branch `rebuild` on GitHub. It has not been merged into `main`
 
 ## Next steps
 
-1. Merge `rebuild` into `main`.
-2. Create a Vercel project from this repo. Suggested name: `frontier-ai-index`. Framework is Next.js, with no root directory or environment variables needed.
-3. In GitHub, run "Refresh data" once by hand and check that it commits and Vercel deploys.
-4. Retire the old Vercel project once the new one works.
+1. Create a Vercel project from this repo. Suggested name: `frontier-ai-index`. Framework is Next.js, with no root directory or environment variables needed.
+2. In GitHub, run "Refresh data" once by hand and check that it commits and Vercel deploys.
+3. Update the link in the repo's About box, then retire the old Vercel project once the new one works.
 
 ## Decisions already made
 
