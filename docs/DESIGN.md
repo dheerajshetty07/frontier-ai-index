@@ -34,6 +34,17 @@ Help people who choose, build with or follow AI models answer three questions: w
 3. Without a lab reading, two agreeing catalogues beat one, and the page says which.
 4. The standard first-tier price is used: no caching, batch, long-context or regional rates. DeepSeek uses its off-peak rate, and Qwen its international rate.
 
+## Performance rules
+
+1. Only independent results count, never a lab's own claims.
+2. Overall, science, maths and facts come from Epoch AI. Coding comes from Arena, where people pick the better of two answers.
+3. Each model is shown at its best tested setting, with a margin of error.
+4. A model is called best only if no other model's margin reaches its score. Otherwise they are tied.
+5. OpenAI funded the maths test, FrontierMath, and has exclusive access to part of it. The site says so next to the score.
+6. No radar charts: their shape depends on the order of the axes, and they hide the margin of error.
+
 ## Look
 
-The idea is a marked-up document. Yellow highlighter means "read at the source" and is used for nothing else except the frontier line. Archivo is the only typeface, with wider letters for headings. The chart is the one bold element; everything else stays quiet.
+The idea is a marked-up document. Yellow highlighter means "read at the source" and is used for nothing else. Light mode is pale sage and dark mode is charcoal. Archivo is the only typeface, with wider letters for headings. The charts are the bold element; everything else stays quiet.
+
+Each lab has a colour inspired by its brand, moved where two brands clash, with at least 3:1 contrast against the card. Colour is never the only clue: names appear on hover, on focus and in the key, and choosing a lab in the key fades the rest.

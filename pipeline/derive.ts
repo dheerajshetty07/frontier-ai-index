@@ -1,4 +1,5 @@
 import type { LabId, Model, NewsItem, PriceChange, PriceCheck, PriceReading } from "../lib/types.ts";
+import type { TestResult } from "./benchmarks.ts";
 import type { CatalogueModel, NamedScore, RouterModel } from "./sources.ts";
 import type { OfficialPrice } from "./prices.ts";
 import { key } from "./text.ts";
@@ -49,6 +50,8 @@ export type Inputs = {
   official: Partial<Record<LabId, { url: string; rows: OfficialPrice[] }>>;
   epoch: NamedScore[];
   arena: NamedScore[];
+  coding: NamedScore[];
+  tests: TestResult[];
   news: NewsItem[];
 };
 
@@ -63,6 +66,8 @@ export function deriveModels(x: Inputs): Model[] {
   };
   const epoch = best(x.epoch);
   const arena = best(x.arena);
+  const coding = best(x.coding);
+  const tests = new Map(x.tests.map((t) => [`${t.test}|${key(t.name)}`, t]));
 
   return x.catalogue.map((c): Model => {
     const names = new Set([key(c.id), key(c.name)]);
@@ -76,9 +81,15 @@ export function deriveModels(x: Inputs): Model[] {
     // For open weights, OpenRouter lists the cheapest third-party host, not the lab.
     if (routed && !c.openWeights) readings.push({ source: "openrouter", url: routed.url, input: routed.input, output: routed.output });
 
-    const a = arena.get(key(c.name));
     const e = epoch.get(key(c.name));
-    const labKey = ARENA_ORG[c.lab] ?? c.lab;
+    const org = (ARENA_ORG[c.lab] ?? c.lab).slice(0, 5);
+    // Arena lists many vendors, so the lab has to match as well as the name.
+    const rated = (list: Map<string, NamedScore>) => { const s = list.get(key(c.name)); return s?.lab.toLowerCase().startsWith(org) ? s : null; };
+    const a = rated(arena), code = rated(coding);
+    const taken = (["science", "math", "facts"] as const).flatMap((id) => {
+      const t = [...names].map((n) => tests.get(`${id}|${n}`)).find(Boolean);
+      return t ? [[id, { value: t.value, low: t.low, high: t.high, url: t.url }]] : [];
+    });
     return {
       id: c.id, slug: c.id.toLowerCase().replace(/[^a-z0-9.]+/g, "-"), lab: c.lab, name: c.name, released: c.released,
       openWeights: c.openWeights, weightsUrl: routed?.weights ? `https://huggingface.co/${routed.weights}` : null,
@@ -87,7 +98,9 @@ export function deriveModels(x: Inputs): Model[] {
       upcomingPrice: printed?.next ?? null,
       priceReadings: readings, priceCheck: checkPrice(readings),
       epoch: e ? { value: e.value, low: e.low, high: e.high } : null,
-      arena: a && a.lab.toLowerCase().startsWith(labKey.slice(0, 5)) ? { value: a.value, low: a.low, high: a.high, variant: a.name } : null,
+      arena: a ? { value: a.value, low: a.low, high: a.high, variant: a.name } : null,
+      coding: code ? { value: code.value, low: code.low, high: code.high } : null,
+      tests: Object.fromEntries(taken),
       announcement: findAnnouncement(c, x.news),
     };
   }).sort((a, b) => b.released.localeCompare(a.released) || a.name.localeCompare(b.name));

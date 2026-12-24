@@ -24,6 +24,10 @@ export type PriceCheck = "confirmed" | "official" | "catalogues" | "single" | "c
 
 export type Score = { value: number; low: number; high: number };
 
+/** Independent tests, scored 0 to 100 percent. */
+export type TestId = "science" | "math" | "facts";
+export type TestScore = Score & { url: string | null };
+
 export type Model = {
   id: string;
   slug: string;
@@ -42,6 +46,9 @@ export type Model = {
   priceCheck: PriceCheck;
   epoch: Score | null;
   arena: (Score & { variant: string }) | null;
+  /** Arena rating from coding conversations only. */
+  coding: Score | null;
+  tests: Partial<Record<TestId, TestScore>>;
   announcement: { title: string; url: string; date: string } | null;
 };
 

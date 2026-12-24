@@ -61,6 +61,7 @@ export default function Sources() {
       <h2 className="mt-14">Credits and limits</h2>
       <div className="mt-3 max-w-[68ch] space-y-3 text-soft">
         <p>Capability scores: <a className="a" href="https://epoch.ai/benchmarks">Epoch AI</a>, CC BY 4.0. Arena ratings: <a className="a" href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena leaderboard dataset</a>, CC BY 4.0. Model details: <a className="a" href="https://models.dev">models.dev</a>, MIT.</p>
+        <p>Science, maths and fact scores are each model&rsquo;s best result in tests run by Epoch AI. <a className="a" href="https://epoch.ai/benchmarks/frontiermath">FrontierMath</a>, the maths test, was funded by OpenAI, which has exclusive access to part of it.</p>
         <p>Prices are standard list prices. Caching, batch, long-context and regional prices can differ. Release dates come from models.dev. This site is independent and not affiliated with any lab.</p>
       </div>
     </>

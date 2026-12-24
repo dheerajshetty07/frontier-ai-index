@@ -1,7 +1,8 @@
 import { parse as csv } from "csv-parse/sync";
 import { unzipSync, strFromU8 } from "fflate";
-import type { LabId, NewsItem, Score } from "../lib/types.ts";
+import type { LabId, NewsItem, Score, TestId } from "../lib/types.ts";
 import { LABS } from "../lib/labs.ts";
+import { EPOCH_TESTS, epochResults, type TestResult } from "./benchmarks.ts";
 import * as pages from "./html-news.ts";
 import * as news from "./news.ts";
 import * as prices from "./prices.ts";
@@ -89,6 +90,24 @@ const weights = (lab: LabId, org: string): Source =>
 
 const daysAgo = (n: number) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
 
+/** Epoch publishes everything in one archive, so download it once for both sources. */
+let archive: Promise<Record<string, Uint8Array>> | undefined;
+async function epochFile(name: string): Promise<string> {
+  archive ??= get("https://epoch.ai/data/benchmark_data.zip").then(async (r) => unzipSync(new Uint8Array(await r.arrayBuffer())));
+  const files = await archive;
+  const path = Object.keys(files).find((f) => f === name || f.endsWith(`/${name}`));
+  if (!path) throw new Error(`${name} missing from download`);
+  return strFromU8(files[path]);
+}
+
+const arena = (category: "overall" | "coding") => async (): Promise<NamedScore[]> => {
+  const where = encodeURIComponent(`"category"='${category}'`);
+  const page = async (offset: number) => JSON.parse(await text(`https://datasets-server.huggingface.co/filter?dataset=lmarena-ai/leaderboard-dataset&config=text&split=latest&where=${where}&offset=${offset}&length=100`));
+  const first = await page(0);
+  const rest = await Promise.all(Array.from({ length: Math.ceil(first.num_rows_total / 100) - 1 }, (_, i) => page((i + 1) * 100)));
+  return [first, ...rest].flatMap((p) => p.rows).map(({ row: r }: any) => ({ name: r.model_name, lab: r.organization, value: Math.round(r.rating), low: Math.round(r.rating_lower), high: Math.round(r.rating_upper) }));
+};
+
 export const SOURCES: Source[] = [
   {
     id: "models-dev", name: "models.dev", url: "https://models.dev", provides: "Model details and prices",
@@ -109,22 +128,23 @@ export const SOURCES: Source[] = [
   {
     id: "epoch", name: "Epoch Capabilities Index", url: "https://epoch.ai/benchmarks", provides: "Capability scores",
     collect: async (): Promise<NamedScore[]> => {
-      const zip = unzipSync(new Uint8Array(await (await get("https://epoch.ai/data/benchmark_data.zip")).arrayBuffer()), { filter: (f) => f.name.endsWith("eci_scores.csv") });
-      const file = Object.values(zip)[0];
-      if (!file) throw new Error("eci_scores.csv missing from download");
-      return (csv(strFromU8(file), { columns: true }) as Record<string, string>[])
+      const rows = csv(await epochFile("eci_scores.csv"), { columns: true }) as Record<string, string>[];
+      return rows
         .filter((r) => Number(r.eci) > 0)
         .map((r) => ({ name: r["Display name"] || r.Model, lab: r.Organization, value: Number(r.eci), low: Number(r.eci_ci_low), high: Number(r.eci_ci_high), date: r.date, limited: /limited|unreleased/i.test(r["Model accessibility"]) }));
     },
   },
   {
-    id: "arena", name: "Arena text leaderboard", url: "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset", provides: "Human preference ratings",
-    collect: async (): Promise<NamedScore[]> => {
-      const page = (o: number) => text(`https://datasets-server.huggingface.co/rows?dataset=lmarena-ai/leaderboard-dataset&config=text&split=latest&offset=${o}&length=100`).then((t) => JSON.parse(t).rows.map((r: any) => r.row));
-      const rows = (await Promise.all([0, 100, 200].map(page))).flat();
-      return rows.filter((r) => r.category === "overall").map((r) => ({ name: r.model_name, lab: r.organization, value: Math.round(r.rating), low: Math.round(r.rating_lower), high: Math.round(r.rating_upper) }));
+    id: "epoch-tests", name: "Epoch AI test results", url: "https://epoch.ai/benchmarks", provides: "Science, maths and fact tests",
+    collect: async (): Promise<TestResult[]> => {
+      const metadata = await epochFile("model_metadata.csv");
+      const tests = await Promise.all(Object.entries(EPOCH_TESTS).map(async ([id, file]) => epochResults(id as TestId, await epochFile(file), metadata)));
+      if (tests.some((t) => !t.length)) throw new Error("A test came back empty");
+      return tests.flat();
     },
   },
+  { id: "arena", name: "Arena text leaderboard", url: "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset", provides: "Human preference ratings", collect: arena("overall") },
+  { id: "arena-coding", name: "Arena coding leaderboard", url: "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset", provides: "Human preference ratings", collect: arena("coding") },
 
   official("openai", "https://developers.openai.com/api/docs/pricing", "https://developers.openai.com/api/docs/pricing.md", prices.markdownTables),
   official("anthropic", "https://platform.claude.com/docs/en/about-claude/pricing", "https://platform.claude.com/docs/en/about-claude/pricing.md", prices.markdownTables),

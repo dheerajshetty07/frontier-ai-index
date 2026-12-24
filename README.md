@@ -8,6 +8,7 @@ Most model trackers copy each other. This one reads each lab's price page, compa
 
 - **Today:** see what launched, what changed price, and how the frontier has moved.
 - **Models:** sort and filter every current model by price, score, context size or lab. Each model page lists every price reading with a link to its source.
+- **Compare:** put up to four models side by side on independent tests, price and context size, see score against price for every model, and share the link.
 - **My models:** pick the models you use and your monthly tokens to see your cost, and newer or cheaper models that score as well.
 - **Sources:** see every page the site reads and whether it worked last time.
 
@@ -58,8 +59,8 @@ npm test
 
 ## Data credits
 
-- Capability scores: [Epoch AI](https://epoch.ai/benchmarks), CC BY 4.0
-- Arena ratings: [LMArena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), CC BY 4.0
+- Capability scores and science, maths and fact tests: [Epoch AI](https://epoch.ai/benchmarks), CC BY 4.0
+- Overall and coding ratings from Arena: [LMArena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), CC BY 4.0
 - Model details: [models.dev](https://models.dev), MIT
 
 This project is independent and not affiliated with any lab.

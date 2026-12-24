@@ -7,6 +7,7 @@ import { modelBySlug, models, priceChanges } from "@/lib/data";
 import { labById } from "@/lib/labs";
 import { date, money, tokens } from "@/lib/format";
 import type { Model, PriceSource } from "@/lib/types";
+import { MEASURES } from "@/lib/measures";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -92,10 +93,12 @@ export default async function ModelPage({ params }: Props) {
           <section>
             <h2>Scores</h2>
             <dl className="mt-3">
-              <Fact term="Epoch index">{m.epoch ? <>{m.epoch.value.toFixed(0)} <span className="text-soft">({m.epoch.low.toFixed(0)} to {m.epoch.high.toFixed(0)})</span></> : "Not scored yet"}</Fact>
-              <Fact term="Arena text">{m.arena ? <>{m.arena.value.toFixed(0)} <span className="text-soft">({m.arena.low.toFixed(0)} to {m.arena.high.toFixed(0)})</span></> : "Not rated yet"}</Fact>
+              {MEASURES.map((k) => {
+                const s = k.read(m);
+                return <Fact key={k.id} term={k.name}>{s ? <>{k.show(s.value)} <span className="text-soft">({k.show(s.low)} to {k.show(s.high)})</span></> : <span className="text-soft">Not tested yet</span>}</Fact>;
+              })}
             </dl>
-            <p className="mt-2 text-sm text-soft">Epoch combines many benchmarks. Arena comes from people choosing between two answers. Ranges show the likely margin of error.</p>
+            <p className="mt-2 text-sm text-soft">Independent results, not the lab&rsquo;s own. Ranges show the likely margin of error. <Link className="a" href="/compare">What each one measures</Link></p>
           </section>
           <section>
             <h2>Details</h2>
@@ -107,7 +110,10 @@ export default async function ModelPage({ params }: Props) {
               <Fact term="API name">{m.id}</Fact>
             </dl>
           </section>
-          <Link className="btn w-full" href={`/my-models?add=${m.id}`}>Add to my models</Link>
+          <div className="space-y-2">
+            <Link className="btn w-full" href={`/compare?m=${[m, next, ...value].filter((x) => x !== null).slice(0, 3).map((x) => x.id).join(",")}`}>Compare it</Link>
+            <Link className="btn btn-quiet w-full" href={`/my-models?add=${m.id}`}>Add to my models</Link>
+          </div>
         </aside>
       </div>
     </>

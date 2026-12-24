@@ -3,6 +3,7 @@ import { test } from "node:test";
 import type { Model, NewsItem, PriceReading } from "../lib/types.ts";
 import { checkPrice, findAnnouncement, priceChanges } from "./derive.ts";
 import * as pages from "./html-news.ts";
+import { epochResults } from "./benchmarks.ts";
 import { merge } from "./merge.ts";
 import * as news from "./news.ts";
 import * as prices from "./prices.ts";
@@ -113,4 +114,14 @@ test("a new source is not a price change; a new number is", () => {
 test("merge keeps items that dropped off the page, and skips old and future ones", () => {
   const kept = merge([post("A", "2026-12-01"), post("Old", "2025-01-01")], [post("B", "2026-12-05"), post("Soon", "2027-01-01")], "2026-01-01", "2026-12-23");
   assert.deepEqual(kept.map((n) => n.title), ["B", "A"]);
+});
+
+test("test results: best run per model, in percent, and only real log links", () => {
+  const metadata = "model_version,model_group\nopus-5-6_low,Claude Opus 5.6\nopus-5-6_max,Claude Opus 5.6\n";
+  const results = `Model version,Best score (across scorers),stderr,Log viewer
+opus-5-6_low,0.70,0.01,https://logs.epoch.ai/a
+opus-5-6_max,0.90,0.10,javascript:alert(1)
+unknown,0.99,0.01,
+opus-5-6_max,,0.01,`;
+  assert.deepEqual(epochResults("math", results, metadata), [{ test: "math", name: "Claude Opus 5.6", setting: "opus-5-6_max", value: 90, low: 70.4, high: 100, url: null }]);
 });

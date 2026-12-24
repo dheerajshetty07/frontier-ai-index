@@ -5,6 +5,7 @@ import { betterValue, cost, successor } from "@/lib/compare";
 import { labById, LABS } from "@/lib/labs";
 import { bigMoney, date, money } from "@/lib/format";
 import type { Model, PriceChange } from "@/lib/types";
+import { Amount } from "./amount";
 import { InOut } from "./price";
 
 type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "price" | "upcomingPrice" | "priceCheck" | "epoch">;
@@ -54,6 +55,7 @@ export function MyModels({ models, changes }: { models: M[]; changes: PriceChang
         <Amount label="Million input tokens a month" value={saved.input} onChange={(input) => set({ input })} />
         <Amount label="Million output tokens a month" value={saved.output} onChange={(output) => set({ output })} />
         {mine.length > 0 && <button type="button" className="btn btn-quiet" onClick={share} aria-live="polite">{copied ? "Link copied" : "Copy link to this list"}</button>}
+        {mine.length > 1 && <Link className="btn btn-quiet" href={`/compare?m=${saved.ids.slice(0, 4).join(",")}&in=${saved.input}&out=${saved.output}`}>Compare them</Link>}
       </div>
 
       {!mine.length && (
@@ -89,14 +91,6 @@ export function MyModels({ models, changes }: { models: M[]; changes: PriceChang
       </ul>
       {mine.length > 0 && <p className="mt-6 max-w-[70ch] text-sm text-soft">Costs use standard list prices, without caching, batch or volume discounts. Scores are from Epoch AI. Small gaps are within the margin of error, so test on your own work before switching.</p>}
     </>
-  );
-}
-
-function Amount({ label, value, onChange }: { label: string; value: number; onChange: (n: number) => void }) {
-  return (
-    <label><span className="mb-1 block text-sm text-soft">{label}</span>
-      <input type="number" min={0} step="any" inputMode="decimal" className="field w-40" value={value} onChange={(e) => onChange(Math.max(0, e.target.valueAsNumber || 0))} />
-    </label>
   );
 }
 

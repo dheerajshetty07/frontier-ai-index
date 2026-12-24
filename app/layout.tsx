@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
 import { Ago } from "@/components/ago";
-import { Nav, ThemeButton } from "@/components/nav";
+import { Nav } from "@/components/nav";
 import { SITE, REPO } from "@/lib/site";
 import { status } from "@/lib/data";
 import "./globals.css";
@@ -16,7 +16,8 @@ export const metadata: Metadata = {
   openGraph: { type: "website", siteName: "Frontier AI Index" },
 };
 
-const theme = `try{var t=localStorage.getItem("theme");if(t)document.documentElement.style.colorScheme=t}catch(e){}`;
+/** Runs before first paint: the reader's choice, or their system setting. */
+const theme = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()`;
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -32,7 +33,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <div className="flex items-center gap-5">
               <a className="a" href="/feed.xml">RSS</a>
               <a className="a" href={REPO}>Code on GitHub</a>
-              <ThemeButton />
             </div>
           </div>
         </footer>

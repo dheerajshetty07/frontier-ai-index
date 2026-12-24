@@ -1,22 +1,58 @@
 @import "tailwindcss";
 
 /*
- * The look comes from checking documents: cool paper, blue-black ink, and a
- * highlighter that marks figures confirmed at the source. Yellow means
- * "checked" everywhere and is used for nothing else, except the frontier line.
+ * Two themes, set by data-theme on <html>: pale sage and charcoal.
+ * Yellow means "read on the lab's own page" and is used for nothing else.
+ * Lab colours are inspired by each brand, shifted where brands clash, and kept
+ * at 3:1 contrast or better against the card behind them.
  */
 :root {
-  color-scheme: light dark;
-  --paper: light-dark(#eef2f5, #0f1a2b);
-  --sheet: light-dark(#ffffff, #16243a);
-  --ink: light-dark(#14213d, #e8edf5);
-  --soft: light-dark(#51607a, #a3b1c7);
-  --line: light-dark(#d3dbe4, #2b3c57);
-  --mark: light-dark(#ffe45c, #7a6812);
-  --front: light-dark(#e0b400, #f2d13d);
-  --link: light-dark(#0a5c66, #86d3da);
-  --up: light-dark(#a8321e, #ff9d88);
-  --down: light-dark(#1b6b40, #86d9a7);
+  color-scheme: light;
+  --paper: #ebf1ec;
+  --sheet: #ffffff;
+  --ink: #17332b;
+  --soft: #4c6358;
+  --line: #d2ddd5;
+  --mark: #ffe45c;
+  --link: #0b6452;
+  --up: #a8321e;
+  --down: #1b6b40;
+  --lab-openai: #0e9373;
+  --lab-anthropic: #d26a48;
+  --lab-google: #3b7ded;
+  --lab-xai: #14161a;
+  --lab-meta: #0b3fa8;
+  --lab-mistral: #c07c00;
+  --lab-deepseek: #0b8fb0;
+  --lab-qwen: #7c4deb;
+  --lab-moonshot: #747c89;
+  --lab-zai: #8a5a32;
+  --lab-minimax: #d92c78;
+  --lab-cohere: #5f7f1f;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #17181a;
+  --sheet: #212327;
+  --ink: #f1f2f4;
+  --soft: #a6abb3;
+  --line: #363a40;
+  --mark: #6b5b12;
+  --link: #8fd0c3;
+  --up: #ff9d88;
+  --down: #86d9a7;
+  --lab-openai: #2bb894;
+  --lab-anthropic: #e68f72;
+  --lab-google: #6ba1ff;
+  --lab-xai: #f4f5f7;
+  --lab-meta: #4b78e6;
+  --lab-mistral: #ffb627;
+  --lab-deepseek: #35c4e6;
+  --lab-qwen: #a183f7;
+  --lab-moonshot: #9aa3b0;
+  --lab-zai: #c08f62;
+  --lab-minimax: #f0609c;
+  --lab-cohere: #a3c454;
 }
 
 @theme inline {
@@ -26,7 +62,6 @@
   --color-soft: var(--soft);
   --color-line: var(--line);
   --color-mark: var(--mark);
-  --color-front: var(--front);
   --color-link: var(--link);
   --color-up: var(--up);
   --color-down: var(--down);
@@ -64,6 +99,17 @@
   /* The chart scales with its box, so small screens need larger units. */
   .axis { font-size: 13px; }
   @media (max-width: 48rem) { .axis { font-size: 19px; } }
+  /* Comparison rows: the label sits beside the figures, or above them on phones. */
+  .compare-row { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0.5rem 1rem; border-top: 1px solid var(--line); padding-block: 1rem; }
+  .compare-head { grid-column: 1 / -1; }
+  @media (min-width: 48rem) {
+    .compare-row { grid-template-columns: 15rem repeat(var(--n), minmax(0, 1fr)); column-gap: 2rem; }
+    .compare-head { grid-column: 1; }
+    .compare-first:nth-child(2) { grid-column-start: 2; }
+  }
+  .only-dark { display: none; }
+  [data-theme="dark"] .only-dark { display: block; }
+  [data-theme="dark"] .only-light { display: none; }
   .num { text-align: right; white-space: nowrap; }
 }
 

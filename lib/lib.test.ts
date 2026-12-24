@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { betterValue, cost, successor } from "./compare.ts";
 import { buildFeed, listNames } from "./feed.ts";
+import { leaders } from "./measures.ts";
 import { money, tokens } from "./format.ts";
 import type { Model, NewsItem } from "./types.ts";
 
@@ -35,4 +36,12 @@ test("successor is newer, same lab, higher scoring and similarly priced", () => 
   const old = { ...model("old", 150, 1, 1), released: "2026-01-01" };
   assert.equal(successor(old, [old, model("new", 160, 1, 1), model("weaker", 140, 1, 1), model("flagship", 175, 8, 40)])?.id, "new");
   assert.equal(successor(model("new", 160, 1, 1), [old]), null);
+});
+
+test("a leader needs a gap bigger than the margin of error", () => {
+  const s = (value: number, margin: number) => ({ value, low: value - margin, high: value + margin });
+  assert.deepEqual(leaders([s(90, 2), s(80, 2), null]), [0]);
+  assert.deepEqual(leaders([s(80, 2), s(90, 2)]), [1]);
+  assert.deepEqual(leaders([s(70, 2), s(90, 5), s(85, 5)]), [1, 2]);
+  assert.deepEqual(leaders([s(90, 1), null]), []);
 });

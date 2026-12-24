@@ -4,6 +4,6 @@ import { LABS } from "@/lib/labs";
 import { SITE } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ["", "/models", "/my-models", "/sources", ...LABS.map((l) => `/labs/${l.id}`), ...models.map((m) => `/models/${m.slug}`)];
+  const paths = ["", "/models", "/compare", "/my-models", "/sources", ...LABS.map((l) => `/labs/${l.id}`), ...models.map((m) => `/models/${m.slug}`)];
   return paths.map((p) => ({ url: SITE + p, lastModified: status.checkedAt }));
 }

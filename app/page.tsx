@@ -40,7 +40,7 @@ export default function Today() {
                 </li>
               ))}
             </ol>
-            <p className="mt-2 text-sm text-soft">Epoch AI score, among models you can use today. Gaps of a few points are within the margin of error.</p>
+            <p className="mt-2 text-sm text-soft">Epoch AI score, among models you can use today. Gaps of a few points are within the margin of error. <Link className="a" href="/compare">Compare models</Link></p>
           </section>
           {upcoming.length > 0 && (
             <section>
