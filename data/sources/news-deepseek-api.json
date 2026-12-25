@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search|Search API now supports image search",
+  "lab": "deepseek",
+  "kind": "api",
+  "date": "2026-12-25",
+  "title": "Search API now supports image search",
+  "summary": null,
+  "url": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search"
+ },
+ {
   "id": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-1214-update|DeepSeek-V4.1-Flash-1214 Update",
   "lab": "deepseek",
   "kind": "api",

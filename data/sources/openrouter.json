@@ -938,8 +938,8 @@
  {
   "lab": "google",
   "key": "gemma426ba4bit",
-  "input": 0.0638,
-  "output": 0.1913,
+  "input": 0.075,
+  "output": 0.225,
   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
   "weights": "google/gemma-4-26B-A4B-it"
  },
