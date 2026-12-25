@@ -2,9 +2,9 @@
  {
   "name": "GPT-6.3 Astra (Max)",
   "lab": "openai",
-  "value": 1572,
-  "low": 1550,
-  "high": 1594
+  "value": 1569,
+  "low": 1547,
+  "high": 1591
  },
  {
   "name": "Gemini 4 Carbon (High)",
@@ -16,8 +16,8 @@
  {
   "name": "Gemini 4 Neon (xHigh)",
   "lab": "google",
-  "value": 1549,
-  "low": 1538,
+  "value": 1548,
+  "low": 1537,
   "high": 1560
  },
  {
@@ -25,7 +25,7 @@
   "lab": "google",
   "value": 1545,
   "low": 1537,
-  "high": 1553
+  "high": 1552
  },
  {
   "name": "Gemini Helium (xHigh)",
@@ -56,18 +56,18 @@
   "high": 1539
  },
  {
-  "name": "Claude Opus 5 (Max)",
-  "lab": "anthropic",
-  "value": 1531,
-  "low": 1524,
-  "high": 1538
- },
- {
   "name": "Claude Opus 5 (High)",
   "lab": "anthropic",
   "value": 1531,
   "low": 1525,
   "high": 1537
+ },
+ {
+  "name": "Claude Opus 5 (Max)",
+  "lab": "anthropic",
+  "value": 1531,
+  "low": 1524,
+  "high": 1538
  },
  {
   "name": "Claude Opus 4.6 (High)",
@@ -79,9 +79,9 @@
  {
   "name": "Claude Fable 5.1 (Max)",
   "lab": "anthropic",
-  "value": 1529,
+  "value": 1528,
   "low": 1519,
-  "high": 1538
+  "high": 1537
  },
  {
   "name": "Muse Wonder (Max)",
@@ -107,7 +107,7 @@
  {
   "name": "Claude Opus 4.7",
   "lab": "anthropic",
-  "value": 1516,
+  "value": 1515,
   "low": 1510,
   "high": 1521
  },
@@ -115,8 +115,8 @@
   "name": "Gemini 4 Hydrogen (xHigh)",
   "lab": "google",
   "value": 1514,
-  "low": 1503,
-  "high": 1526
+  "low": 1502,
+  "high": 1525
  },
  {
   "name": "Muse Spark 1.3 (Max)",
@@ -133,24 +133,24 @@
   "high": 1516
  },
  {
-  "name": "Muse Ember 1.0 (Max)",
-  "lab": "meta",
-  "value": 1509,
-  "low": 1497,
-  "high": 1520
- },
- {
   "name": "Gemini 3.8 Flash (High)",
   "lab": "google",
   "value": 1508,
   "low": 1503,
-  "high": 1513
+  "high": 1514
+ },
+ {
+  "name": "Muse Ember 1.0 (Max)",
+  "lab": "meta",
+  "value": 1508,
+  "low": 1497,
+  "high": 1520
  },
  {
   "name": "Muse Spark 1.2 (xHigh)",
   "lab": "meta",
-  "value": 1505,
-  "low": 1496,
+  "value": 1506,
+  "low": 1497,
   "high": 1514
  },
  {
@@ -184,14 +184,14 @@
  {
   "name": "Gemini 3.7 Flash (High)",
   "lab": "google",
-  "value": 1502,
+  "value": 1501,
   "low": 1494,
   "high": 1509
  },
  {
   "name": "Claude Sonnet 5.5 (xHigh)",
   "lab": "anthropic",
-  "value": 1500,
+  "value": 1501,
   "low": 1491,
   "high": 1510
  },
@@ -210,13 +210,6 @@
   "high": 1507
  },
  {
-  "name": "Muse Spark 1.1",
-  "lab": "meta",
-  "value": 1499,
-  "low": 1493,
-  "high": 1505
- },
- {
   "name": "MiMo-V2.6-Flash",
   "lab": "xiaomi",
   "value": 1499,
@@ -224,17 +217,17 @@
   "high": 1506
  },
  {
+  "name": "Muse Spark 1.1",
+  "lab": "meta",
+  "value": 1499,
+  "low": 1493,
+  "high": 1505
+ },
+ {
   "name": "Claude Opus 4.5 (20251101)",
   "lab": "anthropic",
   "value": 1498,
   "low": 1493,
-  "high": 1503
- },
- {
-  "name": "GPT-5.4 (High)",
-  "lab": "openai",
-  "value": 1497,
-  "low": 1491,
   "high": 1503
  },
  {
@@ -245,9 +238,16 @@
   "high": 1515
  },
  {
-  "name": "GPT-6 Astra (Max)",
+  "name": "GPT-5.4 (High)",
   "lab": "openai",
   "value": 1497,
+  "low": 1491,
+  "high": 1503
+ },
+ {
+  "name": "GPT-6 Astra (Max)",
+  "lab": "openai",
+  "value": 1496,
   "low": 1488,
   "high": 1505
  },
@@ -269,7 +269,7 @@
   "name": "Gemini 3.5 Flash (High)",
   "lab": "google",
   "value": 1494,
-  "low": 1488,
+  "low": 1487,
   "high": 1500
  },
  {
@@ -277,13 +277,6 @@
   "lab": "openai",
   "value": 1493,
   "low": 1483,
-  "high": 1503
- },
- {
-  "name": "Kimi K3.1 Pro (Max)",
-  "lab": "moonshot",
-  "value": 1492,
-  "low": 1480,
   "high": 1503
  },
  {
@@ -301,25 +294,32 @@
   "high": 1498
  },
  {
+  "name": "Kimi K3.1 Pro (Max)",
+  "lab": "moonshot",
+  "value": 1491,
+  "low": 1480,
+  "high": 1502
+ },
+ {
+  "name": "Kimi K3.2 Flash (Max)",
+  "lab": "moonshot",
+  "value": 1491,
+  "low": 1462,
+  "high": 1520
+ },
+ {
   "name": "Claude Fable 5.2 (Max)",
   "lab": "anthropic",
-  "value": 1490,
-  "low": 1476,
-  "high": 1505
+  "value": 1489,
+  "low": 1475,
+  "high": 1504
  },
  {
   "name": "Kimi K2.6",
   "lab": "moonshot",
-  "value": 1490,
-  "low": 1483,
-  "high": 1496
- },
- {
-  "name": "Gemini 3.5 Flash (Medium)",
-  "lab": "google",
-  "value": 1488,
+  "value": 1489,
   "low": 1482,
-  "high": 1494
+  "high": 1496
  },
  {
   "name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
@@ -329,11 +329,11 @@
   "high": 1493
  },
  {
-  "name": "ERNIE 5.1",
-  "lab": "baidu",
+  "name": "Gemini 3.5 Flash (Medium)",
+  "lab": "google",
   "value": 1488,
-  "low": 1481,
-  "high": 1495
+  "low": 1482,
+  "high": 1494
  },
  {
   "name": "GLM-5.2 (Max)",
@@ -341,6 +341,13 @@
   "value": 1488,
   "low": 1482,
   "high": 1494
+ },
+ {
+  "name": "ERNIE 5.1",
+  "lab": "baidu",
+  "value": 1488,
+  "low": 1481,
+  "high": 1495
  },
  {
   "name": "Qwen3.5-Max-Preview",
@@ -371,6 +378,13 @@
   "high": 1491
  },
  {
+  "name": "Claude Opus 5.6 (Medium)",
+  "lab": "anthropic",
+  "value": 1485,
+  "low": 1458,
+  "high": 1511
+ },
+ {
   "name": "Claude Sonnet 4.5 (20250929)",
   "lab": "anthropic",
   "value": 1485,
@@ -392,15 +406,15 @@
   "high": 1497
  },
  {
-  "name": "GPT-5.5",
-  "lab": "openai",
+  "name": "Claude Sonnet 5 (High)",
+  "lab": "anthropic",
   "value": 1483,
-  "low": 1478,
+  "low": 1477,
   "high": 1489
  },
  {
-  "name": "Claude Sonnet 5 (High)",
-  "lab": "anthropic",
+  "name": "GPT-5.5",
+  "lab": "openai",
   "value": 1483,
   "low": 1477,
   "high": 1489
@@ -417,7 +431,7 @@
   "lab": "alibaba",
   "value": 1482,
   "low": 1475,
-  "high": 1489
+  "high": 1488
  },
  {
   "name": "Muse Spark",
@@ -425,13 +439,6 @@
   "value": 1482,
   "low": 1472,
   "high": 1492
- },
- {
-  "name": "Kimi K3.2 Flash (Max)",
-  "lab": "moonshot",
-  "value": 1482,
-  "low": 1447,
-  "high": 1517
  },
  {
   "name": "Gemini 3 Pro",
@@ -455,13 +462,6 @@
   "high": 1485
  },
  {
-  "name": "MiniMax-M4",
-  "lab": "minimax",
-  "value": 1478,
-  "low": 1457,
-  "high": 1499
- },
- {
   "name": "GPT-5.4",
   "lab": "openai",
   "value": 1478,
@@ -469,18 +469,25 @@
   "high": 1484
  },
  {
-  "name": "GPT-6.1 Terra (Max)",
-  "lab": "openai",
-  "value": 1477,
-  "low": 1465,
-  "high": 1488
- },
- {
   "name": "MiMo-V2-Pro",
   "lab": "xiaomi",
   "value": 1476,
   "low": 1469,
   "high": 1484
+ },
+ {
+  "name": "GPT-6.1 Terra (Max)",
+  "lab": "openai",
+  "value": 1476,
+  "low": 1465,
+  "high": 1488
+ },
+ {
+  "name": "MiniMax-M4",
+  "lab": "minimax",
+  "value": 1475,
+  "low": 1454,
+  "high": 1496
  },
  {
   "name": "Grok 4.5",
@@ -501,7 +508,7 @@
   "lab": "reflection",
   "value": 1473,
   "low": 1454,
-  "high": 1492
+  "high": 1491
  },
  {
   "name": "Claude Opus 4.1 (20250805)",
@@ -539,17 +546,17 @@
   "high": 1486
  },
  {
-  "name": "MiMo-V2.5",
-  "lab": "xiaomi",
-  "value": 1470,
-  "low": 1463,
-  "high": 1476
- },
- {
   "name": "DeepSeek-V4-Pro",
   "lab": "deepseek",
   "value": 1470,
   "low": 1464,
+  "high": 1476
+ },
+ {
+  "name": "MiMo-V2.5",
+  "lab": "xiaomi",
+  "value": 1470,
+  "low": 1463,
   "high": 1476
  },
  {
@@ -569,7 +576,7 @@
  {
   "name": "Qwen3.6-Plus",
   "lab": "alibaba",
-  "value": 1468,
+  "value": 1467,
   "low": 1461,
   "high": 1474
  },
@@ -581,13 +588,6 @@
   "high": 1473
  },
  {
-  "name": "Hy3",
-  "lab": "tencent",
-  "value": 1467,
-  "low": 1458,
-  "high": 1476
- },
- {
   "name": "DeepSeek-V4-Pro (High, 20260813)",
   "lab": "deepseek",
   "value": 1467,
@@ -595,11 +595,25 @@
   "high": 1479
  },
  {
+  "name": "Hy3",
+  "lab": "tencent",
+  "value": 1467,
+  "low": 1458,
+  "high": 1476
+ },
+ {
   "name": "LongCat-Flash-Chat",
   "lab": "meituan",
   "value": 1467,
   "low": 1454,
   "high": 1479
+ },
+ {
+  "name": "Claude Sonnet 5.6 (Medium)",
+  "lab": "anthropic",
+  "value": 1466,
+  "low": 1438,
+  "high": 1493
  },
  {
   "name": "MiMo-V2-Omni",
@@ -613,7 +627,14 @@
   "lab": "minimax",
   "value": 1465,
   "low": 1460,
-  "high": 1470
+  "high": 1471
+ },
+ {
+  "name": "Mistral Large 4",
+  "lab": "mistral",
+  "value": 1464,
+  "low": 1454,
+  "high": 1474
  },
  {
   "name": "Grok 4.6 (High)",
@@ -630,31 +651,24 @@
   "high": 1468
  },
  {
-  "name": "Mistral Large 4",
-  "lab": "mistral",
-  "value": 1463,
-  "low": 1452,
-  "high": 1473
+  "name": "GLM-5",
+  "lab": "zai",
+  "value": 1461,
+  "low": 1454,
+  "high": 1469
  },
  {
   "name": "Mistral Medium 3.5",
   "lab": "mistral",
   "value": 1461,
-  "low": 1451,
+  "low": 1450,
   "high": 1472
- },
- {
-  "name": "GLM-5",
-  "lab": "zai",
-  "value": 1461,
-  "low": 1454,
-  "high": 1468
  },
  {
   "name": "Gemini 3 Flash",
   "lab": "google",
   "value": 1460,
-  "low": 1452,
+  "low": 1453,
   "high": 1468
  },
  {
@@ -700,18 +714,18 @@
   "high": 1478
  },
  {
+  "name": "ERNIE 5.0 (0110)",
+  "lab": "baidu",
+  "value": 1454,
+  "low": 1448,
+  "high": 1461
+ },
+ {
   "name": "GLM-4.7",
   "lab": "zai",
   "value": 1454,
   "low": 1442,
   "high": 1466
- },
- {
-  "name": "ERNIE 5.0 (0110)",
-  "lab": "baidu",
-  "value": 1454,
-  "low": 1447,
-  "high": 1461
  },
  {
   "name": "DeepSeek-V3.2 (Thinking)",
@@ -721,9 +735,16 @@
   "high": 1460
  },
  {
+  "name": "Gemini 3.5 Flash-Lite",
+  "lab": "google",
+  "value": 1454,
+  "low": 1447,
+  "high": 1460
+ },
+ {
   "name": "MiniMax-M2.7",
   "lab": "minimax",
-  "value": 1453,
+  "value": 1454,
   "low": 1449,
   "high": 1458
  },
@@ -749,20 +770,6 @@
   "high": 1459
  },
  {
-  "name": "Gemini 3.5 Flash-Lite",
-  "lab": "google",
-  "value": 1453,
-  "low": 1446,
-  "high": 1460
- },
- {
-  "name": "Claude Haiku 5.5 (High)",
-  "lab": "anthropic",
-  "value": 1453,
-  "low": 1444,
-  "high": 1462
- },
- {
   "name": "DeepSeek-V4-Pro Preview (High)",
   "lab": "deepseek",
   "value": 1453,
@@ -770,23 +777,30 @@
   "high": 1459
  },
  {
-  "name": "GPT-6 Sol (Max)",
-  "lab": "openai",
+  "name": "Claude Haiku 5.5 (High)",
+  "lab": "anthropic",
   "value": 1452,
   "low": 1444,
   "high": 1461
  },
  {
+  "name": "GPT-6 Sol (Max)",
+  "lab": "openai",
+  "value": 1452,
+  "low": 1444,
+  "high": 1460
+ },
+ {
   "name": "Gemini 2.5 Pro",
   "lab": "google",
   "value": 1452,
-  "low": 1447,
+  "low": 1448,
   "high": 1456
  },
  {
   "name": "Inkling-Small",
   "lab": "thinky",
-  "value": 1451,
+  "value": 1452,
   "low": 1445,
   "high": 1458
  },
@@ -801,7 +815,7 @@
   "name": "GPT-6.2 Astra (Max)",
   "lab": "openai",
   "value": 1449,
-  "low": 1440,
+  "low": 1439,
   "high": 1459
  },
  {
@@ -822,7 +836,7 @@
   "name": "GLM-4.6",
   "lab": "zai",
   "value": 1449,
-  "low": 1441,
+  "low": 1442,
   "high": 1456
  },
  {
@@ -842,16 +856,9 @@
  {
   "name": "GPT-5.2 Chat (20260210)",
   "lab": "openai",
-  "value": 1446,
+  "value": 1447,
   "low": 1440,
   "high": 1453
- },
- {
-  "name": "amazon-nova-experimental-chat (26-01-10)",
-  "lab": "amazon",
-  "value": 1445,
-  "low": 1425,
-  "high": 1466
  },
  {
   "name": "Grok 4.1 (Thinking)",
@@ -859,6 +866,13 @@
   "value": 1445,
   "low": 1440,
   "high": 1451
+ },
+ {
+  "name": "amazon-nova-experimental-chat (26-01-10)",
+  "lab": "amazon",
+  "value": 1445,
+  "low": 1424,
+  "high": 1465
  },
  {
   "name": "Qwen3-235B-A22B-Instruct (2507)",
@@ -898,7 +912,7 @@
  {
   "name": "DeepSeek-V4-Flash Preview (High)",
   "lab": "deepseek",
-  "value": 1440,
+  "value": 1441,
   "low": 1434,
   "high": 1447
  },
@@ -910,14 +924,14 @@
   "high": 1449
  },
  {
-  "name": "Qwen3-VL-235B-A22B-Instruct",
+  "name": "Qwen3-Max (2025-09-23)",
   "lab": "alibaba",
   "value": 1439,
   "low": 1426,
   "high": 1452
  },
  {
-  "name": "Qwen3-Max (2025-09-23)",
+  "name": "Qwen3-VL-235B-A22B-Instruct",
   "lab": "alibaba",
   "value": 1439,
   "low": 1426,
@@ -931,18 +945,18 @@
   "high": 1452
  },
  {
+  "name": "Mistral 5 Flash (max)",
+  "lab": "mistral",
+  "value": 1439,
+  "low": 1419,
+  "high": 1459
+ },
+ {
   "name": "GPT-5.4 mini (High)",
   "lab": "openai",
   "value": 1439,
   "low": 1433,
-  "high": 1445
- },
- {
-  "name": "Mistral 5 Flash (max)",
-  "lab": "mistral",
-  "value": 1438,
-  "low": 1417,
-  "high": 1458
+  "high": 1444
  },
  {
   "name": "GPT-5.1",
@@ -980,25 +994,18 @@
   "high": 1442
  },
  {
-  "name": "DeepSeek-V3.2-Exp",
-  "lab": "deepseek",
-  "value": 1435,
-  "low": 1423,
-  "high": 1447
- },
- {
   "name": "Step-3.5-Flash",
   "lab": "stepfun",
   "value": 1435,
   "low": 1429,
-  "high": 1440
+  "high": 1441
  },
  {
-  "name": "GLM-4.5",
-  "lab": "zai",
-  "value": 1434,
-  "low": 1425,
-  "high": 1443
+  "name": "DeepSeek-V3.2-Exp",
+  "lab": "deepseek",
+  "value": 1435,
+  "low": 1423,
+  "high": 1446
  },
  {
   "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
@@ -1008,9 +1015,16 @@
   "high": 1453
  },
  {
+  "name": "GLM-4.5",
+  "lab": "zai",
+  "value": 1434,
+  "low": 1425,
+  "high": 1443
+ },
+ {
   "name": "Mistral Medium 3.1 (2508)",
   "lab": "mistral",
-  "value": 1434,
+  "value": 1433,
   "low": 1429,
   "high": 1438
  },
@@ -1022,18 +1036,18 @@
   "high": 1441
  },
  {
+  "name": "GPT-5.5 Instant",
+  "lab": "openai",
+  "value": 1433,
+  "low": 1425,
+  "high": 1441
+ },
+ {
   "name": "amazon-nova-experimental-chat (12-10)",
   "lab": "amazon",
   "value": 1433,
   "low": 1412,
   "high": 1454
- },
- {
-  "name": "GPT-5.5 Instant",
-  "lab": "openai",
-  "value": 1433,
-  "low": 1425,
-  "high": 1440
  },
  {
   "name": "Grok 3 Preview (02-24)",
@@ -1054,7 +1068,7 @@
   "lab": "openai",
   "value": 1430,
   "low": 1425,
-  "high": 1436
+  "high": 1435
  },
  {
   "name": "Grok 4 Fast (Non-Reasoning)",
@@ -1064,11 +1078,11 @@
   "high": 1445
  },
  {
-  "name": "DeepSeek-R1 (0528)",
-  "lab": "deepseek",
-  "value": 1427,
-  "low": 1415,
-  "high": 1438
+  "name": "Mistral 5 Nano (max)",
+  "lab": "mistral",
+  "value": 1428,
+  "low": 1408,
+  "high": 1449
  },
  {
   "name": "Qwen3.5-27B",
@@ -1078,11 +1092,11 @@
   "high": 1434
  },
  {
-  "name": "Mistral 5 Nano (max)",
-  "lab": "mistral",
+  "name": "DeepSeek-R1 (0528)",
+  "lab": "deepseek",
   "value": 1427,
-  "low": 1406,
-  "high": 1448
+  "low": 1415,
+  "high": 1438
  },
  {
   "name": "ERNIE-5.0-Preview (1203)",
@@ -1116,7 +1130,7 @@
   "name": "Grok 4.7 (xHigh)",
   "lab": "xai",
   "value": 1425,
-  "low": 1416,
+  "low": 1417,
   "high": 1433
  },
  {
@@ -1124,7 +1138,7 @@
   "lab": "google",
   "value": 1423,
   "low": 1419,
-  "high": 1428
+  "high": 1427
  },
  {
   "name": "Hy3 preview",
@@ -1164,7 +1178,7 @@
  {
   "name": "MiMo-V2-Flash (Thinking)",
   "lab": "xiaomi",
-  "value": 1417,
+  "value": 1418,
   "low": 1406,
   "high": 1429
  },
@@ -1183,18 +1197,18 @@
   "high": 1425
  },
  {
-  "name": "Inkling 2 Mini",
-  "lab": "thinky",
-  "value": 1415,
-  "low": 1402,
-  "high": 1428
- },
- {
   "name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
   "lab": "anthropic",
   "value": 1415,
   "low": 1407,
-  "high": 1423
+  "high": 1422
+ },
+ {
+  "name": "Inkling 2 Mini",
+  "lab": "thinky",
+  "value": 1414,
+  "low": 1401,
+  "high": 1428
  },
  {
   "name": "DeepSeek-V3.1",
@@ -1204,18 +1218,18 @@
   "high": 1426
  },
  {
+  "name": "Grok 4.3",
+  "lab": "xai",
+  "value": 1414,
+  "low": 1408,
+  "high": 1420
+ },
+ {
   "name": "amazon-nova-experimental-chat (10-20)",
   "lab": "amazon",
   "value": 1414,
   "low": 1402,
   "high": 1426
- },
- {
-  "name": "Grok 4.3",
-  "lab": "xai",
-  "value": 1414,
-  "low": 1408,
-  "high": 1419
  },
  {
   "name": "ChatGPT-4o Latest (20250326)",
@@ -1239,18 +1253,18 @@
   "high": 1418
  },
  {
-  "name": "ERNIE-5.0-Preview (1022)",
-  "lab": "baidu",
-  "value": 1412,
-  "low": 1393,
-  "high": 1430
- },
- {
   "name": "Grok 4.1 Fast (Reasoning)",
   "lab": "xai",
   "value": 1412,
   "low": 1406,
   "high": 1417
+ },
+ {
+  "name": "ERNIE-5.0-Preview (1022)",
+  "lab": "baidu",
+  "value": 1411,
+  "low": 1392,
+  "high": 1430
  },
  {
   "name": "Qwen3.5-35B-A3B",
@@ -1304,14 +1318,14 @@
  {
   "name": "NVIDIA-Nemotron-3-Super-120B-A12B",
   "lab": "nvidia",
-  "value": 1404,
+  "value": 1403,
   "low": 1390,
   "high": 1417
  },
  {
   "name": "Claude Opus 4 (20250514)",
   "lab": "anthropic",
-  "value": 1402,
+  "value": 1401,
   "low": 1394,
   "high": 1409
  },
@@ -1344,15 +1358,15 @@
   "high": 1406
  },
  {
-  "name": "Qwen3-235B-A22B (Non-Thinking)",
-  "lab": "alibaba",
+  "name": "GLM-4.5-Air",
+  "lab": "zai",
   "value": 1398,
   "low": 1390,
   "high": 1405
  },
  {
-  "name": "GLM-4.5-Air",
-  "lab": "zai",
+  "name": "Qwen3-235B-A22B (Non-Thinking)",
+  "lab": "alibaba",
   "value": 1398,
   "low": 1390,
   "high": 1405
@@ -1388,8 +1402,8 @@
  {
   "name": "Mercury 2",
   "lab": "inception-ai",
-  "value": 1390,
-  "low": 1370,
+  "value": 1391,
+  "low": 1371,
   "high": 1411
  },
  {
@@ -1404,28 +1418,21 @@
   "lab": "tencent",
   "value": 1390,
   "low": 1370,
-  "high": 1410
+  "high": 1409
  },
  {
   "name": "Ling-flash-2.0",
   "lab": "ant-group",
   "value": 1388,
-  "low": 1373,
-  "high": 1402
+  "low": 1374,
+  "high": 1403
  },
  {
   "name": "Mistral Medium 3 (2505)",
   "lab": "mistral",
-  "value": 1385,
-  "low": 1377,
-  "high": 1393
- },
- {
-  "name": "Amazon Nova 2 Lite",
-  "lab": "amazon",
-  "value": 1385,
-  "low": 1373,
-  "high": 1396
+  "value": 1386,
+  "low": 1378,
+  "high": 1394
  },
  {
   "name": "Qwen3-235B-A22B",
@@ -1433,6 +1440,13 @@
   "value": 1385,
   "low": 1376,
   "high": 1394
+ },
+ {
+  "name": "Amazon Nova 2 Lite",
+  "lab": "amazon",
+  "value": 1385,
+  "low": 1373,
+  "high": 1396
  },
  {
   "name": "GLM-4.7-Flash",
@@ -1444,7 +1458,7 @@
  {
   "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
   "lab": "nvidia",
-  "value": 1382,
+  "value": 1381,
   "low": 1373,
   "high": 1390
  },
@@ -1465,14 +1479,7 @@
  {
   "name": "gpt-oss-120b",
   "lab": "openai",
-  "value": 1379,
-  "low": 1372,
-  "high": 1387
- },
- {
-  "name": "Claude Sonnet 4 (20250514)",
-  "lab": "anthropic",
-  "value": 1379,
+  "value": 1380,
   "low": 1372,
   "high": 1387
  },
@@ -1482,6 +1489,13 @@
   "value": 1379,
   "low": 1369,
   "high": 1390
+ },
+ {
+  "name": "Claude Sonnet 4 (20250514)",
+  "lab": "anthropic",
+  "value": 1379,
+  "low": 1372,
+  "high": 1387
  },
  {
   "name": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
@@ -1585,7 +1599,7 @@
   "name": "Grok 3 Mini Beta",
   "lab": "xai",
   "value": 1367,
-  "low": 1358,
+  "low": 1357,
   "high": 1376
  },
  {
@@ -1613,14 +1627,14 @@
   "name": "o3-mini",
   "lab": "openai",
   "value": 1363,
-  "low": 1357,
+  "low": 1356,
   "high": 1369
  },
  {
   "name": "Mistral Small 3.2 (2506)",
   "lab": "mistral",
   "value": 1363,
-  "low": 1353,
+  "low": 1352,
   "high": 1373
  },
  {
@@ -1731,8 +1745,8 @@
  {
   "name": "Step-1o Turbo (202506)",
   "lab": "stepfun",
-  "value": 1339,
-  "low": 1324,
+  "value": 1340,
+  "low": 1325,
   "high": 1354
  },
  {
@@ -1740,7 +1754,7 @@
   "lab": "anthropic",
   "value": 1339,
   "low": 1332,
-  "high": 1346
+  "high": 1347
  },
  {
   "name": "Qwen3-30B-A3B",
@@ -1780,9 +1794,9 @@
  {
   "name": "Mercury",
   "lab": "inception-ai",
-  "value": 1322,
-  "low": 1294,
-  "high": 1350
+  "value": 1324,
+  "low": 1296,
+  "high": 1351
  },
  {
   "name": "Gemma 3 27B IT",
@@ -1815,7 +1829,7 @@
  {
   "name": "Olmo 3 32B Think",
   "lab": "allenai",
-  "value": 1319,
+  "value": 1318,
   "low": 1300,
   "high": 1337
  },
@@ -1836,7 +1850,7 @@
  {
   "name": "Granite 4.1 8B",
   "lab": "ibm",
-  "value": 1314,
+  "value": 1313,
   "low": 1294,
   "high": 1333
  },
@@ -1878,9 +1892,9 @@
  {
   "name": "Hunyuan Large Vision",
   "lab": "tencent",
-  "value": 1308,
-  "low": 1289,
-  "high": 1327
+  "value": 1309,
+  "low": 1290,
+  "high": 1328
  },
  {
   "name": "Hunyuan Large (2025-02-10)",
@@ -2438,7 +2452,7 @@
  {
   "name": "Mixtral 8x22B Instruct v0.1",
   "lab": "mistral",
-  "value": 1165,
+  "value": 1166,
   "low": 1157,
   "high": 1174
  },
@@ -2802,7 +2816,7 @@
  {
   "name": "Zephyr 7B Beta",
   "lab": "huggingface",
-  "value": 1044,
+  "value": 1045,
   "low": 1026,
   "high": 1063
  },

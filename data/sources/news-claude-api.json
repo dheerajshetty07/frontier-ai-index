@@ -2914,14 +2914,5 @@
   "title": "Search result content blocks are now available on Amazon Bedrock with no beta header required. Learn more in Search results.",
   "summary": null,
   "url": "https://platform.claude.com/docs/en/release-notes/overview#november-21-2025"
- },
- {
-  "id": "https://platform.claude.com/docs/en/release-notes/overview#november-19-2025|We’ve launched a new documentation platform at platform.claude.com/docs.",
-  "lab": "anthropic",
-  "kind": "api",
-  "date": "2025-11-19",
-  "title": "We’ve launched a new documentation platform at platform.claude.com/docs.",
-  "summary": null,
-  "url": "https://platform.claude.com/docs/en/release-notes/overview#november-19-2025"
  }
 ]
