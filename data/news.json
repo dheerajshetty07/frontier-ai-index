@@ -13768,41 +13768,5 @@
   "title": "Search result content blocks are now available on Amazon Bedrock with no beta header required. Learn more in Search results.",
   "summary": null,
   "url": "https://platform.claude.com/docs/en/release-notes/overview#november-21-2025"
- },
- {
-  "id": "https://openai.com/index/accelerating-science-gpt-5|Early experiments in accelerating science with GPT-5",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-20",
-  "title": "Early experiments in accelerating science with GPT-5",
-  "summary": "OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress across math, physics, biology, and computer science.",
-  "url": "https://openai.com/index/accelerating-science-gpt-5"
- },
- {
-  "id": "https://openai.com/index/openai-and-foxconn-collaborate|OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-20",
-  "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
-  "summary": "OpenAI and Foxconn are collaborating to design and manufacture next-generation AI infrastructure hardware in the U.S. The partnership will develop multiple generations of data-center systems, strengthen U.S.",
-  "url": "https://openai.com/index/openai-and-foxconn-collaborate"
- },
- {
-  "id": "https://openai.com/index/small-business-ai-jam|Helping 1,000 small businesses build with AI",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-20",
-  "title": "Helping 1,000 small businesses build with AI",
-  "summary": "OpenAI is partnering with DoorDash, SCORE, and local organizations to help 1,000 small businesses build with AI.",
-  "url": "https://openai.com/index/small-business-ai-jam"
- },
- {
-  "id": "https://ai.google.dev/gemini-api/docs/changelog#11-20-2025|Released Gemini 3 Pro Image Preview, gemini-3-pro-image-preview, the next iteration to the Nano Banana model.",
-  "lab": "google",
-  "kind": "api",
-  "date": "2025-11-20",
-  "title": "Released Gemini 3 Pro Image Preview, gemini-3-pro-image-preview, the next iteration to the Nano Banana model.",
-  "summary": null,
-  "url": "https://ai.google.dev/gemini-api/docs/changelog#11-20-2025"
  }
 ]

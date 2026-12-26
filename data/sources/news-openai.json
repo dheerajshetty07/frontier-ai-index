@@ -5767,32 +5767,5 @@
   "title": "GPT-5 and the future of mathematical discovery",
   "summary": "UCLA Professor Ernest Ryu and GPT-5 solved a key question in optimization theory, showcasing AI’s role in accelerating mathematical discovery.",
   "url": "https://openai.com/index/gpt-5-mathematical-discovery"
- },
- {
-  "id": "https://openai.com/index/accelerating-science-gpt-5|Early experiments in accelerating science with GPT-5",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-20",
-  "title": "Early experiments in accelerating science with GPT-5",
-  "summary": "OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress across math, physics, biology, and computer science.",
-  "url": "https://openai.com/index/accelerating-science-gpt-5"
- },
- {
-  "id": "https://openai.com/index/openai-and-foxconn-collaborate|OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-20",
-  "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
-  "summary": "OpenAI and Foxconn are collaborating to design and manufacture next-generation AI infrastructure hardware in the U.S. The partnership will develop multiple generations of data-center systems, strengthen U.S.",
-  "url": "https://openai.com/index/openai-and-foxconn-collaborate"
- },
- {
-  "id": "https://openai.com/index/small-business-ai-jam|Helping 1,000 small businesses build with AI",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-20",
-  "title": "Helping 1,000 small businesses build with AI",
-  "summary": "OpenAI is partnering with DoorDash, SCORE, and local organizations to help 1,000 small businesses build with AI.",
-  "url": "https://openai.com/index/small-business-ai-jam"
  }
 ]
