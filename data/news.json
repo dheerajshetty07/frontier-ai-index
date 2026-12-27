@@ -13759,14 +13759,5 @@
   "title": "We’ve launched the tool search tool in beta, enabling Claude to dynamically discover and load tools on demand from large tool catalogs.",
   "summary": null,
   "url": "https://platform.claude.com/docs/en/release-notes/overview#november-24-2025"
- },
- {
-  "id": "https://platform.claude.com/docs/en/release-notes/overview#november-21-2025|Search result content blocks are now available on Amazon Bedrock with no beta header required. Learn more in Search results.",
-  "lab": "anthropic",
-  "kind": "api",
-  "date": "2025-11-21",
-  "title": "Search result content blocks are now available on Amazon Bedrock with no beta header required. Learn more in Search results.",
-  "summary": null,
-  "url": "https://platform.claude.com/docs/en/release-notes/overview#november-21-2025"
  }
 ]
