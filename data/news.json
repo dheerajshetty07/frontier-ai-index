@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/|Dedicated cryptanalysis safeguards for Gemini",
+  "lab": "google",
+  "kind": "news",
+  "date": "2026-12-27",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "summary": null,
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+ },
+ {
   "id": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search|Search API now supports image search",
   "lab": "deepseek",
   "kind": "api",

@@ -290,16 +290,16 @@
  {
   "lab": "minimax",
   "key": "minimaxm31flash",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.075,
+  "output": 0.3,
   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
   "weights": "MiniMaxAI/MiniMax-M3.1-Flash"
  },
  {
   "lab": "deepseek",
   "key": "deepseekv41flash1017",
-  "input": 0.04,
-  "output": 0.3,
+  "input": 0.098,
+  "output": 0.294,
   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
   "weights": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
  },
