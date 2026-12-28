@@ -1,5 +1,58 @@
 [
  {
+  "id": "kimi-k3.2-flash",
+  "slug": "kimi-k3.2-flash",
+  "lab": "moonshot",
+  "name": "Kimi K3.2 Flash",
+  "released": "2026-12-22",
+  "openWeights": false,
+  "weightsUrl": null,
+  "context": 1048576,
+  "maxOutput": 1048576,
+  "inputs": [
+   "text",
+   "image",
+   "video"
+  ],
+  "reasoning": true,
+  "price": {
+   "input": 0.3,
+   "output": 1.2
+  },
+  "upcomingPrice": null,
+  "localPrice": null,
+  "priceNote": null,
+  "priceReadings": [
+   {
+    "source": "models.dev",
+    "url": "https://models.dev",
+    "input": 0.3,
+    "output": 1.2
+   },
+   {
+    "source": "openrouter",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+    "input": 0.3,
+    "output": 1.2
+   }
+  ],
+  "priceCheck": "catalogues",
+  "epoch": null,
+  "arena": {
+   "value": 1460,
+   "low": 1447,
+   "high": 1473,
+   "variant": "Kimi K3.2 Flash (Max)"
+  },
+  "coding": {
+   "value": 1491,
+   "low": 1462,
+   "high": 1520
+  },
+  "tests": {},
+  "announcement": null
+ },
+ {
   "id": "claude-opus-5-6",
   "slug": "claude-opus-5-6",
   "lab": "anthropic",
@@ -5906,8 +5959,8 @@
   ],
   "reasoning": true,
   "price": {
-   "input": 0.108,
-   "output": 0.269
+   "input": 0.107,
+   "output": 0.267
   },
   "upcomingPrice": null,
   "localPrice": {
@@ -5920,8 +5973,8 @@
    {
     "source": "official",
     "url": "https://docs.sarvam.ai/api/getting-started/pricing",
-    "input": 0.108,
-    "output": 0.269,
+    "input": 0.107,
+    "output": 0.267,
     "local": {
      "currency": "INR",
      "input": 10,
