@@ -7,12 +7,21 @@ import { epochResults } from "./benchmarks.ts";
 import { merge } from "./merge.ts";
 import * as news from "./news.ts";
 import * as prices from "./prices.ts";
+import { sourcesDoc } from "./sources-doc.ts";
+import { SOURCES } from "./sources.ts";
 import { clip, day, key } from "./text.ts";
 
 test("names match across sources but versions stay distinct", () => {
   assert.equal(key("Claude Opus 5.6"), key("claude-opus-5-6"));
   assert.equal(key("GPT-6.3 Astra (Max)"), key("gpt-6.3-astra"));
   assert.notEqual(key("Claude Opus 5"), key("Claude Opus 5.5"));
+});
+
+test("the sources document lists every source, even in a category it doesn't know", () => {
+  const extra = { name: "Example", url: "https://example.com", provides: "Something new" };
+  const doc = sourcesDoc([...SOURCES, extra]);
+  for (const s of [...SOURCES, extra]) assert.ok(doc.includes(`- [${s.name}](${s.url})`), s.name);
+  assert.equal(doc.match(/^- \[/gm)!.length, SOURCES.length + 1);
 });
 
 test("dates come out as days, and non-dates as null", () => {

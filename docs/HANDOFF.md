@@ -2,18 +2,17 @@
 
 Read this first when picking the project up. Update it whenever the state changes.
 
-## State (December 23, 2026)
+## State (December 27, 2026)
 
 The rebuild is merged into `main` and live at https://frontier-ai-index.vercel.app/ from a Vercel project connected to this repo.
 
-- Pipeline: 39 sources, all working at the last run.
+- Pipeline: 39 sources, all working at the last run. `SOURCES.md` lists them by category.
 - Pages: Today, Models, model detail, Compare, lab, Watchlist, Sources, RSS, `/models.json`.
-- Automation: the "Check" workflow passes on GitHub. "Refresh data" is scheduled but had not run yet as of December 24, 04:58 UTC.
+- Automation: the "Check" workflow passes on GitHub. "Refresh data" commits and deploys by itself. It is scheduled four times a day, but GitHub starts it late and completes about three.
 
 ## Next steps
 
-1. Check that the first "Refresh data" run works on GitHub: that it commits and Vercel deploys.
-2. Update the link in the repo's About box, then retire the old Vercel project once the new one works.
+1. Update the link in the repo's About box, then retire the old Vercel project once the new one works.
 
 ## Decisions already made
 
@@ -36,9 +35,10 @@ Possible later: alerts on the Watchlist. It has none today, and the page should 
 - xAI's news page blocks automated readers, and Moonshot and Cohere don't publish readable token prices. Those models rely on catalogues.
 - Qwen's blog feed stopped in September 2025, so Qwen news comes only from Hugging Face uploads.
 - The old code is in git history and on the local branch `archive/pre-revamp`. `.archive/` holds untracked leftovers, including old Supabase keys. It is ignored by git and can be deleted.
+- `docs/SOURCES.md` is generated from `pipeline/sources.ts` on every refresh, so don't edit it by hand. After changing a source, run `npm run sources`, and update the count of 39 in the README, which is typed in.
 
 ## Adding a lab
 
 1. Add it to `LabId` in `lib/types.ts` and to `LABS` in `lib/labs.ts`, and give it a light and a dark colour in `app/globals.css` and a dark one in `app/opengraph-image.tsx`.
-2. Add its price page and news to `pipeline/sources.ts`.
+2. Add its price page and news to `pipeline/sources.ts`, then run `npm run sources`.
 3. If the price page needs a new parser, add it to `pipeline/prices.ts` with a test.

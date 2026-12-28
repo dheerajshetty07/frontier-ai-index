@@ -22,7 +22,7 @@
 | Models with a price read on the lab's own page | 88 of the 95 with a published price |
 | Of those, confirmed by a second source | 85 |
 | Of those, where sources disagree and the site says so | 3 |
-| Sources read on each run | 39, of which 21 follow the labs' own news and releases |
+| Sources read on each run | [39](https://frontier-ai-index.vercel.app/sources) ([full list](docs/SOURCES.md)), of which 21 follow the labs' own news and releases |
 | Paid services, API keys and databases | None |
 
 ## What it does
@@ -113,7 +113,7 @@ data/                Published data, and the last good copy of each source
 lib/                 Shared types and logic
 app/                 Pages, RSS feed and JSON endpoint
 components/          Charts, tables and other interface parts
-docs/                Design reasoning, working notes and screenshots
+docs/                Source list, design reasoning, working notes and screenshots
 ```
 
 ### Files worth opening
@@ -126,6 +126,7 @@ docs/                Design reasoning, working notes and screenshots
 | Tests, many based on real problems found while building | [`pipeline/pipeline.test.ts`](pipeline/pipeline.test.ts) |
 | Interactive charts, built without a chart library | [`components/frontier-chart.tsx`](components/frontier-chart.tsx) |
 | Automation | [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) |
+| Every source, by category, with links | [`docs/SOURCES.md`](docs/SOURCES.md) |
 | Product and design reasoning | [`docs/DESIGN.md`](docs/DESIGN.md) |
 
 **Built with** TypeScript, Next.js 16, React 19, Tailwind CSS 4, Node.js 24, GitHub Actions and Vercel.

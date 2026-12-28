@@ -8,6 +8,7 @@ import type { LabId, Model, NewsItem, PriceChange, SourceStatus, Status } from "
 import { SOURCES, type Source } from "./sources.ts";
 import { deriveModels, priceChanges } from "./derive.ts";
 import { merge } from "./merge.ts";
+import { writeSourcesDoc } from "./sources-doc.ts";
 
 const DATA = new URL("../data/", import.meta.url);
 const read = <T>(file: string, fallback: T): T => {
@@ -59,6 +60,7 @@ write("models.json", models);
 write("news.json", news);
 write("price-changes.json", [...changes, ...read<PriceChange[]>("price-changes.json", [])]);
 write("status.json", { checkedAt: now, sources } satisfies Status);
+writeSourcesDoc();
 
 const failed = sources.filter((s) => !s.ok).length;
 console.log(`\n${models.length} models, ${news.length} news items, ${changes.length} price changes, ${failed}/${sources.length} sources failed`);

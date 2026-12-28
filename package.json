@@ -12,7 +12,8 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "node --test \"pipeline/**/*.test.ts\" \"lib/**/*.test.ts\"",
-    "refresh": "node pipeline/run.ts"
+    "refresh": "node pipeline/run.ts",
+    "sources": "node pipeline/sources-doc.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
