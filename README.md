@@ -2,7 +2,7 @@
 
 **[Open the live site](https://frontier-ai-index.vercel.app/)**
 
-**Which AI model is best, what does it cost, and can you trust the numbers?** Frontier AI Index tracks 101 current models from 13 labs. It reads prices from the labs' own pages where it can, checks them against independent sources, and links every figure back to where it came from.
+**Which AI model is best, what does it cost, and can you trust the numbers?** Frontier AI Index tracks 101 current models from 13 labs. It brings the labs' own announcements into one feed, reads prices from their pages where it can, checks those against independent sources, and links every figure back to where it came from.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/home-dark.png">
@@ -11,23 +11,23 @@
 
 ## Executive summary
 
-**The problem.** The 13 labs tracked here released 10 models in the 30 days to December 23, 2026, and published prices don't always agree. That day, both public catalogues this project checks listed a higher price for Gemini 3.8 Flash than Google's own page did. One showed double.
+**The problem.** The 13 labs tracked here released 10 models in the 30 days to December 23, 2026. Keeping up means following a long list of blogs, release notes and model pages, and published prices don't always agree. On December 23, both public catalogues this project checks listed a higher price for Gemini 3.8 Flash than Google's own page did. One showed double.
 
-**The solution.** An automated pipeline goes to the source first. It collects data from 39 places, cross-checks prices, flags disagreements instead of hiding them, and publishes a website that needs no server or database.
+**The solution.** An automated pipeline goes to the source first. It collects announcements, prices and test results from 39 places, cross-checks prices, flags disagreements instead of hiding them, and publishes a website that needs no server or database.
 
-**The result.** A reader can see what launched, compare models on independent tests, and estimate their own monthly cost in everyday terms, such as "20 chats a day".
+**The result.** A reader can see what launched, open the labs' own posts, compare models on independent tests, and estimate their own monthly cost in everyday terms, such as "20 chats a day".
 
 | | As of December 2026 |
 | --- | --- |
 | Models with a price read on the lab's own page | 88 of the 95 with a published price |
 | Of those, confirmed by a second source | 85 |
 | Of those, where sources disagree and the site says so | 3 |
-| Sources read on each run | 39 |
+| Sources read on each run | 39, of which 21 follow the labs' own news and releases |
 | Paid services, API keys and databases | None |
 
 ## What it does
 
-- **Today:** new models, price changes and lab announcements in one feed, with a chart of how the frontier has moved.
+- **Today:** new models, price changes and lab announcements in one feed, with a chart of how the frontier has moved. The news comes straight from the labs' own blogs, release notes and Hugging Face pages, and links to the original.
 - **Models:** search, filter and sort every model. Each has a page listing every price reading and its source.
 - **Compare:** up to four models side by side on independent tests, price and context size, with a shareable link.
 - **Watchlist:** choose the models you use and how often, then see your monthly cost and cheaper models that score as well.
