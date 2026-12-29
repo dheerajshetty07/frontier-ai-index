@@ -290,8 +290,8 @@
  {
   "lab": "minimax",
   "key": "minimaxm31flash",
-  "input": 0.075,
-  "output": 0.3,
+  "input": 0.15,
+  "output": 0.6,
   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
   "weights": "MiniMaxAI/MiniMax-M3.1-Flash"
  },
@@ -946,8 +946,8 @@
  {
   "lab": "google",
   "key": "gemma426ba4bit",
-  "input": 0.075,
-  "output": 0.225,
+  "input": 0.0638,
+  "output": 0.1913,
   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
   "weights": "google/gemma-4-26B-A4B-it"
  },
@@ -1498,8 +1498,8 @@
  {
   "lab": "qwen",
   "key": "qwen3coder30ba3binstruct",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.07,
+  "output": 0.28,
   "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
   "weights": "Qwen/Qwen3-Coder-30B-A3B-Instruct"
  },
@@ -1538,8 +1538,8 @@
  {
   "lab": "qwen",
   "key": "qwen3235ba22b2507",
-  "input": 0.14,
-  "output": 0.8,
+  "input": 0.09,
+  "output": 0.55,
   "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
   "weights": "Qwen/Qwen3-235B-A22B-Instruct-2507"
  },
