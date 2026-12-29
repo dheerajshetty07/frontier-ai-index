@@ -39,15 +39,15 @@
   "priceCheck": "catalogues",
   "epoch": null,
   "arena": {
-   "value": 1460,
-   "low": 1447,
-   "high": 1473,
+   "value": 1458,
+   "low": 1445,
+   "high": 1471,
    "variant": "Kimi K3.2 Flash (Max)"
   },
   "coding": {
-   "value": 1491,
-   "low": 1462,
-   "high": 1520
+   "value": 1493,
+   "low": 1465,
+   "high": 1521
   },
   "tests": {},
   "announcement": null
@@ -97,20 +97,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 175.79,
-   "low": 171.18,
-   "high": 181.27
+   "value": 176.46,
+   "low": 171.72,
+   "high": 181.76
   },
   "arena": {
    "value": 1468,
-   "low": 1456,
-   "high": 1479,
+   "low": 1458,
+   "high": 1478,
    "variant": "Claude Opus 5.6 (Medium)"
   },
   "coding": {
-   "value": 1485,
-   "low": 1458,
-   "high": 1511
+   "value": 1491,
+   "low": 1469,
+   "high": 1513
   },
   "tests": {
    "facts": {
@@ -171,20 +171,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 169.04,
-   "low": 165.71,
-   "high": 172.82
+   "value": 169.65,
+   "low": 166.25,
+   "high": 173.52
   },
   "arena": {
-   "value": 1458,
-   "low": 1447,
-   "high": 1470,
+   "value": 1459,
+   "low": 1449,
+   "high": 1469,
    "variant": "Claude Sonnet 5.6 (Medium)"
   },
   "coding": {
-   "value": 1466,
-   "low": 1438,
-   "high": 1493
+   "value": 1477,
+   "low": 1454,
+   "high": 1499
   },
   "tests": {
    "facts": {
@@ -247,20 +247,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 166.72,
-   "low": 163.65,
-   "high": 170.12
+   "value": 167,
+   "low": 163.98,
+   "high": 170.43
   },
   "arena": {
-   "value": 1504,
+   "value": 1503,
    "low": 1494,
    "high": 1513,
    "variant": "Gemini Helium (xHigh)"
   },
   "coding": {
-   "value": 1537,
-   "low": 1516,
-   "high": 1558
+   "value": 1538,
+   "low": 1517,
+   "high": 1559
   },
   "tests": {
    "science": {
@@ -328,15 +328,15 @@
   "priceCheck": "confirmed",
   "epoch": null,
   "arena": {
-   "value": 1404,
+   "value": 1402,
    "low": 1393,
-   "high": 1414,
+   "high": 1411,
    "variant": "Mistral 5 Flash (max)"
   },
   "coding": {
-   "value": 1439,
-   "low": 1419,
-   "high": 1459
+   "value": 1446,
+   "low": 1428,
+   "high": 1464
   },
   "tests": {},
   "announcement": {
@@ -386,14 +386,14 @@
   "epoch": null,
   "arena": {
    "value": 1358,
-   "low": 1348,
-   "high": 1369,
+   "low": 1349,
+   "high": 1367,
    "variant": "Mistral 5 Nano (max)"
   },
   "coding": {
-   "value": 1428,
-   "low": 1408,
-   "high": 1449
+   "value": 1423,
+   "low": 1405,
+   "high": 1442
   },
   "tests": {},
   "announcement": {
@@ -439,7 +439,11 @@
    }
   ],
   "priceCheck": "confirmed",
-  "epoch": null,
+  "epoch": {
+   "value": 160.33,
+   "low": 157.49,
+   "high": 163.56
+  },
   "arena": null,
   "coding": null,
   "tests": {},
@@ -495,19 +499,19 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 174.77,
-   "low": 170.83,
-   "high": 179.43
+   "value": 174.5,
+   "low": 170.65,
+   "high": 178.84
   },
   "arena": {
-   "value": 1548,
-   "low": 1538,
+   "value": 1547,
+   "low": 1537,
    "high": 1557,
    "variant": "GPT-6.3 Astra (Max)"
   },
   "coding": {
-   "value": 1569,
-   "low": 1547,
+   "value": 1570,
+   "low": 1548,
    "high": 1591
   },
   "tests": {
@@ -583,9 +587,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 160.29,
-   "low": 157.85,
-   "high": 162.99
+   "value": 159.89,
+   "low": 157.52,
+   "high": 162.58
   },
   "arena": null,
   "coding": null,
@@ -650,9 +654,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 150.87,
-   "low": 148.85,
-   "high": 152.91
+   "value": 150.69,
+   "low": 148.6,
+   "high": 152.84
   },
   "arena": null,
   "coding": null,
@@ -725,14 +729,14 @@
   "epoch": null,
   "arena": {
    "value": 1440,
-   "low": 1431,
-   "high": 1450,
+   "low": 1432,
+   "high": 1449,
    "variant": "MiniMax-M4"
   },
   "coding": {
    "value": 1475,
-   "low": 1454,
-   "high": 1496
+   "low": 1456,
+   "high": 1494
   },
   "tests": {},
   "announcement": null
@@ -777,9 +781,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 157.5,
-   "low": 155.37,
-   "high": 159.85
+   "value": 157.48,
+   "low": 155.31,
+   "high": 159.84
   },
   "arena": null,
   "coding": null,
@@ -852,20 +856,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 170.86,
-   "low": 167.81,
-   "high": 174.36
+   "value": 171.15,
+   "low": 167.94,
+   "high": 174.73
   },
   "arena": {
    "value": 1528,
    "low": 1522,
-   "high": 1534,
+   "high": 1535,
    "variant": "Gemini 4 Neon (xHigh)"
   },
   "coding": {
    "value": 1548,
    "low": 1537,
-   "high": 1560
+   "high": 1559
   },
   "tests": {
    "science": {
@@ -938,13 +942,13 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 171.05,
-   "low": 167.82,
-   "high": 174.66
+   "value": 171.47,
+   "low": 168.21,
+   "high": 175.22
   },
   "arena": {
-   "value": 1404,
-   "low": 1398,
+   "value": 1403,
+   "low": 1397,
    "high": 1409,
    "variant": "GPT-6.2 Astra (Max)"
   },
@@ -1024,9 +1028,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 169.38,
-   "low": 166.3,
-   "high": 172.78
+   "value": 169.64,
+   "low": 166.48,
+   "high": 173.18
   },
   "arena": {
    "value": 1413,
@@ -1111,9 +1115,9 @@
   ],
   "priceCheck": "conflict",
   "epoch": {
-   "value": 159.53,
-   "low": 157.39,
-   "high": 161.91
+   "value": 159.61,
+   "low": 157.44,
+   "high": 162.01
   },
   "arena": null,
   "coding": null,
@@ -1186,20 +1190,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 165.59,
-   "low": 163.03,
-   "high": 168.52
+   "value": 165.76,
+   "low": 163.08,
+   "high": 168.83
   },
   "arena": {
-   "value": 1506,
-   "low": 1500,
-   "high": 1513,
+   "value": 1509,
+   "low": 1503,
+   "high": 1515,
    "variant": "Gemini 4 Hydrogen (xHigh)"
   },
   "coding": {
    "value": 1514,
-   "low": 1502,
-   "high": 1525
+   "low": 1503,
+   "high": 1526
   },
   "tests": {
    "science": {
@@ -1274,20 +1278,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 169.59,
-   "low": 166.58,
-   "high": 172.98
+   "value": 169.82,
+   "low": 166.76,
+   "high": 173.27
   },
   "arena": {
-   "value": 1539,
-   "low": 1533,
-   "high": 1545,
+   "value": 1541,
+   "low": 1535,
+   "high": 1548,
    "variant": "Gemini 4 Carbon (High)"
   },
   "coding": {
-   "value": 1550,
-   "low": 1538,
-   "high": 1562
+   "value": 1551,
+   "low": 1539,
+   "high": 1563
   },
   "tests": {
    "science": {
@@ -1360,20 +1364,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 172.07,
-   "low": 168.79,
-   "high": 175.84
+   "value": 172.61,
+   "low": 169.23,
+   "high": 176.51
   },
   "arena": {
-   "value": 1480,
-   "low": 1473,
-   "high": 1487,
+   "value": 1478,
+   "low": 1471,
+   "high": 1485,
    "variant": "Claude Fable 5.2 (Max)"
   },
   "coding": {
    "value": 1489,
-   "low": 1475,
-   "high": 1504
+   "low": 1474,
+   "high": 1503
   },
   "tests": {
    "science": {
@@ -1448,9 +1452,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 158.07,
-   "low": 155.97,
-   "high": 160.4
+   "value": 157.77,
+   "low": 155.67,
+   "high": 160.06
   },
   "arena": null,
   "coding": null,
@@ -1509,20 +1513,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 167.52,
-   "low": 164.73,
-   "high": 170.69
+   "value": 167.61,
+   "low": 164.76,
+   "high": 170.85
   },
   "arena": {
-   "value": 1425,
+   "value": 1424,
    "low": 1418,
    "high": 1431,
    "variant": "GPT-6.1 Terra (Max)"
   },
   "coding": {
    "value": 1476,
-   "low": 1465,
-   "high": 1488
+   "low": 1464,
+   "high": 1487
   },
   "tests": {
    "science": {
@@ -1583,9 +1587,9 @@
   ],
   "priceCheck": "single",
   "epoch": {
-   "value": 161.04,
-   "low": 158.87,
-   "high": 163.46
+   "value": 161.21,
+   "low": 159.02,
+   "high": 163.71
   },
   "arena": {
    "value": 1457,
@@ -1594,9 +1598,9 @@
    "variant": "Kimi K3.1 Pro (Max)"
   },
   "coding": {
-   "value": 1491,
-   "low": 1480,
-   "high": 1502
+   "value": 1495,
+   "low": 1484,
+   "high": 1506
   },
   "tests": {
    "science": {
@@ -1711,19 +1715,19 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 161.66,
-   "low": 159.43,
-   "high": 164.11
+   "value": 161.68,
+   "low": 159.4,
+   "high": 164.28
   },
   "arena": {
-   "value": 1507,
-   "low": 1502,
-   "high": 1512,
+   "value": 1505,
+   "low": 1500,
+   "high": 1510,
    "variant": "Muse Wonder (Max)"
   },
   "coding": {
    "value": 1525,
-   "low": 1516,
+   "low": 1517,
    "high": 1534
   },
   "tests": {
@@ -1781,9 +1785,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 160.04,
-   "low": 157.93,
-   "high": 162.34
+   "value": 160.03,
+   "low": 157.92,
+   "high": 162.4
   },
   "arena": {
    "value": 1400,
@@ -1792,9 +1796,9 @@
    "variant": "Claude Haiku 5.5 (High)"
   },
   "coding": {
-   "value": 1452,
-   "low": 1444,
-   "high": 1461
+   "value": 1453,
+   "low": 1445,
+   "high": 1462
   },
   "tests": {
    "science": {
@@ -1861,20 +1865,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 153.91,
-   "low": 151.38,
-   "high": 156.47
+   "value": 153.69,
+   "low": 151.06,
+   "high": 156.27
   },
   "arena": {
-   "value": 1415,
-   "low": 1409,
-   "high": 1421,
+   "value": 1416,
+   "low": 1410,
+   "high": 1422,
    "variant": "Mistral Large 4"
   },
   "coding": {
-   "value": 1464,
-   "low": 1454,
-   "high": 1474
+   "value": 1462,
+   "low": 1452,
+   "high": 1472
   },
   "tests": {
    "science": {
@@ -1941,20 +1945,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 168.02,
-   "low": 165.15,
-   "high": 171.27
+   "value": 168.3,
+   "low": 165.44,
+   "high": 171.54
   },
   "arena": {
    "value": 1446,
-   "low": 1441,
-   "high": 1452,
+   "low": 1440,
+   "high": 1451,
    "variant": "GPT-6.1 Sol (Max)"
   },
   "coding": {
-   "value": 1493,
-   "low": 1483,
-   "high": 1503
+   "value": 1492,
+   "low": 1482,
+   "high": 1502
   },
   "tests": {
    "science": {
@@ -2027,18 +2031,18 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 165.91,
-   "low": 163.28,
-   "high": 168.82
+   "value": 166.08,
+   "low": 163.46,
+   "high": 169.09
   },
   "arena": {
-   "value": 1470,
-   "low": 1465,
-   "high": 1475,
+   "value": 1469,
+   "low": 1464,
+   "high": 1474,
    "variant": "Claude Sonnet 5.5 (xHigh)"
   },
   "coding": {
-   "value": 1501,
+   "value": 1500,
    "low": 1491,
    "high": 1510
   },
@@ -2113,9 +2117,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 168.27,
-   "low": 165.45,
-   "high": 171.41
+   "value": 168.58,
+   "low": 165.69,
+   "high": 171.88
   },
   "arena": {
    "value": 1510,
@@ -2124,9 +2128,9 @@
    "variant": "Claude Opus 5.5 (High)"
   },
   "coding": {
-   "value": 1537,
+   "value": 1536,
    "low": 1527,
-   "high": 1546
+   "high": 1545
   },
   "tests": {
    "science": {
@@ -2199,9 +2203,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 156.85,
-   "low": 155.03,
-   "high": 158.83
+   "value": 156.89,
+   "low": 155.02,
+   "high": 158.98
   },
   "arena": {
    "value": 1388,
@@ -2285,19 +2289,19 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 163.84,
-   "low": 161.55,
-   "high": 166.56
+   "value": 163.99,
+   "low": 161.61,
+   "high": 166.75
   },
   "arena": {
-   "value": 1400,
+   "value": 1399,
    "low": 1395,
    "high": 1404,
    "variant": "GPT-6 Sol (Max)"
   },
   "coding": {
    "value": 1452,
-   "low": 1444,
+   "low": 1443,
    "high": 1460
   },
   "tests": {
@@ -2371,20 +2375,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 156.21,
-   "low": 154.37,
-   "high": 158.19
+   "value": 156.37,
+   "low": 154.45,
+   "high": 158.48
   },
   "arena": {
-   "value": 1400,
-   "low": 1395,
-   "high": 1404,
+   "value": 1401,
+   "low": 1396,
+   "high": 1405,
    "variant": "Grok 4.7 (xHigh)"
   },
   "coding": {
-   "value": 1425,
-   "low": 1417,
-   "high": 1433
+   "value": 1427,
+   "low": 1419,
+   "high": 1435
   },
   "tests": {
    "science": {
@@ -2498,9 +2502,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 169.43,
-   "low": 166.43,
-   "high": 172.73
+   "value": 169.69,
+   "low": 166.63,
+   "high": 173.08
   },
   "arena": {
    "value": 1443,
@@ -2590,12 +2594,12 @@
   ],
   "priceCheck": "conflict",
   "epoch": {
-   "value": 158.15,
-   "low": 156.25,
-   "high": 160.21
+   "value": 158.35,
+   "low": 156.36,
+   "high": 160.58
   },
   "arena": {
-   "value": 1501,
+   "value": 1502,
    "low": 1498,
    "high": 1505,
    "variant": "Gemini 3.8 Flash (High)"
@@ -2603,7 +2607,7 @@
   "coding": {
    "value": 1508,
    "low": 1503,
-   "high": 1514
+   "high": 1513
   },
   "tests": {
    "science": {
@@ -2678,13 +2682,13 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 158.14,
-   "low": 156.16,
-   "high": 160.33
+   "value": 158.18,
+   "low": 156.18,
+   "high": 160.43
   },
   "arena": {
-   "value": 1492,
-   "low": 1488,
+   "value": 1493,
+   "low": 1489,
    "high": 1497,
    "variant": "Muse Spark 1.3 (Max)"
   },
@@ -2748,20 +2752,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 166.24,
-   "low": 163.57,
-   "high": 169.22
+   "value": 166.55,
+   "low": 163.86,
+   "high": 169.6
   },
   "arena": {
-   "value": 1511,
-   "low": 1506,
-   "high": 1516,
+   "value": 1510,
+   "low": 1505,
+   "high": 1515,
    "variant": "Claude Fable 5.1 (Max)"
   },
   "coding": {
-   "value": 1528,
-   "low": 1519,
-   "high": 1537
+   "value": 1527,
+   "low": 1518,
+   "high": 1536
   },
   "tests": {
    "math": {
@@ -2823,13 +2827,13 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 153.44,
-   "low": 151.72,
-   "high": 155.33
+   "value": 153.43,
+   "low": 151.67,
+   "high": 155.3
   },
   "arena": {
    "value": 1470,
-   "low": 1467,
+   "low": 1466,
    "high": 1474,
    "variant": "GLM-5.3-Flash"
   },
@@ -2942,19 +2946,19 @@
   "priceCheck": "confirmed",
   "epoch": {
    "value": 156.76,
-   "low": 154.82,
-   "high": 158.86
+   "low": 154.78,
+   "high": 158.92
   },
   "arena": {
-   "value": 1477,
+   "value": 1476,
    "low": 1472,
-   "high": 1481,
+   "high": 1480,
    "variant": "GLM-5.3 (Max)"
   },
   "coding": {
    "value": 1500,
    "low": 1493,
-   "high": 1507
+   "high": 1506
   },
   "tests": {
    "science": {
@@ -3015,9 +3019,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 149.9,
-   "low": 148.17,
-   "high": 151.68
+   "value": 149.97,
+   "low": 148.19,
+   "high": 151.75
   },
   "arena": {
    "value": 1452,
@@ -3101,9 +3105,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 157.62,
-   "low": 155.72,
-   "high": 159.72
+   "value": 157.78,
+   "low": 155.83,
+   "high": 159.92
   },
   "arena": {
    "value": 1430,
@@ -3112,7 +3116,7 @@
    "variant": "Grok 4.6 (High)"
   },
   "coding": {
-   "value": 1463,
+   "value": 1464,
    "low": 1456,
    "high": 1471
   },
@@ -3185,19 +3189,19 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 154.69,
-   "low": 152.43,
-   "high": 157.06
+   "value": 154.76,
+   "low": 152.52,
+   "high": 157.13
   },
   "arena": {
-   "value": 1484,
-   "low": 1479,
-   "high": 1489,
+   "value": 1485,
+   "low": 1480,
+   "high": 1490,
    "variant": "Muse Spark 1.2 (xHigh)"
   },
   "coding": {
-   "value": 1506,
-   "low": 1497,
+   "value": 1505,
+   "low": 1496,
    "high": 1514
   },
   "tests": {
@@ -3250,9 +3254,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 157.38,
-   "low": 155.41,
-   "high": 159.52
+   "value": 157.45,
+   "low": 155.39,
+   "high": 159.73
   },
   "arena": {
    "value": 1487,
@@ -3263,7 +3267,7 @@
   "coding": {
    "value": 1503,
    "low": 1497,
-   "high": 1509
+   "high": 1510
   },
   "tests": {
    "science": {
@@ -3332,9 +3336,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 164.24,
-   "low": 161.86,
-   "high": 166.88
+   "value": 164.52,
+   "low": 162.05,
+   "high": 167.31
   },
   "arena": {
    "value": 1506,
@@ -3420,9 +3424,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 145.55,
-   "low": 143.91,
-   "high": 147.2
+   "value": 145.67,
+   "low": 144.05,
+   "high": 147.29
   },
   "arena": {
    "value": 1435,
@@ -3433,7 +3437,7 @@
   "coding": {
    "value": 1454,
    "low": 1447,
-   "high": 1460
+   "high": 1461
   },
   "tests": {
    "science": {
@@ -3506,19 +3510,19 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 154.87,
-   "low": 153.09,
-   "high": 156.78
+   "value": 154.92,
+   "low": 153.1,
+   "high": 156.88
   },
   "arena": {
-   "value": 1479,
+   "value": 1480,
    "low": 1475,
    "high": 1484,
    "variant": "Gemini 3.6 Flash (High)"
   },
   "coding": {
    "value": 1491,
-   "low": 1484,
+   "low": 1485,
    "high": 1498
   },
   "tests": {
@@ -3580,9 +3584,9 @@
   ],
   "priceCheck": "single",
   "epoch": {
-   "value": 158.34,
-   "low": 156.47,
-   "high": 160.39
+   "value": 158.48,
+   "low": 156.51,
+   "high": 160.67
   },
   "arena": {
    "value": 1475,
@@ -3593,7 +3597,7 @@
   "coding": {
    "value": 1505,
    "low": 1499,
-   "high": 1511
+   "high": 1512
   },
   "tests": {
    "science": {
@@ -3662,9 +3666,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 144.43,
-   "low": 142.1,
-   "high": 146.76
+   "value": 144.48,
+   "low": 142.21,
+   "high": 146.78
   },
   "arena": null,
   "coding": null,
@@ -3729,9 +3733,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 156.66,
-   "low": 154.86,
-   "high": 158.6
+   "value": 156.7,
+   "low": 154.85,
+   "high": 158.74
   },
   "arena": {
    "value": 1431,
@@ -3740,7 +3744,7 @@
    "variant": "GPT-5.6 Luna (xHigh)"
   },
   "coding": {
-   "value": 1468,
+   "value": 1467,
    "low": 1461,
    "high": 1474
   },
@@ -3811,12 +3815,12 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 162.92,
-   "low": 160.77,
-   "high": 165.42
+   "value": 163.09,
+   "low": 160.75,
+   "high": 165.78
   },
   "arena": {
-   "value": 1458,
+   "value": 1457,
    "low": 1453,
    "high": 1462,
    "variant": "GPT-5.6 Sol (xHigh)"
@@ -3893,9 +3897,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 160.56,
-   "low": 158.46,
-   "high": 162.89
+   "value": 160.61,
+   "low": 158.45,
+   "high": 163.08
   },
   "arena": {
    "value": 1449,
@@ -3975,13 +3979,13 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 154.75,
-   "low": 153.04,
-   "high": 156.67
+   "value": 154.81,
+   "low": 153.01,
+   "high": 156.75
   },
   "arena": {
    "value": 1448,
-   "low": 1443,
+   "low": 1444,
    "high": 1452,
    "variant": "Grok 4.5"
   },
@@ -4057,8 +4061,8 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 156.7,
-   "low": 154.8,
+   "value": 156.78,
+   "low": 154.81,
    "high": 158.83
   },
   "arena": {
@@ -4135,9 +4139,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 153.03,
-   "low": 151.4,
-   "high": 154.77
+   "value": 152.92,
+   "low": 151.29,
+   "high": 154.69
   },
   "arena": {
    "value": 1470,
@@ -4173,8 +4177,8 @@
   "announcement": null
  },
  {
-  "id": "north-mini-code-1.0",
-  "slug": "north-mini-code-1.0",
+  "id": "north-mini-code-1-0",
+  "slug": "north-mini-code-1-0",
   "lab": "cohere",
   "name": "North Mini Code",
   "released": "2026-06-09",
@@ -4243,13 +4247,13 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 163.6,
-   "low": 161.3,
-   "high": 166.2
+   "value": 163.77,
+   "low": 161.34,
+   "high": 166.5
   },
   "arena": {
    "value": 1492,
-   "low": 1488,
+   "low": 1487,
    "high": 1496,
    "variant": "Claude Fable 5 (High)"
   },
@@ -4329,9 +4333,9 @@
   ],
   "priceCheck": "conflict",
   "epoch": {
-   "value": 147.61,
-   "low": 145.62,
-   "high": 149.67
+   "value": 147.62,
+   "low": 145.59,
+   "high": 149.68
   },
   "arena": {
    "value": 1454,
@@ -4399,9 +4403,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 148.76,
-   "low": 146.77,
-   "high": 150.78
+   "value": 149.27,
+   "low": 147.26,
+   "high": 151.31
   },
   "arena": {
    "value": 1424,
@@ -4412,7 +4416,7 @@
   "coding": {
    "value": 1465,
    "low": 1460,
-   "high": 1471
+   "high": 1470
   },
   "tests": {
    "science": {
@@ -4469,9 +4473,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 159.61,
-   "low": 157.58,
-   "high": 161.79
+   "value": 159.69,
+   "low": 157.64,
+   "high": 161.94
   },
   "arena": {
    "value": 1462,
@@ -4553,9 +4557,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 154.39,
-   "low": 152.5,
-   "high": 156.43
+   "value": 154.42,
+   "low": 152.51,
+   "high": 156.44
   },
   "arena": null,
   "coding": null,
@@ -4655,9 +4659,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 144.2,
-   "low": 142.22,
-   "high": 146.22
+   "value": 144.49,
+   "low": 142.57,
+   "high": 146.4
   },
   "arena": null,
   "coding": null,
@@ -4726,9 +4730,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 143.96,
-   "low": 141.88,
-   "high": 145.95
+   "value": 143.98,
+   "low": 141.98,
+   "high": 145.96
   },
   "arena": null,
   "coding": null,
@@ -4799,20 +4803,20 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 160.18,
+   "value": 160.29,
    "low": 158.24,
-   "high": 162.41
+   "high": 162.65
   },
   "arena": {
    "value": 1471,
-   "low": 1468,
+   "low": 1467,
    "high": 1475,
    "variant": "GPT-5.5 (High)"
   },
   "coding": {
    "value": 1494,
    "low": 1488,
-   "high": 1499
+   "high": 1500
   },
   "tests": {
    "science": {
@@ -4885,9 +4889,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 163.01,
-   "low": 160.26,
-   "high": 166.13
+   "value": 163.14,
+   "low": 160.4,
+   "high": 166.24
   },
   "arena": null,
   "coding": null,
@@ -4946,9 +4950,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 146.62,
-   "low": 144.5,
-   "high": 148.73
+   "value": 146.67,
+   "low": 144.59,
+   "high": 148.82
   },
   "arena": null,
   "coding": null,
@@ -5022,7 +5026,7 @@
   "coding": {
    "value": 1414,
    "low": 1408,
-   "high": 1420
+   "high": 1419
   },
   "tests": {},
   "announcement": null
@@ -5066,9 +5070,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 143.83,
-   "low": 142.06,
-   "high": 145.6
+   "value": 143.84,
+   "low": 142,
+   "high": 145.63
   },
   "arena": null,
   "coding": null,
@@ -5133,9 +5137,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 156.93,
-   "low": 155.14,
-   "high": 158.85
+   "value": 156.99,
+   "low": 155.15,
+   "high": 159.01
   },
   "arena": {
    "value": 1490,
@@ -5221,14 +5225,14 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 154.54,
-   "low": 152.02,
-   "high": 157.3
+   "value": 154.58,
+   "low": 152.05,
+   "high": 157.26
   },
   "arena": {
    "value": 1479,
    "low": 1475,
-   "high": 1483,
+   "high": 1484,
    "variant": "Muse Spark 1.1"
   },
   "coding": {
@@ -5283,9 +5287,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 150.39,
-   "low": 148.54,
-   "high": 152.28
+   "value": 150.43,
+   "low": 148.58,
+   "high": 152.31
   },
   "arena": {
    "value": 1463,
@@ -5369,9 +5373,9 @@
   "priceReadings": [],
   "priceCheck": "none",
   "epoch": {
-   "value": 145.87,
-   "low": 143.93,
-   "high": 147.74
+   "value": 145.9,
+   "low": 144.1,
+   "high": 147.73
   },
   "arena": null,
   "coding": null,
@@ -5442,9 +5446,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 148.53,
-   "low": 146.62,
-   "high": 150.43
+   "value": 148.58,
+   "low": 146.56,
+   "high": 150.52
   },
   "arena": {
    "value": 1436,
@@ -5524,7 +5528,7 @@
   "priceCheck": "confirmed",
   "epoch": {
    "value": 149.23,
-   "low": 147.59,
+   "low": 147.55,
    "high": 150.92
   },
   "arena": {
@@ -5694,8 +5698,8 @@
   "priceCheck": "confirmed",
   "epoch": {
    "value": 151.71,
-   "low": 150.04,
-   "high": 153.47
+   "low": 149.97,
+   "high": 153.5
   },
   "arena": null,
   "coding": null,
@@ -5766,9 +5770,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 157.73,
-   "low": 155.9,
-   "high": 159.75
+   "value": 157.78,
+   "low": 155.86,
+   "high": 159.89
   },
   "arena": {
    "value": 1469,
@@ -5851,9 +5855,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 160.94,
-   "low": 158.35,
-   "high": 163.95
+   "value": 161.02,
+   "low": 158.3,
+   "high": 164.03
   },
   "arena": null,
   "coding": null,
@@ -6040,9 +6044,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 151.87,
-   "low": 150.27,
-   "high": 153.56
+   "value": 151.94,
+   "low": 150.36,
+   "high": 153.64
   },
   "arena": {
    "value": 1458,
@@ -6112,9 +6116,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 146.31,
-   "low": 144.63,
-   "high": 147.99
+   "value": 146.28,
+   "low": 144.67,
+   "high": 147.92
   },
   "arena": {
    "value": 1446,
@@ -6182,9 +6186,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 155.99,
-   "low": 154.28,
-   "high": 157.87
+   "value": 156.05,
+   "low": 154.29,
+   "high": 158.01
   },
   "arena": {
    "value": 1502,
@@ -6194,7 +6198,7 @@
   },
   "coding": {
    "value": 1534,
-   "low": 1529,
+   "low": 1528,
    "high": 1539
   },
   "tests": {
@@ -6344,9 +6348,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 143.78,
-   "low": 141.84,
-   "high": 145.7
+   "value": 143.8,
+   "low": 141.82,
+   "high": 145.75
   },
   "arena": {
    "value": 1436,
@@ -6356,7 +6360,7 @@
   },
   "coding": {
    "value": 1454,
-   "low": 1442,
+   "low": 1443,
    "high": 1466
   },
   "tests": {
@@ -6475,9 +6479,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 154.38,
-   "low": 152.76,
-   "high": 156.13
+   "value": 154.4,
+   "low": 152.73,
+   "high": 156.19
   },
   "arena": {
    "value": 1416,
@@ -6560,9 +6564,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 157.23,
-   "low": 154.98,
-   "high": 159.76
+   "value": 157.24,
+   "low": 154.93,
+   "high": 159.75
   },
   "arena": null,
   "coding": null,
@@ -6735,9 +6739,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 141.88,
-   "low": 140.12,
-   "high": 143.59
+   "value": 141.9,
+   "low": 140.1,
+   "high": 143.7
   },
   "arena": {
    "value": 1397,
@@ -7028,9 +7032,9 @@
   ],
   "priceCheck": "confirmed",
   "epoch": {
-   "value": 133.08,
-   "low": 129.25,
-   "high": 136.63
+   "value": 133.07,
+   "low": 129.42,
+   "high": 136.52
   },
   "arena": null,
   "coding": null,
