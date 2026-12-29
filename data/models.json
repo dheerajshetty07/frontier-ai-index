@@ -49,7 +49,20 @@
    "low": 1465,
    "high": 1521
   },
-  "tests": {},
+  "tests": {
+   "science": {
+    "value": 92.1,
+    "low": 88.8,
+    "high": 95.4,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FR3rEcLn2pbYJRDnRMwurGN.eval"
+   },
+   "facts": {
+    "value": 34.8,
+    "low": 31.8,
+    "high": 37.8,
+    "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXppLwXeBYxFqEdAcPUcLFh.eval"
+   }
+  },
   "announcement": null
  },
  {
@@ -4177,8 +4190,8 @@
   "announcement": null
  },
  {
-  "id": "north-mini-code-1-0",
-  "slug": "north-mini-code-1-0",
+  "id": "north-mini-code-1.0",
+  "slug": "north-mini-code-1.0",
   "lab": "cohere",
   "name": "North Mini Code",
   "released": "2026-06-09",

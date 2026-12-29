@@ -1,6 +1,15 @@
 [
  {
   "test": "science",
+  "name": "Kimi K3.2 Flash",
+  "setting": "kimi-k3.2-flash_max",
+  "value": 92.1,
+  "low": 88.8,
+  "high": 95.4,
+  "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FR3rEcLn2pbYJRDnRMwurGN.eval"
+ },
+ {
+  "test": "science",
   "name": "Gemini Helium",
   "setting": "gemini-helium_xhigh",
   "value": 93.6,
@@ -3283,6 +3292,15 @@
   "low": 83.1,
   "high": 90.9,
   "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FE28uZiJvrPgKtawbJpoZQ8.eval"
+ },
+ {
+  "test": "facts",
+  "name": "Kimi K3.2 Flash",
+  "setting": "kimi-k3.2-flash_max",
+  "value": 34.8,
+  "low": 31.8,
+  "high": 37.8,
+  "url": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXppLwXeBYxFqEdAcPUcLFh.eval"
  },
  {
   "test": "facts",
