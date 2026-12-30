@@ -5749,23 +5749,5 @@
   "title": "Inside JetBrains—the company reshaping how the world writes code",
   "summary": "JetBrains is integrating GPT-5 across its coding tools, helping millions of developers design, reason, and build software faster.",
   "url": "https://openai.com/index/jetbrains-2025"
- },
- {
-  "id": "https://openai.com/index/chatgpt-shopping-research|Introducing shopping research in ChatGPT",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-24",
-  "title": "Introducing shopping research in ChatGPT",
-  "summary": "Shopping research in ChatGPT helps you explore, compare, and discover products with personalized buyer’s guides that simplify decision-making",
-  "url": "https://openai.com/index/chatgpt-shopping-research"
- },
- {
-  "id": "https://openai.com/index/gpt-5-mathematical-discovery|GPT-5 and the future of mathematical discovery",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-24",
-  "title": "GPT-5 and the future of mathematical discovery",
-  "summary": "UCLA Professor Ernest Ryu and GPT-5 solved a key question in optimization theory, showcasing AI’s role in accelerating mathematical discovery.",
-  "url": "https://openai.com/index/gpt-5-mathematical-discovery"
  }
 ]
