@@ -295,6 +295,11 @@
   "output": 2
  },
  {
+  "model": "qwen-image-3.5",
+  "input": 0.008,
+  "output": 0.012
+ },
+ {
   "model": "qwen-image-3.0-pro",
   "input": 0.003,
   "output": 0.04
