@@ -1,5 +1,10 @@
 [
  {
+  "model": "grok-5-beta",
+  "input": 1,
+  "output": 3
+ },
+ {
   "model": "grok-4.7",
   "input": 2,
   "output": 6
