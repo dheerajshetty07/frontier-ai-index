@@ -13696,23 +13696,5 @@
   "title": "Mixpanel security incident: what OpenAI users need to know",
   "summary": "OpenAI shares details about a Mixpanel security incident involving limited API analytics data. No API content, credentials, or payment details were exposed. Learn what happened and how we’re protecting users.",
   "url": "https://openai.com/index/mixpanel-incident"
- },
- {
-  "id": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide|Expanding data residency access to business customers worldwide",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-25",
-  "title": "Expanding data residency access to business customers worldwide",
-  "summary": "OpenAI expands data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform, enabling eligible customers to store data at rest in-region.",
-  "url": "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide"
- },
- {
-  "id": "https://openai.com/index/jetbrains-2025|Inside JetBrains—the company reshaping how the world writes code",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-25",
-  "title": "Inside JetBrains—the company reshaping how the world writes code",
-  "summary": "JetBrains is integrating GPT-5 across its coding tools, helping millions of developers design, reason, and build software faster.",
-  "url": "https://openai.com/index/jetbrains-2025"
  }
 ]
