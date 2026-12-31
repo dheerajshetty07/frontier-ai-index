@@ -66,8 +66,8 @@
  {
   "lab": "deepseek",
   "key": "deepseekv41flash1214",
-  "input": 0.3,
-  "output": 1.2,
+  "input": 0.15,
+  "output": 0.6,
   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
   "weights": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
  },
@@ -98,8 +98,8 @@
  {
   "lab": "qwen",
   "key": "qwen435ba3b",
-  "input": 0.06,
-  "output": 0.36,
+  "input": 0.02,
+  "output": 0.15,
   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
   "weights": "Qwen/Qwen4-35B-A3B"
  },
@@ -954,8 +954,8 @@
  {
   "lab": "google",
   "key": "gemma431bit",
-  "input": 0.076,
-  "output": 0.127,
+  "input": 0.059,
+  "output": 0.098,
   "url": "https://openrouter.ai/google/gemma-4-31b-it",
   "weights": "google/gemma-4-31B-it"
  },
@@ -1485,14 +1485,6 @@
   "input": 15,
   "output": 75,
   "url": "https://openrouter.ai/anthropic/claude-opus-4.1",
-  "weights": null
- },
- {
-  "lab": "mistral",
-  "key": "codestral2508",
-  "input": 0.3,
-  "output": 0.9,
-  "url": "https://openrouter.ai/mistralai/codestral-2508",
   "weights": null
  },
  {

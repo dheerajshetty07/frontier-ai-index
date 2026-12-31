@@ -1,173 +1,5 @@
 [
  {
-  "id": "gpt-5.4-mini",
-  "name": "GPT-5.4 mini",
-  "lab": "openai",
-  "released": "2026-03-17",
-  "openWeights": false,
-  "context": 400000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image"
-  ],
-  "reasoning": true,
-  "input": 0.75,
-  "output": 4.5
- },
- {
-  "id": "gpt-6.2-sol",
-  "name": "GPT-6.2 Sol",
-  "lab": "openai",
-  "released": "2026-11-17",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 2,
-  "output": 10
- },
- {
-  "id": "gpt-5.6-sol",
-  "name": "GPT-5.6 Sol",
-  "lab": "openai",
-  "released": "2026-07-09",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 5,
-  "output": 30
- },
- {
-  "id": "gpt-5.4",
-  "name": "GPT-5.4",
-  "lab": "openai",
-  "released": "2026-03-05",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 2.5,
-  "output": 15
- },
- {
-  "id": "gpt-6-astra",
-  "name": "GPT-6 Astra",
-  "lab": "openai",
-  "released": "2026-09-04",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 10,
-  "output": 50
- },
- {
-  "id": "gpt-5.2",
-  "name": "GPT-5.2",
-  "lab": "openai",
-  "released": "2025-12-11",
-  "openWeights": false,
-  "context": 400000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image"
-  ],
-  "reasoning": true,
-  "input": 1.75,
-  "output": 14
- },
- {
-  "id": "gpt-6.1-terra",
-  "name": "GPT-6.1 Terra",
-  "lab": "openai",
-  "released": "2026-10-26",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 1,
-  "output": 5
- },
- {
-  "id": "gpt-6.1-sol",
-  "name": "GPT-6.1 Sol",
-  "lab": "openai",
-  "released": "2026-09-29",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 2,
-  "output": 10
- },
- {
-  "id": "gpt-5.5-pro",
-  "name": "GPT-5.5 Pro",
-  "lab": "openai",
-  "released": "2026-04-23",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 30,
-  "output": 180
- },
- {
-  "id": "gpt-5.5",
-  "name": "GPT-5.5",
-  "lab": "openai",
-  "released": "2026-04-23",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 5,
-  "output": 30
- },
- {
   "id": "gpt-5.6-terra",
   "name": "GPT-5.6 Terra",
   "lab": "openai",
@@ -183,90 +15,6 @@
   "reasoning": true,
   "input": 2,
   "output": 12
- },
- {
-  "id": "gpt-6-sol",
-  "name": "GPT-6 Sol",
-  "lab": "openai",
-  "released": "2026-09-22",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 2,
-  "output": 10
- },
- {
-  "id": "gpt-6.2-astra",
-  "name": "GPT-6.2 Astra",
-  "lab": "openai",
-  "released": "2026-11-17",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 8,
-  "output": 40
- },
- {
-  "id": "gpt-5.2-pro",
-  "name": "GPT-5.2 Pro",
-  "lab": "openai",
-  "released": "2025-12-11",
-  "openWeights": false,
-  "context": 400000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image"
-  ],
-  "reasoning": true,
-  "input": 21,
-  "output": 168
- },
- {
-  "id": "gpt-6-luna",
-  "name": "GPT-6 Luna",
-  "lab": "openai",
-  "released": "2026-09-22",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.1,
-  "output": 0.5
- },
- {
-  "id": "gpt-5.6-luna",
-  "name": "GPT-5.6 Luna",
-  "lab": "openai",
-  "released": "2026-07-09",
-  "openWeights": false,
-  "context": 1050000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.2,
-  "output": 1.2
  },
  {
   "id": "gpt-5.4-pro",
@@ -303,12 +51,28 @@
   "output": 40
  },
  {
-  "id": "claude-sonnet-4-6",
-  "name": "Claude Sonnet 4.6",
-  "lab": "anthropic",
-  "released": "2026-02-17",
+  "id": "gpt-5.2-pro",
+  "name": "GPT-5.2 Pro",
+  "lab": "openai",
+  "released": "2025-12-11",
   "openWeights": false,
-  "context": 1000000,
+  "context": 400000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image"
+  ],
+  "reasoning": true,
+  "input": 21,
+  "output": 168
+ },
+ {
+  "id": "gpt-6.1-sol",
+  "name": "GPT-6.1 Sol",
+  "lab": "openai",
+  "released": "2026-09-29",
+  "openWeights": false,
+  "context": 1050000,
   "maxOutput": 128000,
   "inputs": [
    "text",
@@ -316,16 +80,16 @@
    "pdf"
   ],
   "reasoning": true,
-  "input": 3,
-  "output": 15
+  "input": 2,
+  "output": 10
  },
  {
-  "id": "claude-haiku-5-5",
-  "name": "Claude Haiku 5.5",
-  "lab": "anthropic",
-  "released": "2026-10-07",
+  "id": "gpt-6-luna",
+  "name": "GPT-6 Luna",
+  "lab": "openai",
+  "released": "2026-09-22",
   "openWeights": false,
-  "context": 1000000,
+  "context": 1050000,
   "maxOutput": 128000,
   "inputs": [
    "text",
@@ -337,12 +101,80 @@
   "output": 0.5
  },
  {
-  "id": "claude-opus-4-7",
-  "name": "Claude Opus 4.7",
-  "lab": "anthropic",
-  "released": "2026-04-14",
+  "id": "gpt-6-astra",
+  "name": "GPT-6 Astra",
+  "lab": "openai",
+  "released": "2026-09-04",
   "openWeights": false,
-  "context": 1000000,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 10,
+  "output": 50
+ },
+ {
+  "id": "gpt-6.2-astra",
+  "name": "GPT-6.2 Astra",
+  "lab": "openai",
+  "released": "2026-11-17",
+  "openWeights": false,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 8,
+  "output": 40
+ },
+ {
+  "id": "gpt-5.4",
+  "name": "GPT-5.4",
+  "lab": "openai",
+  "released": "2026-03-05",
+  "openWeights": false,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 2.5,
+  "output": 15
+ },
+ {
+  "id": "gpt-5.6-luna",
+  "name": "GPT-5.6 Luna",
+  "lab": "openai",
+  "released": "2026-07-09",
+  "openWeights": false,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.2,
+  "output": 1.2
+ },
+ {
+  "id": "gpt-5.5",
+  "name": "GPT-5.5",
+  "lab": "openai",
+  "released": "2026-04-23",
+  "openWeights": false,
+  "context": 1050000,
   "maxOutput": 128000,
   "inputs": [
    "text",
@@ -351,15 +183,32 @@
   ],
   "reasoning": true,
   "input": 5,
-  "output": 25
+  "output": 30
  },
  {
-  "id": "claude-sonnet-5",
-  "name": "Claude Sonnet 5",
-  "lab": "anthropic",
-  "released": "2026-06-29",
+  "id": "gpt-5.5-pro",
+  "name": "GPT-5.5 Pro",
+  "lab": "openai",
+  "released": "2026-04-23",
   "openWeights": false,
-  "context": 1000000,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 30,
+  "output": 180
+ },
+ {
+  "id": "gpt-6-sol",
+  "name": "GPT-6 Sol",
+  "lab": "openai",
+  "released": "2026-09-22",
+  "openWeights": false,
+  "context": 1050000,
   "maxOutput": 128000,
   "inputs": [
    "text",
@@ -369,6 +218,89 @@
   "reasoning": true,
   "input": 2,
   "output": 10
+ },
+ {
+  "id": "gpt-6.2-sol",
+  "name": "GPT-6.2 Sol",
+  "lab": "openai",
+  "released": "2026-11-17",
+  "openWeights": false,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 2,
+  "output": 10
+ },
+ {
+  "id": "gpt-5.6-sol",
+  "name": "GPT-5.6 Sol",
+  "lab": "openai",
+  "released": "2026-07-09",
+  "openWeights": false,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 5,
+  "output": 30
+ },
+ {
+  "id": "gpt-6.1-terra",
+  "name": "GPT-6.1 Terra",
+  "lab": "openai",
+  "released": "2026-10-26",
+  "openWeights": false,
+  "context": 1050000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 1,
+  "output": 5
+ },
+ {
+  "id": "gpt-5.2",
+  "name": "GPT-5.2",
+  "lab": "openai",
+  "released": "2025-12-11",
+  "openWeights": false,
+  "context": 400000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image"
+  ],
+  "reasoning": true,
+  "input": 1.75,
+  "output": 14
+ },
+ {
+  "id": "gpt-5.4-mini",
+  "name": "GPT-5.4 mini",
+  "lab": "openai",
+  "released": "2026-03-17",
+  "openWeights": false,
+  "context": 400000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image"
+  ],
+  "reasoning": true,
+  "input": 0.75,
+  "output": 4.5
  },
  {
   "id": "claude-opus-4-8",
@@ -405,6 +337,23 @@
   "output": 10
  },
  {
+  "id": "claude-haiku-5-5",
+  "name": "Claude Haiku 5.5",
+  "lab": "anthropic",
+  "released": "2026-10-07",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.1,
+  "output": 0.5
+ },
+ {
   "id": "claude-haiku-4-5",
   "name": "Claude Haiku 4.5",
   "lab": "anthropic",
@@ -420,57 +369,6 @@
   "reasoning": true,
   "input": 1,
   "output": 5
- },
- {
-  "id": "claude-fable-5-2",
-  "name": "Claude Fable 5.2",
-  "lab": "anthropic",
-  "released": "2026-11-09",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 8,
-  "output": 40
- },
- {
-  "id": "claude-opus-5",
-  "name": "Claude Opus 5",
-  "lab": "anthropic",
-  "released": "2026-07-24",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 5,
-  "output": 25
- },
- {
-  "id": "claude-sonnet-5-5",
-  "name": "Claude Sonnet 5.5",
-  "lab": "anthropic",
-  "released": "2026-09-28",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 2,
-  "output": 10
  },
  {
   "id": "claude-fable-5",
@@ -490,6 +388,40 @@
   "output": 50
  },
  {
+  "id": "claude-sonnet-4-6",
+  "name": "Claude Sonnet 4.6",
+  "lab": "anthropic",
+  "released": "2026-02-17",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 3,
+  "output": 15
+ },
+ {
+  "id": "claude-opus-5",
+  "name": "Claude Opus 5",
+  "lab": "anthropic",
+  "released": "2026-07-24",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 5,
+  "output": 25
+ },
+ {
   "id": "claude-fable-5-1",
   "name": "Claude Fable 5.1",
   "lab": "anthropic",
@@ -507,10 +439,95 @@
   "output": 50
  },
  {
+  "id": "claude-sonnet-5-5",
+  "name": "Claude Sonnet 5.5",
+  "lab": "anthropic",
+  "released": "2026-09-28",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 2,
+  "output": 10
+ },
+ {
+  "id": "claude-opus-5-5",
+  "name": "Claude Opus 5.5",
+  "lab": "anthropic",
+  "released": "2026-09-22",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 4,
+  "output": 20
+ },
+ {
   "id": "claude-opus-4-6",
   "name": "Claude Opus 4.6",
   "lab": "anthropic",
   "released": "2026-02-04",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 5,
+  "output": 25
+ },
+ {
+  "id": "claude-fable-5-2",
+  "name": "Claude Fable 5.2",
+  "lab": "anthropic",
+  "released": "2026-11-09",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 8,
+  "output": 40
+ },
+ {
+  "id": "claude-sonnet-5",
+  "name": "Claude Sonnet 5",
+  "lab": "anthropic",
+  "released": "2026-06-29",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 128000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 2,
+  "output": 10
+ },
+ {
+  "id": "claude-opus-4-7",
+  "name": "Claude Opus 4.7",
+  "lab": "anthropic",
+  "released": "2026-04-14",
   "openWeights": false,
   "context": 1000000,
   "maxOutput": 128000,
@@ -541,27 +558,10 @@
   "output": 20
  },
  {
-  "id": "claude-opus-5-5",
-  "name": "Claude Opus 5.5",
-  "lab": "anthropic",
-  "released": "2026-09-22",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 128000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 4,
-  "output": 20
- },
- {
-  "id": "gemini-4-carbon",
-  "name": "Gemini 4 Carbon",
+  "id": "gemini-3.8-flash",
+  "name": "Gemini 3.8 Flash",
   "lab": "google",
-  "released": "2026-11-10",
+  "released": "2026-09-02",
   "openWeights": false,
   "context": 1048576,
   "maxOutput": 65536,
@@ -573,8 +573,8 @@
    "pdf"
   ],
   "reasoning": true,
-  "input": 4,
-  "output": 20
+  "input": 1.5,
+  "output": 7.5
  },
  {
   "id": "gemini-3.1-flash-lite",
@@ -596,10 +596,10 @@
   "output": 1.5
  },
  {
-  "id": "gemini-3.8-flash",
-  "name": "Gemini 3.8 Flash",
+  "id": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
   "lab": "google",
-  "released": "2026-09-02",
+  "released": "2026-11-12",
   "openWeights": false,
   "context": 1048576,
   "maxOutput": 65536,
@@ -615,10 +615,10 @@
   "output": 7.5
  },
  {
-  "id": "gemini-3-flash-preview",
-  "name": "Gemini 3 Flash Preview",
+  "id": "gemini-helium",
+  "name": "Gemini Helium",
   "lab": "google",
-  "released": "2025-12-17",
+  "released": "2026-12-18",
   "openWeights": false,
   "context": 1048576,
   "maxOutput": 65536,
@@ -630,28 +630,12 @@
    "pdf"
   ],
   "reasoning": true,
-  "input": 0.5,
-  "output": 3
+  "input": 1.5,
+  "output": 7.5
  },
  {
-  "id": "gemma-4-26b-a4b-it",
-  "name": "Gemma 4 26B A4B IT",
-  "lab": "google",
-  "released": "2026-04-02",
-  "openWeights": true,
-  "context": 262144,
-  "maxOutput": 32768,
-  "inputs": [
-   "text",
-   "image"
-  ],
-  "reasoning": true,
-  "input": null,
-  "output": null
- },
- {
-  "id": "gemini-3.5-flash-lite",
-  "name": "Gemini 3.5 Flash Lite",
+  "id": "gemini-3.6-flash",
+  "name": "Gemini 3.6 Flash",
   "lab": "google",
   "released": "2026-07-21",
   "openWeights": false,
@@ -665,8 +649,24 @@
    "pdf"
   ],
   "reasoning": true,
-  "input": 0.3,
-  "output": 2.5
+  "input": 1.5,
+  "output": 7.5
+ },
+ {
+  "id": "gemma-4-31b-it",
+  "name": "Gemma 4 31B IT",
+  "lab": "google",
+  "released": "2026-04-02",
+  "openWeights": true,
+  "context": 262144,
+  "maxOutput": 32768,
+  "inputs": [
+   "text",
+   "image"
+  ],
+  "reasoning": true,
+  "input": null,
+  "output": null
  },
  {
   "id": "gemini-3.1-pro-preview",
@@ -686,6 +686,41 @@
   "reasoning": true,
   "input": 2,
   "output": 12
+ },
+ {
+  "id": "gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B IT",
+  "lab": "google",
+  "released": "2026-04-02",
+  "openWeights": true,
+  "context": 262144,
+  "maxOutput": 32768,
+  "inputs": [
+   "text",
+   "image"
+  ],
+  "reasoning": true,
+  "input": null,
+  "output": null
+ },
+ {
+  "id": "gemini-3-flash-preview",
+  "name": "Gemini 3 Flash Preview",
+  "lab": "google",
+  "released": "2025-12-17",
+  "openWeights": false,
+  "context": 1048576,
+  "maxOutput": 65536,
+  "inputs": [
+   "text",
+   "image",
+   "video",
+   "audio",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.5,
+  "output": 3
  },
  {
   "id": "gemini-2.5-flash-lite",
@@ -726,43 +761,8 @@
   "output": 15
  },
  {
-  "id": "gemma-4-31b-it",
-  "name": "Gemma 4 31B IT",
-  "lab": "google",
-  "released": "2026-04-02",
-  "openWeights": true,
-  "context": 262144,
-  "maxOutput": 32768,
-  "inputs": [
-   "text",
-   "image"
-  ],
-  "reasoning": true,
-  "input": null,
-  "output": null
- },
- {
-  "id": "gemini-4-hydrogen",
-  "name": "Gemini 4 Hydrogen",
-  "lab": "google",
-  "released": "2026-11-12",
-  "openWeights": false,
-  "context": 1048576,
-  "maxOutput": 65536,
-  "inputs": [
-   "text",
-   "image",
-   "video",
-   "audio",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 1.5,
-  "output": 7.5
- },
- {
-  "id": "gemini-3.6-flash",
-  "name": "Gemini 3.6 Flash",
+  "id": "gemini-3.5-flash-lite",
+  "name": "Gemini 3.5 Flash Lite",
   "lab": "google",
   "released": "2026-07-21",
   "openWeights": false,
@@ -776,14 +776,14 @@
    "pdf"
   ],
   "reasoning": true,
-  "input": 1.5,
-  "output": 7.5
+  "input": 0.3,
+  "output": 2.5
  },
  {
-  "id": "gemini-helium",
-  "name": "Gemini Helium",
+  "id": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
   "lab": "google",
-  "released": "2026-12-18",
+  "released": "2026-11-10",
   "openWeights": false,
   "context": 1048576,
   "maxOutput": 65536,
@@ -795,14 +795,48 @@
    "pdf"
   ],
   "reasoning": true,
-  "input": 1.5,
-  "output": 7.5
+  "input": 4,
+  "output": 20
+ },
+ {
+  "id": "grok-4.6",
+  "name": "Grok 4.6",
+  "lab": "xai",
+  "released": "2026-08-12",
+  "openWeights": false,
+  "context": 500000,
+  "maxOutput": 500000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 2,
+  "output": 6
  },
  {
   "id": "grok-4.7",
   "name": "Grok 4.7",
   "lab": "xai",
   "released": "2026-09-21",
+  "openWeights": false,
+  "context": 500000,
+  "maxOutput": 500000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 2,
+  "output": 6
+ },
+ {
+  "id": "grok-4.5",
+  "name": "Grok 4.5",
+  "lab": "xai",
+  "released": "2026-07-08",
   "openWeights": false,
   "context": 500000,
   "maxOutput": 500000,
@@ -850,47 +884,13 @@
   "output": 2.5
  },
  {
-  "id": "grok-4.6",
-  "name": "Grok 4.6",
-  "lab": "xai",
-  "released": "2026-08-12",
-  "openWeights": false,
-  "context": 500000,
-  "maxOutput": 500000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 2,
-  "output": 6
- },
- {
-  "id": "grok-4.5",
-  "name": "Grok 4.5",
-  "lab": "xai",
-  "released": "2026-07-08",
-  "openWeights": false,
-  "context": 500000,
-  "maxOutput": 500000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 2,
-  "output": 6
- },
- {
-  "id": "muse-spark-1.3",
-  "name": "Muse Spark 1.3",
+  "id": "muse-ember-1.0",
+  "name": "Muse Ember",
   "lab": "meta",
-  "released": "2026-09-02",
+  "released": "2026-11-09",
   "openWeights": false,
   "context": 1048576,
-  "maxOutput": 131072,
+  "maxOutput": 524288,
   "inputs": [
    "text",
    "image",
@@ -899,8 +899,8 @@
    "audio"
   ],
   "reasoning": true,
-  "input": 1.25,
-  "output": 4.25
+  "input": 0.1,
+  "output": 0.5
  },
  {
   "id": "muse-spark-1.2",
@@ -922,25 +922,6 @@
   "output": 4.25
  },
  {
-  "id": "muse-ember-1.0",
-  "name": "Muse Ember",
-  "lab": "meta",
-  "released": "2026-11-09",
-  "openWeights": false,
-  "context": 1048576,
-  "maxOutput": 524288,
-  "inputs": [
-   "text",
-   "image",
-   "video",
-   "pdf",
-   "audio"
-  ],
-  "reasoning": true,
-  "input": 0.1,
-  "output": 0.5
- },
- {
   "id": "muse-ember-1.1",
   "name": "Muse Ember 1.1",
   "lab": "meta",
@@ -960,18 +941,18 @@
   "output": 0.35
  },
  {
-  "id": "muse-spark-1.1",
-  "name": "Muse Spark 1.1",
+  "id": "muse-spark-1.3",
+  "name": "Muse Spark 1.3",
   "lab": "meta",
-  "released": "2026-04-08",
+  "released": "2026-09-02",
   "openWeights": false,
   "context": 1048576,
   "maxOutput": 131072,
   "inputs": [
    "text",
    "image",
-   "pdf",
    "video",
+   "pdf",
    "audio"
   ],
   "reasoning": true,
@@ -998,6 +979,42 @@
   "output": 20
  },
  {
+  "id": "muse-spark-1.1",
+  "name": "Muse Spark 1.1",
+  "lab": "meta",
+  "released": "2026-04-08",
+  "openWeights": false,
+  "context": 1048576,
+  "maxOutput": 131072,
+  "inputs": [
+   "text",
+   "image",
+   "pdf",
+   "video",
+   "audio"
+  ],
+  "reasoning": true,
+  "input": 1.25,
+  "output": 4.25
+ },
+ {
+  "id": "mistral-large-4",
+  "name": "Mistral Large 4",
+  "lab": "mistral",
+  "released": "2026-10-05",
+  "openWeights": true,
+  "context": 1048576,
+  "maxOutput": 262144,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.7,
+  "output": 2.1
+ },
+ {
   "id": "ministral-3b-2512",
   "name": "Ministral 3 3B",
   "lab": "mistral",
@@ -1013,6 +1030,57 @@
   "reasoning": false,
   "input": 0.1,
   "output": 0.1
+ },
+ {
+  "id": "mistral-5-nano",
+  "name": "Mistral 5 Nano",
+  "lab": "mistral",
+  "released": "2026-12-17",
+  "openWeights": true,
+  "context": 1048576,
+  "maxOutput": 256000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.105,
+  "output": 0.3
+ },
+ {
+  "id": "mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "lab": "mistral",
+  "released": "2026-12-17",
+  "openWeights": true,
+  "context": 1048576,
+  "maxOutput": 256000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.21,
+  "output": 0.6
+ },
+ {
+  "id": "mistral-small-2603",
+  "name": "Mistral Small 4",
+  "lab": "mistral",
+  "released": "2026-03-16",
+  "openWeights": true,
+  "context": 262144,
+  "maxOutput": 256000,
+  "inputs": [
+   "text",
+   "image",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.15,
+  "output": 0.6
  },
  {
   "id": "ministral-8b-2512",
@@ -1047,74 +1115,6 @@
   "reasoning": false,
   "input": 0.2,
   "output": 0.2
- },
- {
-  "id": "mistral-small-2603",
-  "name": "Mistral Small 4",
-  "lab": "mistral",
-  "released": "2026-03-16",
-  "openWeights": true,
-  "context": 262144,
-  "maxOutput": 256000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.15,
-  "output": 0.6
- },
- {
-  "id": "mistral-5-flash",
-  "name": "Mistral 5 Flash",
-  "lab": "mistral",
-  "released": "2026-12-17",
-  "openWeights": true,
-  "context": 1048576,
-  "maxOutput": 256000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.21,
-  "output": 0.6
- },
- {
-  "id": "mistral-large-4",
-  "name": "Mistral Large 4",
-  "lab": "mistral",
-  "released": "2026-10-05",
-  "openWeights": true,
-  "context": 1048576,
-  "maxOutput": 262144,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.7,
-  "output": 2.1
- },
- {
-  "id": "mistral-5-nano",
-  "name": "Mistral 5 Nano",
-  "lab": "mistral",
-  "released": "2026-12-17",
-  "openWeights": true,
-  "context": 1048576,
-  "maxOutput": 256000,
-  "inputs": [
-   "text",
-   "image",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.105,
-  "output": 0.3
  },
  {
   "id": "command-a-plus-05-2026",
@@ -1194,13 +1194,13 @@
   "output": 0.6
  },
  {
-  "id": "qwen3.8-max",
-  "name": "Qwen3.8 Max",
+  "id": "qwen4-max",
+  "name": "Qwen4 Max",
   "lab": "qwen",
-  "released": "2026-08-03",
+  "released": "2026-11-16",
   "openWeights": false,
   "context": 1000000,
-  "maxOutput": 131072,
+  "maxOutput": 262144,
   "inputs": [
    "text",
    "image",
@@ -1208,25 +1208,8 @@
    "pdf"
   ],
   "reasoning": true,
-  "input": 2,
-  "output": 6
- },
- {
-  "id": "qwen3.7-flash",
-  "name": "Qwen3.7 Flash",
-  "lab": "qwen",
-  "released": "2026-07-15",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 131072,
-  "inputs": [
-   "text",
-   "image",
-   "video"
-  ],
-  "reasoning": true,
-  "input": 0.03,
-  "output": 0.13
+  "input": 1.413,
+  "output": 4.24
  },
  {
   "id": "qwen4-35b-a3b",
@@ -1246,25 +1229,10 @@
   "output": 0.36
  },
  {
-  "id": "qwen3.7-max",
-  "name": "Qwen3.7 Max",
+  "id": "qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B-A3B",
   "lab": "qwen",
-  "released": "2026-05-21",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 2.5,
-  "output": 7.5
- },
- {
-  "id": "qwen3.6-27b",
-  "name": "Qwen3.6 27B",
-  "lab": "qwen",
-  "released": "2026-04-22",
+  "released": "2026-04-17",
   "openWeights": true,
   "context": 262144,
   "maxOutput": 65536,
@@ -1274,25 +1242,8 @@
    "video"
   ],
   "reasoning": true,
-  "input": 0.6,
-  "output": 3.6
- },
- {
-  "id": "qwen3.6-flash",
-  "name": "Qwen3.6 Flash",
-  "lab": "qwen",
-  "released": "2026-04-27",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 65536,
-  "inputs": [
-   "text",
-   "image",
-   "video"
-  ],
-  "reasoning": true,
-  "input": 0.25,
-  "output": 1.5
+  "input": 0.375,
+  "output": 2.25
  },
  {
   "id": "qwen3.6-plus",
@@ -1312,6 +1263,23 @@
   "output": 3
  },
  {
+  "id": "qwen3.7-flash",
+  "name": "Qwen3.7 Flash",
+  "lab": "qwen",
+  "released": "2026-07-15",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 131072,
+  "inputs": [
+   "text",
+   "image",
+   "video"
+  ],
+  "reasoning": true,
+  "input": 0.03,
+  "output": 0.13
+ },
+ {
   "id": "qwen3.7-plus",
   "name": "Qwen3.7 Plus",
   "lab": "qwen",
@@ -1329,10 +1297,60 @@
   "output": 1.101
  },
  {
-  "id": "qwen3.6-35b-a3b",
-  "name": "Qwen3.6 35B-A3B",
+  "id": "qwen3.8-max",
+  "name": "Qwen3.8 Max",
   "lab": "qwen",
-  "released": "2026-04-17",
+  "released": "2026-08-03",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 131072,
+  "inputs": [
+   "text",
+   "image",
+   "video",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 2,
+  "output": 6
+ },
+ {
+  "id": "qwen3.7-max",
+  "name": "Qwen3.7 Max",
+  "lab": "qwen",
+  "released": "2026-05-21",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 131072,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 2.5,
+  "output": 7.5
+ },
+ {
+  "id": "qwen3.6-flash",
+  "name": "Qwen3.6 Flash",
+  "lab": "qwen",
+  "released": "2026-04-27",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 65536,
+  "inputs": [
+   "text",
+   "image",
+   "video"
+  ],
+  "reasoning": true,
+  "input": 0.25,
+  "output": 1.5
+ },
+ {
+  "id": "qwen3.6-27b",
+  "name": "Qwen3.6 27B",
+  "lab": "qwen",
+  "released": "2026-04-22",
   "openWeights": true,
   "context": 262144,
   "maxOutput": 65536,
@@ -1342,8 +1360,8 @@
    "video"
   ],
   "reasoning": true,
-  "input": 0.375,
-  "output": 2.25
+  "input": 0.6,
+  "output": 3.6
  },
  {
   "id": "qwen3.8-flash",
@@ -1363,22 +1381,21 @@
   "output": 0.382
  },
  {
-  "id": "qwen4-max",
-  "name": "Qwen4 Max",
-  "lab": "qwen",
-  "released": "2026-11-16",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 262144,
+  "id": "kimi-k3",
+  "name": "Kimi K3",
+  "lab": "moonshot",
+  "released": "2026-07-16",
+  "openWeights": true,
+  "context": 1048576,
+  "maxOutput": 1048576,
   "inputs": [
    "text",
    "image",
-   "video",
-   "pdf"
+   "video"
   ],
   "reasoning": true,
-  "input": 1.413,
-  "output": 4.24
+  "input": 3,
+  "output": 15
  },
  {
   "id": "kimi-k3.2-flash",
@@ -1398,23 +1415,6 @@
   "output": 1.2
  },
  {
-  "id": "kimi-k3",
-  "name": "Kimi K3",
-  "lab": "moonshot",
-  "released": "2026-07-16",
-  "openWeights": true,
-  "context": 1048576,
-  "maxOutput": 1048576,
-  "inputs": [
-   "text",
-   "image",
-   "video"
-  ],
-  "reasoning": true,
-  "input": 3,
-  "output": 15
- },
- {
   "id": "kimi-k3.1-pro",
   "name": "Kimi K3.1 Pro",
   "lab": "moonshot",
@@ -1430,162 +1430,6 @@
   "reasoning": true,
   "input": 2,
   "output": 10
- },
- {
-  "id": "glm-5-turbo",
-  "name": "GLM-5-Turbo",
-  "lab": "zai",
-  "released": "2026-03-15",
-  "openWeights": false,
-  "context": 202752,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 1.2,
-  "output": 4
- },
- {
-  "id": "glm-5.3-flash",
-  "name": "GLM-5.3-Flash",
-  "lab": "zai",
-  "released": "2026-08-26",
-  "openWeights": true,
-  "context": 1000000,
-  "maxOutput": 131072,
-  "inputs": [
-   "text",
-   "image",
-   "video",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.15,
-  "output": 0.5
- },
- {
-  "id": "glm-5.3-flashx",
-  "name": "GLM-5.3-FlashX",
-  "lab": "zai",
-  "released": "2026-09-18",
-  "openWeights": true,
-  "context": 1000000,
-  "maxOutput": 131072,
-  "inputs": [
-   "text",
-   "image",
-   "video",
-   "pdf"
-  ],
-  "reasoning": true,
-  "input": 0.37,
-  "output": 1.25
- },
- {
-  "id": "glm-4.7-flashx",
-  "name": "GLM-4.7-FlashX",
-  "lab": "zai",
-  "released": "2026-01-19",
-  "openWeights": true,
-  "context": 202752,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 0.07,
-  "output": 0.4
- },
- {
-  "id": "glm-4.7",
-  "name": "GLM-4.7",
-  "lab": "zai",
-  "released": "2025-12-22",
-  "openWeights": true,
-  "context": 202752,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 0.6,
-  "output": 2.2
- },
- {
-  "id": "glm-5",
-  "name": "GLM-5",
-  "lab": "zai",
-  "released": "2026-02-12",
-  "openWeights": true,
-  "context": 202752,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 1,
-  "output": 3.2
- },
- {
-  "id": "glm-5.2",
-  "name": "GLM-5.2",
-  "lab": "zai",
-  "released": "2026-06-16",
-  "openWeights": true,
-  "context": 1000000,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 1.4,
-  "output": 4.4
- },
- {
-  "id": "glm-4.7-flash",
-  "name": "GLM-4.7-Flash",
-  "lab": "zai",
-  "released": "2026-01-19",
-  "openWeights": true,
-  "context": 202752,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": null,
-  "output": null
- },
- {
-  "id": "glm-4.5-air",
-  "name": "GLM-4.5-Air",
-  "lab": "zai",
-  "released": "2025-07-28",
-  "openWeights": true,
-  "context": 131072,
-  "maxOutput": 98304,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 0.2,
-  "output": 1.1
- },
- {
-  "id": "glm-5.3",
-  "name": "GLM-5.3",
-  "lab": "zai",
-  "released": "2026-08-14",
-  "openWeights": true,
-  "context": 1000000,
-  "maxOutput": 131072,
-  "inputs": [
-   "text"
-  ],
-  "reasoning": true,
-  "input": 1.4,
-  "output": 4.4
  },
  {
   "id": "glm-5.4",
@@ -1606,6 +1450,36 @@
   "output": 4.4
  },
  {
+  "id": "glm-4.5-air",
+  "name": "GLM-4.5-Air",
+  "lab": "zai",
+  "released": "2025-07-28",
+  "openWeights": true,
+  "context": 131072,
+  "maxOutput": 98304,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 0.2,
+  "output": 1.1
+ },
+ {
+  "id": "glm-4.5",
+  "name": "GLM-4.5",
+  "lab": "zai",
+  "released": "2025-07-28",
+  "openWeights": true,
+  "context": 131072,
+  "maxOutput": 98304,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 0.6,
+  "output": 2.2
+ },
+ {
   "id": "glm-5.1",
   "name": "GLM-5.1",
   "lab": "zai",
@@ -1621,10 +1495,10 @@
   "output": 4.4
  },
  {
-  "id": "glm-4.6",
-  "name": "GLM-4.6",
+  "id": "glm-4.7-flashx",
+  "name": "GLM-4.7-FlashX",
   "lab": "zai",
-  "released": "2025-09-30",
+  "released": "2026-01-19",
   "openWeights": true,
   "context": 202752,
   "maxOutput": 131072,
@@ -1632,8 +1506,8 @@
    "text"
   ],
   "reasoning": true,
-  "input": 0.6,
-  "output": 2.2
+  "input": 0.07,
+  "output": 0.4
  },
  {
   "id": "glm-4.5-flash",
@@ -1651,19 +1525,162 @@
   "output": null
  },
  {
-  "id": "glm-4.5",
-  "name": "GLM-4.5",
+  "id": "glm-5.3-flashx",
+  "name": "GLM-5.3-FlashX",
   "lab": "zai",
-  "released": "2025-07-28",
+  "released": "2026-09-18",
   "openWeights": true,
-  "context": 131072,
-  "maxOutput": 98304,
+  "context": 1000000,
+  "maxOutput": 131072,
+  "inputs": [
+   "text",
+   "image",
+   "video",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.37,
+  "output": 1.25
+ },
+ {
+  "id": "glm-5",
+  "name": "GLM-5",
+  "lab": "zai",
+  "released": "2026-02-12",
+  "openWeights": true,
+  "context": 202752,
+  "maxOutput": 131072,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 1,
+  "output": 3.2
+ },
+ {
+  "id": "glm-4.7",
+  "name": "GLM-4.7",
+  "lab": "zai",
+  "released": "2025-12-22",
+  "openWeights": true,
+  "context": 202752,
+  "maxOutput": 131072,
   "inputs": [
    "text"
   ],
   "reasoning": true,
   "input": 0.6,
   "output": 2.2
+ },
+ {
+  "id": "glm-4.6",
+  "name": "GLM-4.6",
+  "lab": "zai",
+  "released": "2025-09-30",
+  "openWeights": true,
+  "context": 202752,
+  "maxOutput": 131072,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 0.6,
+  "output": 2.2
+ },
+ {
+  "id": "glm-4.7-flash",
+  "name": "GLM-4.7-Flash",
+  "lab": "zai",
+  "released": "2026-01-19",
+  "openWeights": true,
+  "context": 202752,
+  "maxOutput": 131072,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": null,
+  "output": null
+ },
+ {
+  "id": "glm-5.2",
+  "name": "GLM-5.2",
+  "lab": "zai",
+  "released": "2026-06-16",
+  "openWeights": true,
+  "context": 1000000,
+  "maxOutput": 131072,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 1.4,
+  "output": 4.4
+ },
+ {
+  "id": "glm-5.3-flash",
+  "name": "GLM-5.3-Flash",
+  "lab": "zai",
+  "released": "2026-08-26",
+  "openWeights": true,
+  "context": 1000000,
+  "maxOutput": 131072,
+  "inputs": [
+   "text",
+   "image",
+   "video",
+   "pdf"
+  ],
+  "reasoning": true,
+  "input": 0.15,
+  "output": 0.5
+ },
+ {
+  "id": "glm-5.3",
+  "name": "GLM-5.3",
+  "lab": "zai",
+  "released": "2026-08-14",
+  "openWeights": true,
+  "context": 1000000,
+  "maxOutput": 131072,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 1.4,
+  "output": 4.4
+ },
+ {
+  "id": "glm-5-turbo",
+  "name": "GLM-5-Turbo",
+  "lab": "zai",
+  "released": "2026-03-15",
+  "openWeights": false,
+  "context": 202752,
+  "maxOutput": 131072,
+  "inputs": [
+   "text"
+  ],
+  "reasoning": true,
+  "input": 1.2,
+  "output": 4
+ },
+ {
+  "id": "MiniMax-M4",
+  "name": "MiniMax-M4",
+  "lab": "minimax",
+  "released": "2026-12-03",
+  "openWeights": false,
+  "context": 1000000,
+  "maxOutput": 262144,
+  "inputs": [
+   "text",
+   "image",
+   "video"
+  ],
+  "reasoning": true,
+  "input": 0.8,
+  "output": 3.1
  },
  {
   "id": "MiniMax-M3",
@@ -1698,23 +1715,6 @@
   "reasoning": true,
   "input": 0.15,
   "output": 0.6
- },
- {
-  "id": "MiniMax-M4",
-  "name": "MiniMax-M4",
-  "lab": "minimax",
-  "released": "2026-12-03",
-  "openWeights": false,
-  "context": 1000000,
-  "maxOutput": 262144,
-  "inputs": [
-   "text",
-   "image",
-   "video"
-  ],
-  "reasoning": true,
-  "input": 0.8,
-  "output": 3.1
  },
  {
   "id": "sarvam-105b",
