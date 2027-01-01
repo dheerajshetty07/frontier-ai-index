@@ -954,8 +954,8 @@
  {
   "lab": "google",
   "key": "gemma431bit",
-  "input": 0.041,
-  "output": 0.069,
+  "input": 0.059,
+  "output": 0.098,
   "url": "https://openrouter.ai/google/gemma-4-31b-it",
   "weights": "google/gemma-4-31B-it"
  },
