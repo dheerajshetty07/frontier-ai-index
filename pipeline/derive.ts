@@ -1,4 +1,5 @@
 import type { LabId, Model, NewsItem, PriceChange, PriceCheck, PriceReading } from "../lib/types.ts";
+import { labForOrganisation } from "../lib/labs.ts";
 import type { TestResult } from "./benchmarks.ts";
 import type { CatalogueModel, NamedScore, RouterModel } from "./sources.ts";
 import type { OfficialPrice } from "./prices.ts";
@@ -45,8 +46,6 @@ export function findAnnouncement(model: { name: string; lab: LabId; released: st
     .sort((a, b) => rank(a) - rank(b) || a.title.length - b.title.length)[0];
   return best ? { title: best.title, url: best.url, date: best.date } : null;
 }
-
-const ARENA_ORG: Partial<Record<LabId, string>> = { qwen: "alibaba" };
 
 export type Inputs = {
   catalogue: CatalogueModel[];
@@ -98,9 +97,8 @@ export function deriveModels(x: Inputs): Model[] {
     if (routed && !c.openWeights) readings.push({ source: "openrouter", url: routed.url, input: routed.input, output: routed.output });
 
     const e = epoch.get(key(c.name));
-    const org = (ARENA_ORG[c.lab] ?? c.lab).slice(0, 5);
     // Arena lists many vendors, so the lab has to match as well as the name.
-    const rated = (list: Map<string, NamedScore>) => { const s = list.get(key(c.name)); return s?.lab.toLowerCase().startsWith(org) ? s : null; };
+    const rated = (list: Map<string, NamedScore>) => { const s = list.get(key(c.name)); return s && labForOrganisation(s.lab) === c.lab ? s : null; };
     const a = rated(arena), code = rated(coding);
     const taken = (["science", "math", "facts"] as const).flatMap((id) => {
       const t = [...names].map((n) => tests.get(`${id}|${n}`)).find(Boolean);

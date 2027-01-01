@@ -13,7 +13,7 @@
 
 **The problem.** The 13 labs tracked here released 10 models in the 30 days to December 23, 2026. Keeping up means following a long list of blogs, release notes and model pages, and published prices don't always agree. On December 23, both public catalogues this project checks listed a higher price for Gemini 3.8 Flash than Google's own page did. One showed double.
 
-**The solution.** An automated pipeline goes to the source first. It collects announcements, prices and test results from 39 places, cross-checks prices, flags disagreements instead of hiding them, and publishes a website that needs no server or database.
+**The solution.** An automated pipeline goes to the source first. It collects announcements, prices and test results from 40 places, cross-checks prices, flags disagreements instead of hiding them, and publishes a website that needs no server or database.
 
 **The result.** A reader can see what launched, open the labs' own posts, compare models on independent tests, and estimate their own monthly cost in everyday terms, such as "20 chats a day".
 
@@ -22,7 +22,7 @@
 | Models with a price read on the lab's own page | 88 of the 95 with a published price |
 | Of those, confirmed by a second source | 85 |
 | Of those, where sources disagree and the site says so | 3 |
-| Sources read on each run | [39](https://frontier-ai-index.vercel.app/sources) ([full list](docs/SOURCES.md)), of which 21 follow the labs' own news and releases |
+| Sources read on each run | [40](https://frontier-ai-index.vercel.app/sources) ([full list](docs/SOURCES.md)), of which 22 follow the labs' own news and releases |
 | Paid services, API keys and databases | None |
 
 ## What it does
@@ -44,7 +44,7 @@
 
 ```mermaid
 flowchart TB
-  subgraph sources["39 public sources"]
+  subgraph sources["40 public sources"]
     direction LR
     labs["Lab websites<br/>prices, news, changelogs"]
     catalogues["Catalogues<br/>models.dev, OpenRouter"]

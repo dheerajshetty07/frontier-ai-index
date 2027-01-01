@@ -2,12 +2,12 @@
 
 # Sources
 
-Frontier AI Index reads **39 public sources**. None needs a key or a paid plan. The live [Sources page](https://frontier-ai-index.vercel.app/sources) shows whether each one worked at the last check.
+Frontier AI Index reads **40 public sources**. None needs a key or a paid plan. The live [Sources page](https://frontier-ai-index.vercel.app/sources) shows whether each one worked at the last check.
 
 | Category | Sources |
 | --- | ---: |
 | [Lab price pages](#lab-price-pages) | 11 |
-| [Lab blogs and newsrooms](#lab-blogs-and-newsrooms) | 6 |
+| [Lab blogs and newsrooms](#lab-blogs-and-newsrooms) | 7 |
 | [Developer release notes](#developer-release-notes) | 4 |
 | [Open model releases](#open-model-releases) | 11 |
 | [Independent capability scores](#independent-capability-scores) | 1 |
@@ -16,7 +16,7 @@ Frontier AI Index reads **39 public sources**. None needs a key or a paid plan. 
 | [Main model catalogue](#main-model-catalogue) | 1 |
 | [Second price check](#second-price-check) | 1 |
 | [Exchange rate](#exchange-rate) | 1 |
-| **Total** | **39** |
+| **Total** | **40** |
 
 ## Lab price pages
 
@@ -25,7 +25,7 @@ The first choice for every price. Each lab's own page is read directly.
 - [OpenAI price page](https://developers.openai.com/api/docs/pricing)
 - [Anthropic price page](https://platform.claude.com/docs/en/about-claude/pricing)
 - [Google price page](https://ai.google.dev/gemini-api/docs/pricing)
-- [xAI price page](https://docs.x.ai/developers/models)
+- [SpaceXSI price page](https://docs.x.ai/developers/models)
 - [Meta price page](https://dev.meta.ai/docs/pricing-rate-limits)
 - [Mistral price page](https://docs.mistral.ai/inference/pricing)
 - [DeepSeek price page](https://api-docs.deepseek.com/quick_start/pricing)
@@ -43,6 +43,7 @@ Headlines in the Today feed, each linked to the lab's original post.
 - [Google DeepMind blog](https://deepmind.google/blog/)
 - [Mistral news](https://mistral.ai/news)
 - [AI at Meta blog](https://ai.meta.com/blog/)
+- [SpaceXSI news](https://spacexsi.com/news)
 - [Sarvam AI blog](https://www.sarvam.ai/blogs)
 
 ## Developer release notes

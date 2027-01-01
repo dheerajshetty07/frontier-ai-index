@@ -31,6 +31,24 @@ export function anthropic(html: string): NewsItem[] {
   return [...out.values()];
 }
 
+/** Every post has a full date, then either a heading or a link whose last part is the title. The release timeline only prints months, so it is skipped. */
+export function spacexsi(html: string): NewsItem[] {
+  const out = new Map<string, NewsItem>();
+  for (const time of parse(html).querySelectorAll("time")) {
+    const date = plain(time.innerHTML).match(DATE)?.[0];
+    let post: HTMLElement | null = time;
+    while (post && !post.querySelector('a[href^="/news/"]') && !(post.tagName === "A")) post = post.parentNode;
+    if (!date || !post || post.querySelectorAll("time").length > 1) continue;
+    const link = post.tagName === "A" ? post : post.querySelector('a[href^="/news/"]')!;
+    const href = link.getAttribute("href") ?? "";
+    const heading = post.querySelector("h2,h3") ?? post.querySelectorAll("span").filter((s) => plain(s.innerHTML)).at(-1);
+    if (!heading || !href.startsWith("/news/")) continue;
+    const url = `https://spacexsi.com${href}`;
+    for (const n of item("xai", "news", day(date), heading.innerHTML, url)) if (!out.has(url)) out.set(url, n);
+  }
+  return [...out.values()];
+}
+
 export function metaBlog(html: string): NewsItem[] {
   const out = new Map<string, NewsItem>();
   for (const a of parse(html).querySelectorAll('a[href^="https://ai.meta.com/blog/"]')) {

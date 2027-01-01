@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { betterValue, cost, successor, type Usage } from "@/lib/compare";
-import { labById, LABS } from "@/lib/labs";
+import { fullName, labById, LABS } from "@/lib/labs";
 import { bigMoney, date, money } from "@/lib/format";
 import type { Model, PriceChange } from "@/lib/types";
 import { START, planFrom, planQuery, usageOf, type Plan } from "@/lib/usage";
@@ -49,7 +49,7 @@ export function Watchlist({ models, changes }: { models: M[]; changes: PriceChan
             <option value="" disabled>Choose a model</option>
             {LABS.map((l) => {
               const left = models.filter((m) => m.lab === l.id && !saved.ids.includes(m.id));
-              return left.length > 0 && <optgroup key={l.id} label={l.name}>{left.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}</optgroup>;
+              return left.length > 0 && <optgroup key={l.id} label={fullName(l)}>{left.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}</optgroup>;
             })}
           </select>
         </label>

@@ -2,11 +2,11 @@
 
 Read this first when picking the project up. Update it whenever the state changes.
 
-## State (December 27, 2026)
+## State (January 1, 2027)
 
 The rebuild is merged into `main` and live at https://frontier-ai-index.vercel.app/ from a Vercel project connected to this repo.
 
-- Pipeline: 39 sources, all working at the last run. `SOURCES.md` lists them by category.
+- Pipeline: 40 sources, all working at the last run. `SOURCES.md` lists them by category.
 - Pages: Today, Models, model detail, Compare, lab, Watchlist, Sources, RSS, `/models.json`.
 - Automation: the "Check" workflow passes on GitHub. "Refresh data" commits and deploys by itself. It is scheduled four times a day, but GitHub starts it late and completes about three.
 
@@ -32,10 +32,13 @@ Possible later: alerts on the Watchlist. It has none today, and the page should 
 - Phone styles use `max-sm:` or `sm:hidden`, so they can't affect desktop. Each chart is drawn twice, once per size, and CSS shows one.
 - The README is written for hiring managers. Its figures are from December 23, 2026 and don't update themselves.
 - Sarvam charges in rupees. Its price is converted at the ECB daily rate, and price changes are judged on the rupee figure. No Epoch or Arena data covers it yet, so it isn't in the graphs. `sarvam-105b` switched to new weights (1711) on November 22, 2026, but keeps its February release date.
-- xAI's news page blocks automated readers, and Moonshot and Cohere don't publish readable token prices. Those models rely on catalogues.
+- xAI is now SpaceXSI (SpaceX Super Intelligence). The site shows the new name, with "formerly xAI" in menus and on the lab page. The internal id is still `xai`, so `/labs/xai` links keep working. Scores match under either name.
+- SpaceXSI's news comes from `spacexsi.com/news`. The old address, `x.ai/news`, refuses automated readers.
+- A model only appears once models.dev lists it, even if the lab's price page already does. Grok 5 was missed this way at launch on December 31, 2026; its announcement now shows in the feed.
+- Moonshot and Cohere don't publish readable token prices. Those models rely on catalogues.
 - Qwen's blog feed stopped in September 2025, so Qwen news comes only from Hugging Face uploads.
 - The old code is in git history and on the local branch `archive/pre-revamp`. `.archive/` holds untracked leftovers, including old Supabase keys. It is ignored by git and can be deleted.
-- `docs/SOURCES.md` is generated from `pipeline/sources.ts` on every refresh, so don't edit it by hand. After changing a source, run `npm run sources`, and update the count of 39 in the README, which is typed in.
+- `docs/SOURCES.md` is generated from `pipeline/sources.ts` on every refresh, so don't edit it by hand. After changing a source, run `npm run sources`, and update the counts of 40 (three places) and 22 in the README, which are typed in.
 
 ## Adding a lab
 

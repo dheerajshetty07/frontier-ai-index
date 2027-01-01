@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { cost } from "@/lib/compare";
 import { bigMoney, date, rupees, tokens } from "@/lib/format";
-import { LABS, labById } from "@/lib/labs";
+import { LABS, fullName, labById } from "@/lib/labs";
 import { MEASURES, leaders, type Measure } from "@/lib/measures";
 import type { Model } from "@/lib/types";
 import { START, describe, planFrom, planQuery, usageOf } from "@/lib/usage";
@@ -52,7 +52,7 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
             <option value="" disabled>Choose up to {MAX}</option>
             {LABS.map((l) => {
               const left = models.filter((m) => m.lab === l.id && !ids.includes(m.id));
-              return left.length > 0 && <optgroup key={l.id} label={l.name}>{left.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}</optgroup>;
+              return left.length > 0 && <optgroup key={l.id} label={fullName(l)}>{left.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}</optgroup>;
             })}
           </select>
         </label>

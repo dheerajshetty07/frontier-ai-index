@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { labForOrganisation } from "../lib/labs.ts";
 import type { Model, NewsItem, PriceReading } from "../lib/types.ts";
 import { checkPrice, findAnnouncement, priceChanges } from "./derive.ts";
 import * as pages from "./html-news.ts";
@@ -51,12 +52,13 @@ test("markdown price table: quoted rows and struck-through list prices", () => {
   assert.deepEqual(prices.markdownTables(md), [{ model: "MiniMax-M3", input: 0.3, output: 1.2 }]);
 });
 
-test("Gemini: reads today's price and the scheduled one", () => {
+test("Gemini: reads today's price and the scheduled one, and switches on the day", () => {
   const cell = (a: string, b: string) => `<td>\nFree of charge\n</td><td>\n$${a} through December 31, 2026. $${b} starting January 1, 2027.\n</td></tr>`;
   const md = `## Gemini 3.8 Flash {#gemini-3.8-flash}\nStandard\n<tr>Input price ${cell("0.75", "1.50")}<tr>Output price (including thinking tokens) ${cell("3.75", "7.50")}\nBatch\nInput price $0.1 Output price $0.2</tr>`;
-  assert.deepEqual(prices.gemini(md), [
+  assert.deepEqual(prices.gemini(md, "2026-12-31"), [
     { model: "gemini-3.8-flash", input: 0.75, output: 3.75, next: { input: 1.5, output: 7.5, from: "2027-01-01" } },
   ]);
+  assert.deepEqual(prices.gemini(md, "2027-01-01"), [{ model: "gemini-3.8-flash", input: 1.5, output: 7.5 }]);
 });
 
 test("Meta: a price table applies to every model named above it", () => {
@@ -76,6 +78,23 @@ test("Anthropic: launch posts outside /news/ are included, with the right date",
     ["2026-12-21", "https://www.anthropic.com/claude-opus-5-6"],
     ["2026-12-17", "https://www.anthropic.com/news/conjectures"],
   ]);
+});
+
+test("SpaceXSI: cards and archive rows give a title, the release timeline doesn't", () => {
+  const html = `<main><article><p><span>Product</span><time dateTime="2026-12-31">Dec 31, 2026</time></p><h2>Introducing Grok 5</h2><a href="/news/grok-5"><span>Read post<span>: Introducing Grok 5</span></span></a></article>
+  <ol><li><a href="/news/grok-5"><span><span>Grok 5</span><time dateTime="2026-12-31">Dec 2026</time></span></a></li></ol>
+  <ul><li><a href="/news/grok-4-6-amazon-bedrock"><span><span>Product</span><span><time dateTime="2026-08-19">Aug 19, 2026</time></span></span><span>Grok 4.6 on Amazon Bedrock</span><span></span></a></li>
+  <li><a href="/news/grok-4-6"><span><span>Product</span><span><time dateTime="2026-08-12">Aug 12, 2026</time></span></span><span>Introducing Grok 4.6</span><span></span></a></li></ul></main>`;
+  assert.deepEqual(pages.spacexsi(html).map((n) => [n.date, n.title, n.url]), [
+    ["2026-12-31", "Introducing Grok 5", "https://spacexsi.com/news/grok-5"],
+    ["2026-08-19", "Grok 4.6 on Amazon Bedrock", "https://spacexsi.com/news/grok-4-6-amazon-bedrock"],
+    ["2026-08-12", "Introducing Grok 4.6", "https://spacexsi.com/news/grok-4-6"],
+  ]);
+});
+
+test("a renamed lab is recognised by any of its names", () => {
+  for (const name of ["xAI", "SpaceXAI", "SpaceXSI", "SpaceX Super Intelligence"]) assert.equal(labForOrganisation(name), "xai");
+  assert.equal(labForOrganisation("alibaba"), "qwen");
 });
 
 test("changelog: dated headings only", () => {

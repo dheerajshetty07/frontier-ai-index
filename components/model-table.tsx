@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { LABS, labById } from "@/lib/labs";
+import { LABS, fullName, labById } from "@/lib/labs";
 import type { LabId, Model } from "@/lib/types";
 import { date, tokens } from "@/lib/format";
 import { Money } from "./price";
@@ -32,7 +32,7 @@ export function ModelTable({ rows, filters = true }: { rows: Row[]; filters?: bo
     const q = query.trim().toLowerCase();
     const { value } = COLUMNS.find((c) => c.id === sort.id)!;
     return rows
-      .filter((m) => (!lab || m.lab === lab) && (!open || m.openWeights) && (!q || `${m.name} ${m.id} ${labById[m.lab].name}`.toLowerCase().includes(q)))
+      .filter((m) => (!lab || m.lab === lab) && (!open || m.openWeights) && (!q || `${m.name} ${m.id} ${fullName(labById[m.lab])}`.toLowerCase().includes(q)))
       .sort((a, b) => {
         const x = value(a), y = value(b);
         if (x === null || y === null) return Number(x === null) - Number(y === null); // unknowns always last
@@ -46,7 +46,7 @@ export function ModelTable({ rows, filters = true }: { rows: Row[]; filters?: bo
         <input type="search" className="field w-full sm:w-64" placeholder="Search models" aria-label="Search models" value={query} onChange={(e) => setQuery(e.target.value)} />
         <select className="field max-sm:min-w-0 max-sm:flex-[1_1_40%]" aria-label="Lab" value={lab} onChange={(e) => setLab(e.target.value as LabId | "")}>
           <option value="">All labs</option>
-          {LABS.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
+          {LABS.map((l) => <option key={l.id} value={l.id}>{fullName(l)}</option>)}
         </select>
         <select className="field min-w-0 flex-[1_1_40%] sm:hidden" aria-label="Sort by" value={sort.id} onChange={(e) => setSort({ id: e.target.value, desc: COLUMNS.find((c) => c.id === e.target.value)!.desc })}>
           {COLUMNS.map((c) => <option key={c.id} value={c.id}>{SORT[c.id]}</option>)}

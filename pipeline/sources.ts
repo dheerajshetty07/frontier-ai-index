@@ -165,6 +165,8 @@ export const SOURCES: Source[] = [
   feed("google", "deepmind", "Google DeepMind blog", "https://deepmind.google/blog/", "Announcements", async () => news.rss(await text("https://deepmind.google/blog/rss.xml"), "google")),
   feed("mistral", "mistral", "Mistral news", "https://mistral.ai/news", "Announcements", async () => news.rss(await text("https://mistral.ai/rss.xml"), "mistral")),
   feed("meta", "meta", "AI at Meta blog", "https://ai.meta.com/blog/", "Announcements", async () => pages.metaBlog(await text("https://ai.meta.com/blog/"))),
+  // The old address, x.ai/news, refuses automated readers. This one doesn't.
+  feed("xai", "xai", "SpaceXSI news", "https://spacexsi.com/news", "Announcements", async () => pages.spacexsi(await text("https://spacexsi.com/news"))),
   feed("sarvam", "sarvam", "Sarvam AI blog", "https://www.sarvam.ai/blogs", "Announcements", async () => news.rss(await text("https://www.sarvam.ai/rss.xml"), "sarvam")),
   feed("anthropic", "claude-api", "Claude release notes", "https://platform.claude.com/docs/en/release-notes/overview", "API changes", async () =>
     news.changelog(await text("https://platform.claude.com/docs/en/release-notes/overview.md"), "anthropic", "https://platform.claude.com/docs/en/release-notes/overview")),
