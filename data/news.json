@@ -13687,14 +13687,5 @@
   "title": "DeepSeek-Math-V2",
   "summary": null,
   "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2"
- },
- {
-  "id": "https://openai.com/index/mixpanel-incident|Mixpanel security incident: what OpenAI users need to know",
-  "lab": "openai",
-  "kind": "news",
-  "date": "2025-11-26",
-  "title": "Mixpanel security incident: what OpenAI users need to know",
-  "summary": "OpenAI shares details about a Mixpanel security incident involving limited API analytics data. No API content, credentials, or payment details were exposed. Learn what happened and how we’re protecting users.",
-  "url": "https://openai.com/index/mixpanel-incident"
  }
 ]
