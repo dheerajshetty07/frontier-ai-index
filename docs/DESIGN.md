@@ -26,6 +26,7 @@ Help people who choose, build with or follow AI models answer three questions: w
 | What runs the pipeline | GitHub Actions | n8n: needs a server. Vercel cron: can't commit files |
 | How pages render | Static, rebuilt on each data commit | Live queries: slower and one more thing to fail |
 | Release dates and specs | models.dev | Scraping every lab: far more fragile for little gain |
+| Models the catalogue doesn't have yet | Shown from the lab's price page, marked "details pending" | Waiting for the catalogue: Grok 5 was missed at launch |
 
 ## Price rules
 

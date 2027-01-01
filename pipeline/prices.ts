@@ -3,9 +3,16 @@ import type { LocalPrice, Price, UpcomingPrice } from "../lib/types.ts";
 import { day, dollars, plain, unmark } from "./text.ts";
 
 /** One price as printed on a lab's own page, under the name the lab uses. */
-export type OfficialPrice = Price & { model: string; next?: UpcomingPrice; currency?: LocalPrice["currency"]; note?: string };
+export type OfficialPrice = Price & { model: string; next?: UpcomingPrice; currency?: LocalPrice["currency"]; note?: string; beta?: true; list?: Price; context?: number };
 
 const cells = (line: string) => line.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map(unmark);
+
+/** "576k" to 576000 */
+function contextSize(cell: string) {
+  const m = cell.match(/^([\d.]+)\s*([km])$/i);
+  return m ? Number(m[1]) * (m[2].toLowerCase() === "k" ? 1e3 : 1e6) : undefined;
+}
+const listPrice = (cell: string) => dollars(cell.match(/list price[^)]*/i)?.[0] ?? "")[0];
 
 /** Finds markdown tables whose header has a model, an input and an output column. */
 export function markdownTables(md: string): OfficialPrice[] {
@@ -18,6 +25,7 @@ export function markdownTables(md: string): OfficialPrice[] {
     const model = head.findIndex((c) => /model/.test(c));
     const input = head.findIndex((c) => /input/.test(c) && !/cache/.test(c));
     const output = head.findIndex((c) => /output/.test(c));
+    const context = head.findIndex((c) => /^context/.test(c));
     for (i += 2; i < lines.length && lines[i].trim().startsWith("|"); i++) {
       if (model < 0 || input < 0 || output < 0) continue;
       const row = cells(lines[i]);
@@ -25,7 +33,13 @@ export function markdownTables(md: string): OfficialPrice[] {
       const [b] = dollars(row[output] ?? "");
       // Notes such as "(<272K context)" are fine; "US hosting" is a different product.
       if (a === undefined || b === undefined || /hosting/i.test(row[model])) continue;
-      out.push({ model: row[model].replace(/\s*[(≤≥<>].*$/, ""), input: a, output: b });
+      const [listIn, listOut, size] = [listPrice(row[input]), listPrice(row[output]), contextSize(row[context] ?? "")];
+      out.push({
+        model: row[model].replace(/\s*[(≤≥<>].*$/, ""), input: a, output: b,
+        ...(/\(beta\)|[-\s]beta\b/i.test(row[model]) && { beta: true as const }),
+        ...(listIn && listOut && { list: { input: listIn, output: listOut } }),
+        ...(size && { context: size }),
+      });
     }
   }
   return first(out);

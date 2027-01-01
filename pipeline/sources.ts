@@ -11,6 +11,8 @@ import { key } from "./text.ts";
 export type CatalogueModel = {
   id: string; name: string; lab: LabId; released: string; openWeights: boolean;
   context: number | null; maxOutput: number | null; inputs: string[]; reasoning: boolean;
+  /** Not from the catalogue: see listings.ts. */
+  pending?: true;
   input: number | null; output: number | null;
 };
 export type RouterModel = { lab: LabId; key: string; input: number; output: number; url: string; weights: string | null };
@@ -47,7 +49,7 @@ export async function get(url: string): Promise<Response> {
 }
 const text = (url: string) => get(url).then((r) => r.text());
 
-const SKIP = /healthcare|legal|latest|highspeed|embedding|image|live|translate|customtools|deep-research|asr|-mt-|character|cyber|omni|vision|multi-agent|non-reasoning|^gpt-5\.6$|^glm-[\d.]+v/i;
+export const SKIP = /healthcare|legal|latest|highspeed|embedding|image|live|translate|customtools|deep-research|asr|-mt-|character|cyber|omni|vision|multi-agent|non-reasoning|^gpt-5\.6$|^glm-[\d.]+v/i;
 const usd = (s: string) => Math.round(Number(s) * 1e6 * 1e4) / 1e4;
 
 export async function catalogue(json: string, since: string): Promise<CatalogueModel[]> {

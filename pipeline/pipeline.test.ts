@@ -5,11 +5,12 @@ import type { Model, NewsItem, PriceReading } from "../lib/types.ts";
 import { checkPrice, findAnnouncement, priceChanges } from "./derive.ts";
 import * as pages from "./html-news.ts";
 import { epochResults } from "./benchmarks.ts";
+import { displayName, pendingModels, trackListings } from "./listings.ts";
 import { merge } from "./merge.ts";
 import * as news from "./news.ts";
 import * as prices from "./prices.ts";
 import { sourcesDoc } from "./sources-doc.ts";
-import { SOURCES } from "./sources.ts";
+import { SOURCES, type CatalogueModel } from "./sources.ts";
 import { clip, day, key } from "./text.ts";
 
 test("names match across sources but versions stay distinct", () => {
@@ -42,6 +43,53 @@ test("markdown price table: ignores cache columns and keeps the first tier", () 
 | Claude Opus 5.6 | $4 / MTok | $0.20 / MTok<sup>2</sup> | $20 / MTok |
 | Claude Opus 5.6 | $2 / MTok | $0.10 / MTok | $10 / MTok |`;
   assert.deepEqual(prices.markdownTables(md), [{ model: "Claude Opus 5.6", input: 4, output: 20 }]);
+});
+
+test("markdown price table: beta label, list price and context size", () => {
+  const md = `| Model | Context | Input / 1M tokens | Cached input / 1M tokens | Output / 1M tokens |
+| --- | --- | --- | --- | --- |
+| grok-5-beta (Beta) (< 256k prompt tokens) | 576k | $1.00 (list price $2.00) | $0.10 (list price $0.20) | $3.00 (list price $6.00) |`;
+  assert.deepEqual(prices.markdownTables(md), [{ model: "grok-5-beta", input: 1, output: 3, beta: true, list: { input: 2, output: 6 }, context: 576000 }]);
+});
+
+test("a new name on a price page becomes a model until the catalogue has it", () => {
+  const row = (model: string) => ({ model, input: 1, output: 3 });
+  const page = (...names: string[]) => ({ xai: { url: "https://x", rows: names.map(row) } });
+  const listed = [{ id: "grok-4.7", name: "Grok 4.7", lab: "xai" }] as CatalogueModel[];
+  const post: NewsItem = { id: "p", lab: "xai", kind: "news", date: "2026-12-31", title: "Introducing Grok 5", summary: null, url: "https://p" };
+  // The first read is a baseline: old models missing from the catalogue aren't news.
+  const start = trackListings({}, page("grok-4.7", "grok-2"), listed, "2026-12-23");
+  assert.deepEqual(pendingModels(start, page("grok-4.7", "grok-2"), []), []);
+
+  const now = page("grok-5-beta", "grok-4.7", "grok-4.7-1222", "grok-5-tts", "other-model", "grok-2");
+  const seen = trackListings(start, now, listed, "2027-01-01");
+  const found = pendingModels(seen, now, [post]);
+  assert.deepEqual(found.map((m) => [m.id, m.name, m.released, m.pending]), [["grok-5-beta", "Grok 5", "2026-12-31", true]]);
+  // No launch post: dated by when it was first seen, and that date sticks.
+  const later = trackListings(seen, now, listed, "2027-01-05");
+  assert.equal(pendingModels(later, now, [])[0].released, "2027-01-01");
+
+  // Once a catalogue lists it, even without "beta", it's gone for good.
+  const covered = trackListings(later, now, [...listed, { id: "grok-5", name: "Grok 5", lab: "xai" } as CatalogueModel], "2027-01-06");
+  assert.deepEqual(pendingModels(covered, now, []), []);
+  assert.deepEqual(pendingModels(trackListings(covered, now, listed, "2027-02-01"), now, []), []);
+});
+
+test("a price page that changes its format doesn't announce old models as new", () => {
+  const rows = (prefix: string) => ({ xai: { url: "https://x", rows: [1, 2, 3, 4, 5, 6, 7].map((n) => ({ model: `grok-${n}${prefix}`, input: 1, output: 1 })) } });
+  const seen = trackListings(trackListings({}, rows(""), [], "2026-12-23"), rows("-text"), [], "2027-01-01");
+  assert.deepEqual(pendingModels(seen, rows("-text"), []), []);
+});
+
+test("price page ids become readable names", () => {
+  assert.deepEqual(["gpt-6.4-astra", "grok-5-beta", "gemini-4-neon-preview", "Claude Opus 5.7", "glm-5.5", "qwen4-35b-a3b", "deepseek-v5-pro"].map(displayName),
+    ["GPT-6.4 Astra", "Grok 5", "Gemini 4 Neon", "Claude Opus 5.7", "GLM-5.5", "Qwen4 35B A3B", "DeepSeek V5 Pro"]);
+});
+
+test("the end of a printed discount isn't reported as a plain price rise", () => {
+  const at = (input: number, output: number, listPrice: object | null) => ({ id: "a", name: "A", lab: "xai", listPrice, priceReadings: [{ source: "official", url: "u", input, output }] }) as unknown as Model;
+  assert.equal(priceChanges([at(1, 3, { input: 2, output: 6 })], [at(2, 6, null)], "2027-02-01")[0].discountEnded, true);
+  assert.equal(priceChanges([at(1, 3, null)], [at(2, 6, null)], "2027-02-01")[0].discountEnded, undefined);
 });
 
 test("markdown price table: quoted rows and struck-through list prices", () => {

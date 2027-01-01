@@ -34,7 +34,9 @@ Possible later: alerts on the Watchlist. It has none today, and the page should 
 - Sarvam charges in rupees. Its price is converted at the ECB daily rate, and price changes are judged on the rupee figure. No Epoch or Arena data covers it yet, so it isn't in the graphs. `sarvam-105b` switched to new weights (1711) on November 22, 2026, but keeps its February release date.
 - xAI is now SpaceXSI (SpaceX Super Intelligence). The site shows the new name, with "formerly xAI" in menus and on the lab page. The internal id is still `xai`, so `/labs/xai` links keep working. Scores match under either name.
 - SpaceXSI's news comes from `spacexsi.com/news`. The old address, `x.ai/news`, refuses automated readers.
-- A model only appears once models.dev lists it, even if the lab's price page already does. Grok 5 was missed this way at launch on December 31, 2026; its announcement now shows in the feed.
+- New models appear as soon as a lab's price page lists them, marked "details pending" until models.dev has them. `pipeline/listings.ts` does this by remembering every name each page has listed, in `data/listings.json`. Don't delete that file: without it the next refresh starts over and treats everything listed that day as old. Moonshot and Cohere have no readable price page, so their models still wait for models.dev.
+- More than six new names on one price page in one refresh is treated as a format change, not launches. The refresh log says so with a line starting "warn".
+- Beta labels and list prices are read from the lab's price page. When a printed discount ends, the feed says the discount has ended rather than reporting a plain price rise.
 - Moonshot and Cohere don't publish readable token prices. Those models rely on catalogues.
 - Qwen's blog feed stopped in September 2025, so Qwen news comes only from Hugging Face uploads.
 - The old code is in git history and on the local branch `archive/pre-revamp`. `.archive/` holds untracked leftovers, including old Supabase keys. It is ignored by git and can be deleted.

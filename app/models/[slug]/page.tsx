@@ -17,8 +17,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const m = modelBySlug.get((await params).slug);
   if (!m) return {};
   const price = m.price ? ` ${money(m.price.input)} in and ${money(m.price.output)} out per million tokens.` : "";
-  return { title: m.name, description: `${m.name} from ${labById[m.lab].name}, released ${date(m.released)}.${price}` };
+  return { title: m.name, description: `${m.name} from ${labById[m.lab].name}, ${m.beta ? "in beta, " : ""}${listedOnly(m) ? "first listed" : "released"} ${date(m.released)}.${price}` };
 }
+
+/** Seen on the price page, with no launch post found. */
+const listedOnly = (m: Model) => m.pending && !m.announcement;
 
 const SOURCE: Record<PriceSource, string> = { official: "", "models.dev": "models.dev", openrouter: "OpenRouter" };
 
@@ -35,9 +38,10 @@ export default async function ModelPage({ params }: Props) {
       <p><Link className="a" href="/models">All models</Link></p>
       <h1 className="mt-3">{m.name}</h1>
       <p className="mt-3 max-w-[62ch] text-lg text-soft">
-        Released by <Link className="a" href={`/labs/${m.lab}`}>{lab.name}</Link> on {date(m.released, { month: "long", day: "numeric", year: "numeric" })}.
+        {listedOnly(m) ? "First listed" : m.beta ? "Released in beta" : "Released"} by <Link className="a" href={`/labs/${m.lab}`}>{lab.name}</Link> on {date(m.released, { month: "long", day: "numeric", year: "numeric" })}.
         {m.announcement && <> Read the <a className="a" href={m.announcement.url}>lab&rsquo;s announcement</a>.</>}
       </p>
+      {m.pending && <p className="mt-2 max-w-[62ch] text-soft">This model is new. We have its price from {lab.name}&rsquo;s own page, and will add the rest once an independent catalogue lists it.</p>}
 
       <div className="mt-10 grid gap-x-16 gap-y-12 lg:grid-cols-[1fr_20rem]">
         <div className="space-y-12">
@@ -107,9 +111,9 @@ export default async function ModelPage({ params }: Props) {
             <dl className="mt-3">
               <Fact term="Context">{tokens(m.context)}</Fact>
               <Fact term="Longest answer">{tokens(m.maxOutput)}</Fact>
-              <Fact term="Accepts">{m.inputs.join(", ")}</Fact>
-              <Fact term="Weights">{m.openWeights ? (m.weightsUrl ? <a className="a" href={m.weightsUrl}>Open</a> : "Open") : "Closed"}</Fact>
-              <Fact term="API name">{m.id}</Fact>
+              <Fact term="Accepts">{m.inputs.join(", ") || "Not stated"}</Fact>
+              <Fact term="Weights">{m.pending ? "Not stated" : m.openWeights ? (m.weightsUrl ? <a className="a" href={m.weightsUrl}>Open</a> : "Open") : "Closed"}</Fact>
+              {!m.pending && <Fact term="API name">{m.id}</Fact>}
             </dl>
           </section>
           <div className="space-y-2">

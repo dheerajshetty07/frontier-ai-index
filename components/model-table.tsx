@@ -6,7 +6,7 @@ import type { LabId, Model } from "@/lib/types";
 import { date, tokens } from "@/lib/format";
 import { Money } from "./price";
 
-export type Row = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "openWeights" | "context" | "price" | "priceCheck" | "epoch" | "arena">;
+export type Row = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "pending" | "beta" | "openWeights" | "context" | "price" | "priceCheck" | "epoch" | "arena">;
 type Column = { id: string; label: string; hint?: string; value: (m: Row) => number | string | null; desc: boolean; className?: string };
 
 const COLUMNS: Column[] = [
@@ -76,7 +76,7 @@ export function ModelTable({ rows, filters = true }: { rows: Row[]; filters?: bo
               <tr key={m.id} className="border-b border-line last:border-0 hover:bg-paper/60">
                 <th scope="row" className="px-2 py-2.5 text-left max-[359px]:pr-1 sm:px-4">
                   <Link href={`/models/${m.slug}`} className="a">{m.name}</Link>
-                  <span className="block text-sm font-normal text-soft">{labById[m.lab].name}{m.openWeights && <span className="max-sm:hidden">, open weights</span>}<span className="sm:hidden">{sort.id === "released" ? `, ${date(m.released, { month: "short", day: "numeric" })}` : m.openWeights && ", open"}</span></span>
+                  <span className="block text-sm font-normal text-soft">{labById[m.lab].name}{m.beta && ", beta"}{m.pending && <span className="max-sm:hidden">, details pending</span>}{m.openWeights && <span className="max-sm:hidden">, open weights</span>}<span className="sm:hidden">{sort.id === "released" ? `, ${date(m.released, { month: "short", day: "numeric" })}` : m.openWeights && ", open"}</span></span>
                 </th>
                 <td className="num hidden px-4 md:table-cell">{date(m.released)}</td>
                 <td className="num px-2 max-[359px]:px-1 sm:px-4">{m.price ? <Money value={m.price.input} check={m.priceCheck} /> : <None />}</td>

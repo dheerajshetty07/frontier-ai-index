@@ -12,7 +12,7 @@ import { Money } from "./price";
 import { UsagePicker } from "./usage-picker";
 import { ValueChart } from "./value-chart";
 
-type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "price" | "priceCheck" | "localPrice" | "priceNote" | "epoch" | "coding" | "tests" | "context" | "maxOutput" | "openWeights">;
+type M = Pick<Model, "id" | "slug" | "lab" | "name" | "released" | "pending" | "beta" | "price" | "priceCheck" | "localPrice" | "priceNote" | "epoch" | "coding" | "tests" | "context" | "maxOutput" | "openWeights">;
 const MAX = 4;
 
 export function Compare({ models, start }: { models: M[]; start: string[] }) {
@@ -74,7 +74,7 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
                   </button>
                 </div>
                 <Link href={`/models/${m.slug}`} className="font-semibold leading-tight underline-offset-3 hover:underline max-sm:block max-sm:text-[0.9rem] sm:text-lg">{m.name}</Link>
-                <span className="block text-sm text-soft max-sm:hidden">{labById[m.lab].name}</span>
+                <span className="block text-sm text-soft max-sm:hidden">{labById[m.lab].name}{m.beta && ", beta"}</span>
                 <button type="button" className="a text-sm max-sm:hidden" onClick={() => toggle(m.id)} aria-label={`Remove ${m.name}`}>Remove</button>
               </div>
             ))}
@@ -91,7 +91,7 @@ export function Compare({ models, start }: { models: M[]; start: string[] }) {
           <h2 className="pb-2 pt-8">Details</h2>
           <Row name="Context" about="Most it can read at once, in tokens">{chosen.map((m) => <Cell key={m.id}>{tokens(m.context)}</Cell>)}</Row>
           <Row name="Longest answer" about="In tokens">{chosen.map((m) => <Cell key={m.id}>{tokens(m.maxOutput)}</Cell>)}</Row>
-          <Row name="Weights" about="Whether you can run it yourself">{chosen.map((m) => <Cell key={m.id}>{m.openWeights ? "Open" : "Closed"}</Cell>)}</Row>
+          <Row name="Weights" about="Whether you can run it yourself">{chosen.map((m) => <Cell key={m.id}>{m.pending ? "Not stated" : m.openWeights ? "Open" : "Closed"}</Cell>)}</Row>
           <Row name="Released">{chosen.map((m) => <Cell key={m.id}>{date(m.released)}</Cell>)}</Row>
         </div>
       )}

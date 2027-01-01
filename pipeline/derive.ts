@@ -1,4 +1,5 @@
 import type { LabId, Model, NewsItem, PriceChange, PriceCheck, PriceReading } from "../lib/types.ts";
+import { money } from "../lib/format.ts";
 import { labForOrganisation } from "../lib/labs.ts";
 import type { TestResult } from "./benchmarks.ts";
 import type { CatalogueModel, NamedScore, RouterModel } from "./sources.ts";
@@ -83,7 +84,8 @@ export function deriveModels(x: Inputs): Model[] {
   return x.catalogue.map((c): Model => {
     const names = new Set([key(c.id), key(c.name)]);
     const page = x.official[c.lab];
-    const printed = page?.rows.find((r) => names.has(key(r.model)));
+    // A catalogue may drop "beta" from the name before the lab does.
+    const printed = page?.rows.find((r) => names.has(key(r.model))) ?? page?.rows.find((r) => r.beta && names.has(key(r.model).replace(/beta$/, "")));
     const routed = x.router.find((r) => r.lab === c.lab && names.has(r.key));
 
     const readings: PriceReading[] = [];
@@ -106,10 +108,12 @@ export function deriveModels(x: Inputs): Model[] {
     });
     return {
       id: c.id, slug: c.id.toLowerCase().replace(/[^a-z0-9.]+/g, "-"), lab: c.lab, name: c.name, released: c.released,
+      pending: !!c.pending, beta: !!printed?.beta,
       openWeights: c.openWeights, weightsUrl: routed?.weights ? `https://huggingface.co/${routed.weights}` : uploaded(c, names),
       context: c.context, maxOutput: c.maxOutput, inputs: c.inputs, reasoning: c.reasoning,
       price: readings[0] ? { input: readings[0].input, output: readings[0].output } : null,
-      upcomingPrice: printed?.next ?? null, localPrice: readings[0]?.local ?? null, priceNote: printed?.note ?? null,
+      upcomingPrice: printed?.next ?? null, listPrice: printed?.list ?? null, localPrice: readings[0]?.local ?? null,
+      priceNote: printed?.note ?? (printed?.list ? `${printed.beta ? "Beta discount" : "Discounted"}. List price: ${money(printed.list.input)} in, ${money(printed.list.output)} out` : null),
       priceReadings: readings, priceCheck: checkPrice(readings),
       epoch: e ? { value: e.value, low: e.low, high: e.high } : null,
       arena: a ? { value: a.value, low: a.low, high: a.high, variant: a.name } : null,
@@ -127,12 +131,14 @@ const unchanged = (a: PriceReading, b: PriceReading) => (a.local && b.local ? a.
 export function priceChanges(before: Model[], after: Model[], date: string): PriceChange[] {
   const old = new Map(before.map((m) => [m.id, m]));
   return after.flatMap((m) => {
+    const list = old.get(m.id)?.listPrice;
     const was = old.get(m.id)?.priceReadings[0];
     const now = m.priceReadings[0];
     if (!was || !now || was.source !== now.source || unchanged(was, now)) return [];
     return [{
       modelId: m.id, lab: m.lab, name: m.name, date, source: now.source, url: now.url,
       before: { input: was.input, output: was.output }, after: { input: now.input, output: now.output },
+      ...(list && same(list, now) && { discountEnded: true as const }),
     }];
   });
 }

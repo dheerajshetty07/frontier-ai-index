@@ -37,6 +37,10 @@ export type Model = {
   lab: LabId;
   name: string;
   released: string;
+  /** Found on the lab's price page before any catalogue listed it, so most details are unknown. */
+  pending: boolean;
+  /** The lab calls it a beta on its price page. */
+  beta: boolean;
   openWeights: boolean;
   weightsUrl: string | null;
   context: number | null;
@@ -45,6 +49,8 @@ export type Model = {
   reasoning: boolean;
   price: Price | null;
   upcomingPrice: UpcomingPrice | null;
+  /** The lab's own undiscounted price, when it prints one beside a discount. */
+  listPrice: Price | null;
   localPrice: LocalPrice | null;
   /** The lab's own condition on the price, such as an introductory period. */
   priceNote: string | null;
@@ -76,6 +82,8 @@ export type PriceChange = {
   date: string;
   before: Price;
   after: Price;
+  /** A printed discount ran out and the list price now applies. */
+  discountEnded?: true;
   source: PriceSource;
   url: string;
 };

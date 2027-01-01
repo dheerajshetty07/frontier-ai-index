@@ -5,7 +5,7 @@ import { models } from "@/lib/data";
 export const metadata: Metadata = { title: "Models", description: "Prices, capability scores and context sizes for every current frontier model, sortable and checked at the source." };
 
 export default function Models() {
-  const rows: Row[] = models.map(({ id, slug, lab, name, released, openWeights, context, price, priceCheck, epoch, arena }) => ({ id, slug, lab, name, released, openWeights, context, price, priceCheck, epoch, arena }));
+  const rows: Row[] = models.map(({ id, slug, lab, name, released, pending, beta, openWeights, context, price, priceCheck, epoch, arena }) => ({ id, slug, lab, name, released, pending, beta, openWeights, context, price, priceCheck, epoch, arena }));
   return (
     <>
       <h1>Compare every model</h1>

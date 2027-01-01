@@ -5,8 +5,9 @@
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import type { LabId, Model, NewsItem, PriceChange, SourceStatus, Status } from "../lib/types.ts";
-import { SOURCES, type Source } from "./sources.ts";
+import { SOURCES, type CatalogueModel, type Source } from "./sources.ts";
 import { deriveModels, priceChanges } from "./derive.ts";
+import { pendingModels, trackListings, type Listings } from "./listings.ts";
 import { merge } from "./merge.ts";
 import { writeSourcesDoc } from "./sources-doc.ts";
 
@@ -52,11 +53,14 @@ const official = Object.fromEntries(
   SOURCES.filter((s) => s.id.startsWith("price-")).map((s) => [s.id.slice(6) as LabId, { url: s.url, rows: stored<never>(s.id) }]),
 );
 const before = read<Model[]>("models.json", []);
-const models = deriveModels({ catalogue: stored("models-dev"), router: stored("openrouter"), official, epoch: stored("epoch"), arena: stored("arena"), coding: stored("arena-coding"), tests: stored("epoch-tests"), inrPerUsd: stored<{ inrPerUsd: number }>("exchange-rate")[0]?.inrPerUsd ?? null, news });
+const listed = stored<CatalogueModel>("models-dev");
+const listings = trackListings(read<Listings>("listings.json", {}), official, listed, today);
+const models = deriveModels({ catalogue: [...listed, ...pendingModels(listings, official, news)], router: stored("openrouter"), official, epoch: stored("epoch"), arena: stored("arena"), coding: stored("arena-coding"), tests: stored("epoch-tests"), inrPerUsd: stored<{ inrPerUsd: number }>("exchange-rate")[0]?.inrPerUsd ?? null, news });
 if (!models.length) throw new Error("No models derived; leaving published data untouched");
 
 const changes = priceChanges(before, models, today);
 write("models.json", models);
+write("listings.json", listings);
 write("news.json", news);
 write("price-changes.json", [...changes, ...read<PriceChange[]>("price-changes.json", [])]);
 write("status.json", { checkedAt: now, sources } satisfies Status);

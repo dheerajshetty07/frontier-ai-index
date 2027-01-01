@@ -19,7 +19,7 @@ export default async function LabPage({ params }: Props) {
   const lab = labById[(await params).lab as LabId];
   if (!lab) notFound();
   const own = models.filter((m) => m.lab === lab.id);
-  const rows = own.map(({ id, slug, lab, name, released, openWeights, context, price, priceCheck, epoch, arena }) => ({ id, slug, lab, name, released, openWeights, context, price, priceCheck, epoch, arena }));
+  const rows = own.map(({ id, slug, lab, name, released, pending, beta, openWeights, context, price, priceCheck, epoch, arena }) => ({ id, slug, lab, name, released, pending, beta, openWeights, context, price, priceCheck, epoch, arena }));
   return (
     <>
       <h1>{lab.name}</h1>

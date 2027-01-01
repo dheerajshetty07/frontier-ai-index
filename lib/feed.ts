@@ -34,7 +34,7 @@ export function buildFeed(models: Model[], news: NewsItem[], changes: PriceChang
     const post = ms.find((m) => m.announcement)?.announcement;
     return {
       id: `launch|${k}`, kind: "launch", lab: ms[0].lab, date: ms[0].released,
-      title: `${listNames(ms.map((m) => m.name))} released`,
+      title: `${listNames(ms.map((m) => m.name))} ${ms.every((m) => m.pending && !m.announcement) ? "now on the price page" : ms.every((m) => m.beta) ? "released in beta" : "released"}`,
       summary: news.find((n) => post && n.url === post.url && n.title === post.title)?.summary ?? null,
       url: post?.url ?? null,
       models: ms.map(({ slug, name, price, priceCheck }) => ({ slug, name, price, priceCheck })), change: null,
@@ -46,7 +46,7 @@ export function buildFeed(models: Model[], news: NewsItem[], changes: PriceChang
     const cheaper = c.after.input + c.after.output < c.before.input + c.before.output;
     entries.push({
       id: `price|${c.modelId}|${c.date}|${c.after.input}|${c.after.output}`, kind: "price", lab: c.lab, date: c.date,
-      title: `${c.name} ${cheaper ? "gets cheaper" : "gets more expensive"}`, summary: null, url: c.url,
+      title: `${c.name} ${c.discountEnded ? "discount has ended" : cheaper ? "gets cheaper" : "gets more expensive"}`, summary: null, url: c.url,
       models: m ? [{ slug: m.slug, name: m.name, price: m.price, priceCheck: m.priceCheck }] : [], change: { before: c.before, after: c.after },
     });
   }
