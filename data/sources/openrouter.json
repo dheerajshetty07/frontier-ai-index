@@ -50,16 +50,16 @@
  {
   "lab": "mistral",
   "key": "mistral5flash",
-  "input": 0.084,
-  "output": 0.24,
+  "input": 0.168,
+  "output": 0.48,
   "url": "https://openrouter.ai/mistralai/mistral-5-flash",
   "weights": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
  },
  {
   "lab": "mistral",
   "key": "mistral5nano",
-  "input": 0.042,
-  "output": 0.12,
+  "input": 0.084,
+  "output": 0.24,
   "url": "https://openrouter.ai/mistralai/mistral-5-nano",
   "weights": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
  },
@@ -290,8 +290,8 @@
  {
   "lab": "minimax",
   "key": "minimaxm31flash",
-  "input": 0.15,
-  "output": 0.6,
+  "input": 0.075,
+  "output": 0.3,
   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
   "weights": "MiniMaxAI/MiniMax-M3.1-Flash"
  },
@@ -466,8 +466,8 @@
  {
   "lab": "deepseek",
   "key": "deepseekv41flash",
-  "input": 0.13,
-  "output": 0.59,
+  "input": 0.05,
+  "output": 0.24,
   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
   "weights": "deepseek-ai/DeepSeek-V4.1-Flash"
  },
@@ -506,8 +506,8 @@
  {
   "lab": "google",
   "key": "gemini38flash",
-  "input": 0.825,
-  "output": 4.125,
+  "input": 1.65,
+  "output": 8.25,
   "url": "https://openrouter.ai/google/gemini-3.8-flash",
   "weights": null
  },
@@ -562,8 +562,8 @@
  {
   "lab": "google",
   "key": "gemini37flash",
-  "input": 0.75,
-  "output": 3.75,
+  "input": 1.5,
+  "output": 7.5,
   "url": "https://openrouter.ai/google/gemini-3.7-flash",
   "weights": null
  },
@@ -634,8 +634,8 @@
  {
   "lab": "google",
   "key": "gemini36flash",
-  "input": 0.75,
-  "output": 3.75,
+  "input": 1.5,
+  "output": 7.5,
   "url": "https://openrouter.ai/google/gemini-3.6-flash",
   "weights": null
  },
@@ -946,16 +946,16 @@
  {
   "lab": "google",
   "key": "gemma426ba4bit",
-  "input": 0.0329,
-  "output": 0.1206,
+  "input": 0.0455,
+  "output": 0.221,
   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
   "weights": "google/gemma-4-26B-A4B-it"
  },
  {
   "lab": "google",
   "key": "gemma431bit",
-  "input": 0.079,
-  "output": 0.132,
+  "input": 0.041,
+  "output": 0.069,
   "url": "https://openrouter.ai/google/gemma-4-31b-it",
   "weights": "google/gemma-4-31B-it"
  },

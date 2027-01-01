@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://spacexsi.com/news/grok-5|Introducing Grok 5",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-12-31",
+  "title": "Introducing Grok 5",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-5"
+ },
+ {
   "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/|Dedicated cryptanalysis safeguards for Gemini",
   "lab": "google",
   "kind": "news",
@@ -3645,6 +3654,15 @@
   "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/"
  },
  {
+  "id": "https://spacexsi.com/news/partnernetworkannouncement|Introducing the SpaceX Super Intelligence Partner Network",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-10-22",
+  "title": "Introducing the SpaceX Super Intelligence Partner Network",
+  "summary": null,
+  "url": "https://spacexsi.com/news/partnernetworkannouncement"
+ },
+ {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#october-22-2026|Fast mode is available for Claude Opus 5.5 on Claude Models on Google Cloud (Anthropic managed).",
   "lab": "anthropic",
   "kind": "api",
@@ -5103,6 +5121,15 @@
   "url": "https://www.anthropic.com/features/ebola-response"
  },
  {
+  "id": "https://spacexsi.com/news/grok-4-7|Introducing Grok 4.7",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-09-21",
+  "title": "Introducing Grok 4.7",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-4-7"
+ },
+ {
   "id": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I|Qwen-Image-2.1-PE-I2I",
   "lab": "qwen",
   "kind": "weights",
@@ -5751,6 +5778,15 @@
   "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/"
  },
  {
+  "id": "https://spacexsi.com/news/biosafety-at-the-frontier|Biosecurity at the frontier",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-09-01",
+  "title": "Biosecurity at the frontier",
+  "summary": null,
+  "url": "https://spacexsi.com/news/biosafety-at-the-frontier"
+ },
+ {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#september-1-2026|Like Claude Fable 5, both models require 30-day data retention and aren’t available under zero data retention unless expressly authorized…",
   "lab": "anthropic",
   "kind": "api",
@@ -6039,6 +6075,15 @@
   "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/"
  },
  {
+  "id": "https://spacexsi.com/news/grok-4-6-microsoft-foundry|Grok 4.6 on Microsoft Foundry",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-08-26",
+  "title": "Grok 4.6 on Microsoft Foundry",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-4-6-microsoft-foundry"
+ },
+ {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#august-26-2026|The Admin API is now available in the ant CLI and the Python, TypeScript, C#, Go, Java, PHP, and Ruby SDKs under client.beta.organization.",
   "lab": "anthropic",
   "kind": "api",
@@ -6165,6 +6210,15 @@
   "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/"
  },
  {
+  "id": "https://spacexsi.com/news/grok-4-6-vertex-ai|Grok 4.6 on Gemini Enterprise Agent Platform",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-08-21",
+  "title": "Grok 4.6 on Gemini Enterprise Agent Platform",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-4-6-vertex-ai"
+ },
+ {
   "id": "https://api-docs.deepseek.com/updates#deepseek-v4-flash-vision-exp-release|DeepSeek-V4-Flash-Vision-Exp Release",
   "lab": "deepseek",
   "kind": "api",
@@ -6226,6 +6280,15 @@
   "title": "Offering Zero Data Retention for frontier models",
   "summary": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy.",
   "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models"
+ },
+ {
+  "id": "https://spacexsi.com/news/grok-4-6-amazon-bedrock|Grok 4.6 on Amazon Bedrock",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-08-19",
+  "title": "Grok 4.6 on Amazon Bedrock",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-4-6-amazon-bedrock"
  },
  {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#august-19-2026|Agent Skills and the Skills API (/v1/skills) are out of beta on the Claude API.",
@@ -6462,6 +6525,15 @@
   "url": "https://openai.com/index/the-defenders-window"
  },
  {
+  "id": "https://spacexsi.com/news/grok-4-6-github-copilot|Grok 4.6 in GitHub Copilot",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-08-14",
+  "title": "Grok 4.6 in GitHub Copilot",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-4-6-github-copilot"
+ },
+ {
   "id": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0-w4a16|North-Small-Translate-1.0-w4a16",
   "lab": "cohere",
   "kind": "weights",
@@ -6568,6 +6640,15 @@
   "title": "Putting sign language AI into users’ hands",
   "summary": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
   "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/"
+ },
+ {
+  "id": "https://spacexsi.com/news/grok-4-6|Introducing Grok 4.6",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-08-12",
+  "title": "Introducing Grok 4.6",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-4-6"
  },
  {
   "id": "https://openai.com/index/daybreak-models-are-now-available-on-aws|Daybreak models are now available on AWS",
@@ -7110,6 +7191,15 @@
   "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/"
  },
  {
+  "id": "https://spacexsi.com/news/grok-voice-think-fast-2|Introducing Grok Voice 2.0",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-07-29",
+  "title": "Introducing Grok Voice 2.0",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-voice-think-fast-2"
+ },
+ {
   "id": "https://openai.com/index/scientific-computing-agentic-ai|Scientific computing in the age of agentic AI",
   "lab": "openai",
   "kind": "news",
@@ -7126,6 +7216,15 @@
   "title": "Gemini Robotics 2 brings whole body intelligence to robots",
   "summary": null,
   "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
+ },
+ {
+  "id": "https://spacexsi.com/news/grok-github-copilot|Grok 4.5 in GitHub Copilot",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-07-28",
+  "title": "Grok 4.5 in GitHub Copilot",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-github-copilot"
  },
  {
   "id": "https://huggingface.co/MiniMaxAI/MiniMax-H3|MiniMax-H3",
@@ -7450,6 +7549,15 @@
   "title": "Our approach to bioresilience",
   "summary": "Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience and AI models.",
   "url": "https://deepmind.google/blog/our-approach-to-bioresilience/"
+ },
+ {
+  "id": "https://spacexsi.com/news/grok-4-5|Introducing Grok 4.5",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-07-16",
+  "title": "Introducing Grok 4.5",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-4-5"
  },
  {
   "id": "https://huggingface.co/mistralai/Shieldstral-1.0-3B|Shieldstral-1.0-3B",
@@ -8244,6 +8352,15 @@
   "url": "https://openai.com/index/improving-health-intelligence-in-chatgpt"
  },
  {
+  "id": "https://spacexsi.com/news/grok-databricks|Grok on Databricks",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-06-18",
+  "title": "Grok on Databricks",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-databricks"
+ },
+ {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#june-18-2026|The Python, TypeScript, Go, Java, Ruby, PHP, and C# SDKs now include support for code_execution_20260120, the code execution tool version…",
   "lab": "anthropic",
   "kind": "api",
@@ -8278,6 +8395,15 @@
   "title": "Introducing LifeSciBench",
   "summary": "Introducing LifeSciBench, an expert-authored, expert-reviewed benchmark for evaluating how AI systems handle real-world life science research tasks and decisions.",
   "url": "https://openai.com/index/introducing-life-sci-bench"
+ },
+ {
+  "id": "https://spacexsi.com/news/grok-amazon-bedrock|Grok on Amazon Bedrock",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-06-17",
+  "title": "Grok on Amazon Bedrock",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-amazon-bedrock"
  },
  {
   "id": "https://ai.google.dev/gemini-api/docs/changelog#06-17-2026|Streaming support for speech generation",
@@ -10053,6 +10179,15 @@
   "url": "https://deepmind.google/blog/alphaevolve-impact/"
  },
  {
+  "id": "https://spacexsi.com/news/anthropic-compute-partnership|New Compute Partnership with Anthropic",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-05-06",
+  "title": "New Compute Partnership with Anthropic",
+  "summary": null,
+  "url": "https://spacexsi.com/news/anthropic-compute-partnership"
+ },
+ {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#may-6-2026|Additional filtering and sorting options are now supported for Claude Managed Agents.",
   "lab": "anthropic",
   "kind": "api",
@@ -10447,6 +10582,15 @@
   "title": "Introducing GPT-5.5",
   "summary": "This post introduced GPT-5.5, a model built for complex tasks like coding, research, and data analysis across tools.",
   "url": "https://openai.com/index/introducing-gpt-5-5"
+ },
+ {
+  "id": "https://spacexsi.com/news/grok-voice-think-fast-1|Grok Voice 1.0",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-04-23",
+  "title": "Grok Voice 1.0",
+  "summary": null,
+  "url": "https://spacexsi.com/news/grok-voice-think-fast-1"
  },
  {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#april-23-2026|Memory for Claude Managed Agents is now available in beta under the standard managed-agents-2026-04-01 header.",
@@ -12420,6 +12564,15 @@
   "url": "https://openai.com/index/snowflake-partnership"
  },
  {
+  "id": "https://spacexsi.com/news/xai-joins-spacex|xAI joins SpaceX",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-02-02",
+  "title": "xAI joins SpaceX",
+  "summary": null,
+  "url": "https://spacexsi.com/news/xai-joins-spacex"
+ },
+ {
   "id": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations|“Cyber Special Operations”: China-linked influence planning",
   "lab": "openai",
   "kind": "news",
@@ -12951,6 +13104,15 @@
   "url": "https://openai.com/index/introducing-chatgpt-health"
  },
  {
+  "id": "https://spacexsi.com/news/series-e|xAI Raises $20B Series E",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2026-01-06",
+  "title": "xAI Raises $20B Series E",
+  "summary": null,
+  "url": "https://spacexsi.com/news/series-e"
+ },
+ {
   "id": "https://platform.claude.com/docs/en/release-notes/overview#january-5-2026|We’ve retired the Claude Opus 3 model (claude-3-opus-20240229). All requests to this model will now return an error.",
   "lab": "anthropic",
   "kind": "api",
@@ -12994,6 +13156,15 @@
   "title": "One in a million: celebrating the customers shaping AI’s future",
   "summary": "More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities.",
   "url": "https://openai.com/index/one-in-a-million-customers"
+ },
+ {
+  "id": "https://spacexsi.com/news/us-gov-dept-of-war|Supporting the DOW&#x27;s mission with AI",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2025-12-22",
+  "title": "Supporting the DOW's mission with AI",
+  "summary": null,
+  "url": "https://spacexsi.com/news/us-gov-dept-of-war"
  },
  {
   "id": "https://huggingface.co/zai-org/GLM-4.7|GLM-4.7",
@@ -13255,6 +13426,15 @@
   "title": "Ten years",
   "summary": "OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI systems that reshaped what’s possible.",
   "url": "https://openai.com/index/ten-years"
+ },
+ {
+  "id": "https://spacexsi.com/news/el-salvador-partnership|xAI and El Salvador Pioneer the World&#x27;s First Nationwide AI Education Program",
+  "lab": "xai",
+  "kind": "news",
+  "date": "2025-12-11",
+  "title": "xAI and El Salvador Pioneer the World's First Nationwide AI Education Program",
+  "summary": null,
+  "url": "https://spacexsi.com/news/el-salvador-partnership"
  },
  {
   "id": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2025|Launched the Gemini Deep Research agent in preview. It can autonomously plan, execute, and synthesize results for multi-step research…",

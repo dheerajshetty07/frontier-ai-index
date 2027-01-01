@@ -46,23 +46,13 @@
  },
  {
   "model": "gemini-3.8-flash",
-  "input": 0.75,
-  "output": 3.75,
-  "next": {
-   "input": 1.5,
-   "output": 7.5,
-   "from": "2027-01-01"
-  }
+  "input": 1.5,
+  "output": 7.5
  },
  {
   "model": "gemini-3.6-flash",
-  "input": 0.75,
-  "output": 3.75,
-  "next": {
-   "input": 1.5,
-   "output": 7.5,
-   "from": "2027-01-01"
-  }
+  "input": 1.5,
+  "output": 7.5
  },
  {
   "model": "gemini-3.5-transcribe",
