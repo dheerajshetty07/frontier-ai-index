@@ -48,7 +48,7 @@ function scheduled(cell: string) {
 }
 
 /** Gemini: one "## Name {#model-id}" section per model, standard tier first. */
-export function gemini(md: string): OfficialPrice[] {
+export function gemini(md: string, today = new Date().toISOString().slice(0, 10)): OfficialPrice[] {
   return md.split(/^## /m).slice(1).flatMap((section) => {
     const id = section.match(/\{#([\w.-]+)\}/)?.[1];
     const standard = section.split(/^Batch$/m)[0];
@@ -58,6 +58,8 @@ export function gemini(md: string): OfficialPrice[] {
     const output = dollars(outputCell)[0];
     if (!id || input === undefined || output === undefined) return [];
     const [a, b] = [scheduled(inputCell), scheduled(outputCell)];
+    // Google leaves the old price on the page after the new one starts.
+    if (a && b && a.from <= today) return [{ model: id, input: a.price, output: b.price }];
     return [{ model: id, input, output, ...(a && b && { next: { input: a.price, output: b.price, from: a.from } }) }];
   });
 }
