@@ -223,14 +223,5 @@
   "title": "DeepSeek-V3.2-Speciale",
   "summary": null,
   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale"
- },
- {
-  "id": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2|DeepSeek-Math-V2",
-  "lab": "deepseek",
-  "kind": "weights",
-  "date": "2025-11-27",
-  "title": "DeepSeek-Math-V2",
-  "summary": null,
-  "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2"
  }
 ]
