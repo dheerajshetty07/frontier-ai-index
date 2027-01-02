@@ -466,8 +466,8 @@
  {
   "lab": "deepseek",
   "key": "deepseekv41flash",
-  "input": 0.05,
-  "output": 0.24,
+  "input": 0.13,
+  "output": 0.59,
   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
   "weights": "deepseek-ai/DeepSeek-V4.1-Flash"
  },
@@ -954,8 +954,8 @@
  {
   "lab": "google",
   "key": "gemma431bit",
-  "input": 0.059,
-  "output": 0.098,
+  "input": 0.083,
+  "output": 0.14,
   "url": "https://openrouter.ai/google/gemma-4-31b-it",
   "weights": "google/gemma-4-31B-it"
  },
